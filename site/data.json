@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-28T22:59:14.528Z",
+  "generatedAt": "2026-11-29T09:31:21.765Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 41896,
-    "lastMessageAt": "2026-11-28T20:21:46+00:00",
-    "lastCheckedAt": "2026-11-28T22:59:14.206Z",
-    "previousMessageId": 41892,
+    "lastMessageId": 41909,
+    "lastMessageAt": "2026-11-29T08:02:08+00:00",
+    "lastCheckedAt": "2026-11-29T09:31:21.518Z",
+    "previousMessageId": 41896,
     "pagesRead": 1,
-    "messagesRead": 4,
-    "newProjectRecords": 1,
+    "messagesRead": 13,
+    "newProjectRecords": 2,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 1192,
+    "telegramRows": 1194,
     "xRows": 0,
-    "projects": 723,
+    "projects": 725,
     "crossSource": 0
   },
   "projects": [
@@ -17514,6 +17514,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Eidos",
+      "account": "eidosfoundation",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-11-29T05:00:25+00:00",
+      "lastSeen": "2026-11-29T05:00:25+00:00",
+      "description": "L2 infrastructure built on @Binance . Launch agents that trade perpetual markets.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Eidos",
+          "account": "eidosfoundation",
+          "alpha": "A佬",
+          "seenAt": "2026-11-29T05:00:25+00:00",
+          "messageId": "dodtwitterbot/41904",
+          "description": "L2 infrastructure built on @Binance . Launch agents that trade perpetual markets.",
+          "text": "L2 infrastructure built on @Binance . Launch agents that trade perpetual markets."
+        }
+      ],
+      "text": " Eidos eidosfoundation L2 infrastructure built on @Binance . Launch agents that trade perpetual markets.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "ELA.fun",
       "account": "Elaa_fun",
       "sources": [
@@ -22337,6 +22371,40 @@
         }
       ],
       "text": " madang / 마당 - A launchpad on GIWA madang_fun Put a ticker on it&#33;\n@GIWA_by_Upbit 기반의 토큰 런치패드\nJoin us: https://t.co/csalWhLTbp\n\n&#036;MADANG token is not yet live. Beware of scams.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Magnet Gang 🧲 🧲",
+      "account": "Magnet_FNF",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-11-29T00:50:24+00:00",
+      "lastSeen": "2026-11-29T00:50:24+00:00",
+      "description": "On-chain raging degen",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Magnet Gang 🧲 🧲",
+          "account": "Magnet_FNF",
+          "alpha": "A佬",
+          "seenAt": "2026-11-29T00:50:24+00:00",
+          "messageId": "dodtwitterbot/41898",
+          "description": "On-chain raging degen",
+          "text": "On-chain raging degen"
+        }
+      ],
+      "text": " Magnet Gang 🧲 🧲 Magnet_FNF On-chain raging degen",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -35589,6 +35657,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Eidos",
+      "x_account": "eidosfoundation",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "L2 infrastructure built on @Binance . Launch agents that trade perpetual markets.",
+      "first_seen_utc": "2026-11-29T05:00:25+00:00",
+      "last_seen_utc": "2026-11-29T05:00:25+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "ELA.fun",
       "x_account": "Elaa_fun",
       "total_mentions": 1,
@@ -37573,6 +37655,20 @@
       "description": "Put a ticker on it&#33;\n@GIWA_by_Upbit 기반의 토큰 런치패드\nJoin us: https://t.co/csalWhLTbp\n\n&#036;MADANG token is not yet live. Beware of scams.",
       "first_seen_utc": "2026-10-31T16:43:42+00:00",
       "last_seen_utc": "2026-10-31T16:43:42+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Magnet Gang 🧲 🧲",
+      "x_account": "Magnet_FNF",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "On-chain raging degen",
+      "first_seen_utc": "2026-11-29T00:50:24+00:00",
+      "last_seen_utc": "2026-11-29T00:50:24+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -40828,12 +40924,12 @@
   "daily": [
     {
       "date": "2026-11-29",
-      "totalRows": 3,
-      "projectCount": 3,
+      "totalRows": 5,
+      "projectCount": 5,
       "focusCount": 0,
-      "candidateCount": 3,
+      "candidateCount": 5,
       "crossSource": 0,
-      "newCount": 3,
+      "newCount": 5,
       "repeatCount": 0,
       "projects": [
         {
@@ -40866,6 +40962,41 @@
             }
           ],
           "text": " Both Both_Markets Launch coins on @MontraXYZ paired with anything on Elysium, on the first launchpad built for it.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Eidos",
+          "account": "eidosfoundation",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-11-29T05:00:25+00:00",
+          "lastSeen": "2026-11-29T05:00:25+00:00",
+          "description": "L2 infrastructure built on @Binance . Launch agents that trade perpetual markets.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Eidos",
+              "account": "eidosfoundation",
+              "alpha": "A佬",
+              "seenAt": "2026-11-29T05:00:25+00:00",
+              "messageId": "dodtwitterbot/41904",
+              "description": "L2 infrastructure built on @Binance . Launch agents that trade perpetual markets.",
+              "text": "L2 infrastructure built on @Binance . Launch agents that trade perpetual markets."
+            }
+          ],
+          "text": " Eidos eidosfoundation L2 infrastructure built on @Binance . Launch agents that trade perpetual markets.",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -40936,6 +41067,41 @@
             }
           ],
           "text": " Lethe getletheprivacy Private HYPE payments on Elysium. Built on audited 0xbow Privacy Pools.\n\nCA: 0x2ba38aa7460c06126eb00fa3e8afeb7b27a3d2a0",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Magnet Gang 🧲 🧲",
+          "account": "Magnet_FNF",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-11-29T00:50:24+00:00",
+          "lastSeen": "2026-11-29T00:50:24+00:00",
+          "description": "On-chain raging degen",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Magnet Gang 🧲 🧲",
+              "account": "Magnet_FNF",
+              "alpha": "A佬",
+              "seenAt": "2026-11-29T00:50:24+00:00",
+              "messageId": "dodtwitterbot/41898",
+              "description": "On-chain raging degen",
+              "text": "On-chain raging degen"
+            }
+          ],
+          "text": " Magnet Gang 🧲 🧲 Magnet_FNF On-chain raging degen",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -77977,469 +78143,474 @@
   ],
   "reports": [
     {
+      "file": "2026-11-29-0931-telegram-update.md",
+      "title": "2026-11-29-0931-telegram-update",
+      "updatedAt": "2026-11-29T09:31:21.518Z"
+    },
+    {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-11-28T22:59:14.205Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.214Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.214Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.214Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.214Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.214Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.214Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.214Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.214Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.214Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.931Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.213Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.212Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.930Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-11-28T22:59:12.211Z"
+      "updatedAt": "2026-11-29T09:31:19.929Z"
     }
   ]
 }
