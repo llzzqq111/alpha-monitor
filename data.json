@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-05T03:10:27.994Z",
+  "generatedAt": "2026-12-05T14:45:20.647Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 42551,
-    "lastMessageAt": "2026-12-05T00:19:30+00:00",
-    "lastCheckedAt": "2026-12-05T03:10:27.773Z",
-    "previousMessageId": 42534,
-    "pagesRead": 1,
-    "messagesRead": 17,
-    "newProjectRecords": 8,
+    "lastMessageId": 42587,
+    "lastMessageAt": "2026-12-05T14:02:05+00:00",
+    "lastCheckedAt": "2026-12-05T14:45:20.325Z",
+    "previousMessageId": 42551,
+    "pagesRead": 2,
+    "messagesRead": 36,
+    "newProjectRecords": 11,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 1387,
+    "telegramRows": 1398,
     "xRows": 0,
-    "projects": 843,
+    "projects": 848,
     "crossSource": 0
   },
   "projects": [
@@ -2466,6 +2466,88 @@
       "avatarUrl": ""
     },
     {
+      "project": "FIST GEN",
+      "account": "FistGen",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "daaaa",
+        "发誓要做永赚大师",
+        "地推雷氏",
+        "守拙",
+        "雷氏"
+      ],
+      "tgAlphas": [
+        "daaaa",
+        "发誓要做永赚大师",
+        "地推雷氏",
+        "守拙",
+        "雷氏"
+      ],
+      "xAlphas": [],
+      "mentions": 5,
+      "firstSeen": "2026-11-09T08:35:26+00:00",
+      "lastSeen": "2026-12-05T10:27:04+00:00",
+      "description": "FIST-powered launchpad for creating and trading tokens on BSC. Liquidity on @PancakeFi .\nPlatform: https://t.co/BL22RhEww3",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "FIST GEN",
+          "account": "FistGen",
+          "alpha": "雷氏",
+          "seenAt": "2026-11-09T08:35:26+00:00",
+          "messageId": "dodtwitterbot/40314",
+          "description": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC.",
+          "text": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC."
+        },
+        {
+          "source": "TG",
+          "project": "FIST GEN",
+          "account": "FistGen",
+          "alpha": "地推雷氏",
+          "seenAt": "2026-11-30T19:34:18+00:00",
+          "messageId": "dodtwitterbot/42098",
+          "description": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC.",
+          "text": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC."
+        },
+        {
+          "source": "TG",
+          "project": "FIST GEN",
+          "account": "FistGen",
+          "alpha": "daaaa",
+          "seenAt": "2026-12-04T13:13:29+00:00",
+          "messageId": "dodtwitterbot/42491",
+          "description": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC.",
+          "text": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC."
+        },
+        {
+          "source": "TG",
+          "project": "FIST GEN",
+          "account": "FistGen",
+          "alpha": "守拙",
+          "seenAt": "2026-12-04T13:35:28+00:00",
+          "messageId": "dodtwitterbot/42492",
+          "description": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC.",
+          "text": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC."
+        },
+        {
+          "source": "TG",
+          "project": "FIST GEN",
+          "account": "FistGen",
+          "alpha": "发誓要做永赚大师",
+          "seenAt": "2026-12-05T10:27:04+00:00",
+          "messageId": "dodtwitterbot/42571",
+          "description": "FIST-powered launchpad for creating and trading tokens on BSC. Liquidity on @PancakeFi .\nPlatform: https://t.co/BL22RhEww3",
+          "text": "FIST-powered launchpad for creating and trading tokens on BSC. Liquidity on @PancakeFi .\nPlatform: https://t.co/BL22RhEww3"
+        }
+      ],
+      "text": " FIST GEN FistGen FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC. FIST GEN FistGen FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC. FIST GEN FistGen FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC. FIST GEN FistGen FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC. FIST GEN FistGen FIST-powered launchpad for creating and trading tokens on BSC. Liquidity on @PancakeFi .\nPlatform: https://t.co/BL22RhEww3",
+      "score": 10,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Korini",
       "account": "Korinitrade",
       "sources": [
@@ -3525,76 +3607,6 @@
         }
       ],
       "text": " EQX Labs eqxlabs Tokenized spot U.S. equities built natively for @HyperliquidX .\n\n1:1 Backed. Institutional Custody. Permissionless trading. 24/7/365. EQX Labs eqxlabs Tokenized spot U.S. equities built natively for @HyperliquidX .\n\n1:1 Backed. Institutional Custody. Permissionless trading. 24/7/365. EQX Labs eqxlabs Tokenized spot U.S. equities built natively for @HyperliquidX .\n\n1:1 Backed. Institutional Custody. Permissionless trading. 24/7/365. EQX Labs eqxlabs Tokenized spot U.S. equities built natively for @HyperliquidX .\n\n1:1 Backed. Institutional Custody. Permissionless trading. 24/7/365.",
-      "score": 8,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
-      "project": "FIST GEN",
-      "account": "FistGen",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "daaaa",
-        "地推雷氏",
-        "守拙",
-        "雷氏"
-      ],
-      "tgAlphas": [
-        "daaaa",
-        "地推雷氏",
-        "守拙",
-        "雷氏"
-      ],
-      "xAlphas": [],
-      "mentions": 4,
-      "firstSeen": "2026-11-09T08:35:26+00:00",
-      "lastSeen": "2026-12-04T13:35:28+00:00",
-      "description": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "FIST GEN",
-          "account": "FistGen",
-          "alpha": "雷氏",
-          "seenAt": "2026-11-09T08:35:26+00:00",
-          "messageId": "dodtwitterbot/40314",
-          "description": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC.",
-          "text": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC."
-        },
-        {
-          "source": "TG",
-          "project": "FIST GEN",
-          "account": "FistGen",
-          "alpha": "地推雷氏",
-          "seenAt": "2026-11-30T19:34:18+00:00",
-          "messageId": "dodtwitterbot/42098",
-          "description": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC.",
-          "text": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC."
-        },
-        {
-          "source": "TG",
-          "project": "FIST GEN",
-          "account": "FistGen",
-          "alpha": "daaaa",
-          "seenAt": "2026-12-04T13:13:29+00:00",
-          "messageId": "dodtwitterbot/42491",
-          "description": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC.",
-          "text": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC."
-        },
-        {
-          "source": "TG",
-          "project": "FIST GEN",
-          "account": "FistGen",
-          "alpha": "守拙",
-          "seenAt": "2026-12-04T13:35:28+00:00",
-          "messageId": "dodtwitterbot/42492",
-          "description": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC.",
-          "text": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC."
-        }
-      ],
-      "text": " FIST GEN FistGen FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC. FIST GEN FistGen FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC. FIST GEN FistGen FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC. FIST GEN FistGen FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC.",
       "score": 8,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -7668,6 +7680,64 @@
       "avatarUrl": ""
     },
     {
+      "project": "OwnFlow",
+      "account": "ownflowfi",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "lakka",
+        "unsynned",
+        "well"
+      ],
+      "tgAlphas": [
+        "lakka",
+        "unsynned",
+        "well"
+      ],
+      "xAlphas": [],
+      "mentions": 3,
+      "firstSeen": "2026-11-30T12:56:54+00:00",
+      "lastSeen": "2026-12-05T07:29:35+00:00",
+      "description": "Turn every payment into ownership.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "OwnFlow",
+          "account": "ownflowfi",
+          "alpha": "lakka",
+          "seenAt": "2026-11-30T12:56:54+00:00",
+          "messageId": "dodtwitterbot/42044",
+          "description": "Turn every payment into ownership.",
+          "text": "Turn every payment into ownership."
+        },
+        {
+          "source": "TG",
+          "project": "OwnFlow",
+          "account": "ownflowfi",
+          "alpha": "unsynned",
+          "seenAt": "2026-12-04T21:27:31+00:00",
+          "messageId": "dodtwitterbot/42549",
+          "description": "Turn every payment into ownership.",
+          "text": "Turn every payment into ownership."
+        },
+        {
+          "source": "TG",
+          "project": "OwnFlow",
+          "account": "ownflowfi",
+          "alpha": "well",
+          "seenAt": "2026-12-05T07:29:35+00:00",
+          "messageId": "dodtwitterbot/42561",
+          "description": "Turn every payment into ownership.",
+          "text": "Turn every payment into ownership."
+        }
+      ],
+      "text": " OwnFlow ownflowfi Turn every payment into ownership. OwnFlow ownflowfi Turn every payment into ownership. OwnFlow ownflowfi Turn every payment into ownership.",
+      "score": 6,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Peak Deploy",
       "account": "peakdeploy",
       "sources": [
@@ -10730,6 +10800,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "Efficient",
+      "account": "EfficientDEX",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "unsynned",
+        "well"
+      ],
+      "tgAlphas": [
+        "unsynned",
+        "well"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-04T21:27:26+00:00",
+      "lastSeen": "2026-12-05T07:30:36+00:00",
+      "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Efficient",
+          "account": "EfficientDEX",
+          "alpha": "unsynned",
+          "seenAt": "2026-12-04T21:27:26+00:00",
+          "messageId": "dodtwitterbot/42545",
+          "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
+          "text": "Coming soon.\n\nBuilt by @foreverlong_io ."
+        },
+        {
+          "source": "TG",
+          "project": "Efficient",
+          "account": "EfficientDEX",
+          "alpha": "well",
+          "seenAt": "2026-12-05T07:30:36+00:00",
+          "messageId": "dodtwitterbot/42562",
+          "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
+          "text": "Coming soon.\n\nBuilt by @foreverlong_io ."
+        }
+      ],
+      "text": " Efficient EfficientDEX Coming soon.\n\nBuilt by @foreverlong_io . Efficient EfficientDEX Coming soon.\n\nBuilt by @foreverlong_io .",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Elevate",
       "account": "elevatepad",
       "sources": [
@@ -11880,6 +11996,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "Helius Labs",
+      "account": "HeliusLabsInc",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "unsynned",
+        "well"
+      ],
+      "tgAlphas": [
+        "unsynned",
+        "well"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-04T21:26:27+00:00",
+      "lastSeen": "2026-12-05T07:29:35+00:00",
+      "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Helius Labs",
+          "account": "HeliusLabsInc",
+          "alpha": "unsynned",
+          "seenAt": "2026-12-04T21:26:27+00:00",
+          "messageId": "dodtwitterbot/42541",
+          "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
+          "text": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more"
+        },
+        {
+          "source": "TG",
+          "project": "Helius Labs",
+          "account": "HeliusLabsInc",
+          "alpha": "well",
+          "seenAt": "2026-12-05T07:29:35+00:00",
+          "messageId": "dodtwitterbot/42560",
+          "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
+          "text": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more"
+        }
+      ],
+      "text": " Helius Labs HeliusLabsInc Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more Helius Labs HeliusLabsInc Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Home Of Elysium",
       "account": "HomeELYSIUM",
       "sources": [
@@ -12013,6 +12175,52 @@
         }
       ],
       "text": " hypecurve thehypecurve a reflexive economic architecture built on HYPE mechanics, bending market activity into autonomous execution and supply decay. hypecurve thehypecurve a reflexive economic architecture built on HYPE mechanics, bending market activity into autonomous execution and supply decay.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Hypervolic",
+      "account": "hypervolic_x",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "unsynned",
+        "well"
+      ],
+      "tgAlphas": [
+        "unsynned",
+        "well"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-04T21:27:26+00:00",
+      "lastSeen": "2026-12-05T07:30:36+00:00",
+      "description": "Options on prediction markets.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Hypervolic",
+          "account": "hypervolic_x",
+          "alpha": "unsynned",
+          "seenAt": "2026-12-04T21:27:26+00:00",
+          "messageId": "dodtwitterbot/42544",
+          "description": "Options on prediction markets.",
+          "text": "Options on prediction markets."
+        },
+        {
+          "source": "TG",
+          "project": "Hypervolic",
+          "account": "hypervolic_x",
+          "alpha": "well",
+          "seenAt": "2026-12-05T07:30:36+00:00",
+          "messageId": "dodtwitterbot/42563",
+          "description": "Options on prediction markets.",
+          "text": "Options on prediction markets."
+        }
+      ],
+      "text": " Hypervolic hypervolic_x Options on prediction markets. Hypervolic hypervolic_x Options on prediction markets.",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -13853,52 +14061,6 @@
         }
       ],
       "text": " Ovus Launchpad Ovusdotfun The first innovative launchpad on Solana with anti-rug mechanics. Ovus Launchpad Ovusdotfun The first innovative launchpad on Solana with anti-rug mechanics. NRT : Non-Ruggable Tokens Coming 🔜",
-      "score": 4,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
-      "project": "OwnFlow",
-      "account": "ownflowfi",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "lakka",
-        "unsynned"
-      ],
-      "tgAlphas": [
-        "lakka",
-        "unsynned"
-      ],
-      "xAlphas": [],
-      "mentions": 2,
-      "firstSeen": "2026-11-30T12:56:54+00:00",
-      "lastSeen": "2026-12-04T21:27:31+00:00",
-      "description": "Turn every payment into ownership.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "OwnFlow",
-          "account": "ownflowfi",
-          "alpha": "lakka",
-          "seenAt": "2026-11-30T12:56:54+00:00",
-          "messageId": "dodtwitterbot/42044",
-          "description": "Turn every payment into ownership.",
-          "text": "Turn every payment into ownership."
-        },
-        {
-          "source": "TG",
-          "project": "OwnFlow",
-          "account": "ownflowfi",
-          "alpha": "unsynned",
-          "seenAt": "2026-12-04T21:27:31+00:00",
-          "messageId": "dodtwitterbot/42549",
-          "description": "Turn every payment into ownership.",
-          "text": "Turn every payment into ownership."
-        }
-      ],
-      "text": " OwnFlow ownflowfi Turn every payment into ownership. OwnFlow ownflowfi Turn every payment into ownership.",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -16061,6 +16223,52 @@
         }
       ],
       "text": " Zerror Zerror_Protocol A next-generation hybrid exchange on Zero. AMM + Orderbook, intelligent liquidity routing and verifiable onchain settlement on @LayerZero_Core Zerror Zerror_Protocol A next-generation hybrid exchange on Zero. AMM + Orderbook, intelligent liquidity routing and verifiable onchain settlement on @LayerZero_Core",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "zk- 🦈",
+      "account": "ZK_shark",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "wake-wake",
+        "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）"
+      ],
+      "tgAlphas": [
+        "wake-wake",
+        "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-05T04:43:08+00:00",
+      "lastSeen": "2026-12-05T13:09:59+00:00",
+      "description": "@Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "zk- 🦈",
+          "account": "ZK_shark",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-05T04:43:08+00:00",
+          "messageId": "dodtwitterbot/42553",
+          "description": "@Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz",
+          "text": "@Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz"
+        },
+        {
+          "source": "TG",
+          "project": "zk- 🦈",
+          "account": "ZK_shark",
+          "alpha": "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）",
+          "seenAt": "2026-12-05T13:09:59+00:00",
+          "messageId": "dodtwitterbot/42583",
+          "description": "@Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz",
+          "text": "@Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz"
+        }
+      ],
+      "text": " zk- 🦈 ZK_shark @Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz zk- 🦈 ZK_shark @Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -20250,40 +20458,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Efficient",
-      "account": "EfficientDEX",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "unsynned"
-      ],
-      "tgAlphas": [
-        "unsynned"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-04T21:27:26+00:00",
-      "lastSeen": "2026-12-04T21:27:26+00:00",
-      "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Efficient",
-          "account": "EfficientDEX",
-          "alpha": "unsynned",
-          "seenAt": "2026-12-04T21:27:26+00:00",
-          "messageId": "dodtwitterbot/42545",
-          "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
-          "text": "Coming soon.\n\nBuilt by @foreverlong_io ."
-        }
-      ],
-      "text": " Efficient EfficientDEX Coming soon.\n\nBuilt by @foreverlong_io .",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
       "project": "Eidos",
       "account": "eidosfoundation",
       "sources": [
@@ -22800,40 +22974,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Helius Labs",
-      "account": "HeliusLabsInc",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "unsynned"
-      ],
-      "tgAlphas": [
-        "unsynned"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-04T21:26:27+00:00",
-      "lastSeen": "2026-12-04T21:26:27+00:00",
-      "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Helius Labs",
-          "account": "HeliusLabsInc",
-          "alpha": "unsynned",
-          "seenAt": "2026-12-04T21:26:27+00:00",
-          "messageId": "dodtwitterbot/42541",
-          "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
-          "text": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more"
-        }
-      ],
-      "text": " Helius Labs HeliusLabsInc Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
       "project": "herdr",
       "account": "herdrdev",
       "sources": [
@@ -23645,40 +23785,6 @@
         }
       ],
       "text": " Hyperodds UseHyperodds Terminal for @HyperliquidX outcome markets.",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Hypervolic",
-      "account": "hypervolic_x",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "unsynned"
-      ],
-      "tgAlphas": [
-        "unsynned"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-04T21:27:26+00:00",
-      "lastSeen": "2026-12-04T21:27:26+00:00",
-      "description": "Options on prediction markets.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Hypervolic",
-          "account": "hypervolic_x",
-          "alpha": "unsynned",
-          "seenAt": "2026-12-04T21:27:26+00:00",
-          "messageId": "dodtwitterbot/42544",
-          "description": "Options on prediction markets.",
-          "text": "Options on prediction markets."
-        }
-      ],
-      "text": " Hypervolic hypervolic_x Options on prediction markets.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -27934,6 +28040,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Ord Dropz",
+      "account": "Ord_Dropz",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "speest 💎"
+      ],
+      "tgAlphas": [
+        "speest 💎"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-05T10:07:17+00:00",
+      "lastSeen": "2026-12-05T10:07:17+00:00",
+      "description": "The home for Bitcoin Ordinals ⚡ Launchpad · Marketplace · Auctions · Rare Sats. Mint, trade & collect digital artifacts on Bitcoin.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Ord Dropz",
+          "account": "Ord_Dropz",
+          "alpha": "speest 💎",
+          "seenAt": "2026-12-05T10:07:17+00:00",
+          "messageId": "dodtwitterbot/42568",
+          "description": "The home for Bitcoin Ordinals ⚡ Launchpad · Marketplace · Auctions · Rare Sats. Mint, trade & collect digital artifacts on Bitcoin.",
+          "text": "The home for Bitcoin Ordinals ⚡ Launchpad · Marketplace · Auctions · Rare Sats. Mint, trade & collect digital artifacts on Bitcoin."
+        }
+      ],
+      "text": " Ord Dropz Ord_Dropz The home for Bitcoin Ordinals ⚡ Launchpad · Marketplace · Auctions · Rare Sats. Mint, trade & collect digital artifacts on Bitcoin.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Orderly",
       "account": "OrderlyNetwork",
       "sources": [
@@ -27963,6 +28103,40 @@
         }
       ],
       "text": " Orderly OrderlyNetwork Own the Exchange.\n\nLaunch your own perp DEX in minutes: https://t.co/1lIlmAUeRn\n\nJoin Raydium, WOOFi, Vanta, and 450+ more&#33;",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "OrdVibeHQ ⚡",
+      "account": "OrdVibeHQ",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "wake-wake"
+      ],
+      "tgAlphas": [
+        "wake-wake"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-05T04:47:15+00:00",
+      "lastSeen": "2026-12-05T04:47:15+00:00",
+      "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "OrdVibeHQ ⚡",
+          "account": "OrdVibeHQ",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-05T04:47:15+00:00",
+          "messageId": "dodtwitterbot/42554",
+          "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
+          "text": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again."
+        }
+      ],
+      "text": " OrdVibeHQ ⚡ OrdVibeHQ HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -29459,6 +29633,40 @@
         }
       ],
       "text": " Radian RadianDotAG Perps market making starts here. Built on @Enter_Elysium",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "RAF",
+      "account": "RAF_BTC",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）"
+      ],
+      "tgAlphas": [
+        "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-05T13:02:08+00:00",
+      "lastSeen": "2026-12-05T13:02:08+00:00",
+      "description": "Building everything. Staying on-chain.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "RAF",
+          "account": "RAF_BTC",
+          "alpha": "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）",
+          "seenAt": "2026-12-05T13:02:08+00:00",
+          "messageId": "dodtwitterbot/42581",
+          "description": "Building everything. Staying on-chain.",
+          "text": "Building everything. Staying on-chain."
+        }
+      ],
+      "text": " RAF RAF_BTC Building everything. Staying on-chain.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -31159,6 +31367,40 @@
         }
       ],
       "text": " Solana Labs solanalabs Solana Labs is a technology company that develops and invests in web3 products and the builder of @SolanaMobile .",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Solid Intel 📡",
+      "account": "solidintel_x",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-05T11:04:53+00:00",
+      "lastSeen": "2026-12-05T11:04:53+00:00",
+      "description": "Independent, fact-driven coverage of Finance, Macro, Geopolitics & Crypto. Team-curated, market-moving news. An initiative by @solidtradesz",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Solid Intel 📡",
+          "account": "solidintel_x",
+          "alpha": "守拙",
+          "seenAt": "2026-12-05T11:04:53+00:00",
+          "messageId": "dodtwitterbot/42573",
+          "description": "Independent, fact-driven coverage of Finance, Macro, Geopolitics & Crypto. Team-curated, market-moving news. An initiative by @solidtradesz",
+          "text": "Independent, fact-driven coverage of Finance, Macro, Geopolitics & Crypto. Team-curated, market-moving news. An initiative by @solidtradesz"
+        }
+      ],
+      "text": " Solid Intel 📡 solidintel_x Independent, fact-driven coverage of Finance, Macro, Geopolitics & Crypto. Team-curated, market-moving news. An initiative by @solidtradesz",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -35697,6 +35939,24 @@
       "avatarUrl": ""
     },
     {
+      "project": "FIST GEN",
+      "x_account": "FistGen",
+      "total_mentions": 5,
+      "unique_alphas": 5,
+      "alphas": [
+        "daaaa",
+        "发誓要做永赚大师",
+        "地推雷氏",
+        "守拙",
+        "雷氏"
+      ],
+      "description": "FIST-powered launchpad for creating and trading tokens on BSC. Liquidity on @PancakeFi .\nPlatform: https://t.co/BL22RhEww3",
+      "first_seen_utc": "2026-11-09T08:35:26+00:00",
+      "last_seen_utc": "2026-12-05T10:27:04+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
       "project": "Korini",
       "x_account": "Korinitrade",
       "total_mentions": 5,
@@ -35938,23 +36198,6 @@
       "description": "Tokenized spot U.S. equities built natively for @HyperliquidX .\n\n1:1 Backed. Institutional Custody. Permissionless trading. 24/7/365.",
       "first_seen_utc": "2026-10-30T15:10:48+00:00",
       "last_seen_utc": "2026-11-05T11:54:33+00:00",
-      "status": "priority",
-      "avatarUrl": ""
-    },
-    {
-      "project": "FIST GEN",
-      "x_account": "FistGen",
-      "total_mentions": 4,
-      "unique_alphas": 4,
-      "alphas": [
-        "daaaa",
-        "地推雷氏",
-        "守拙",
-        "雷氏"
-      ],
-      "description": "FIST GEN is a FIST-powered launchpad designed to simplify token creation and trading on BSC.",
-      "first_seen_utc": "2026-11-09T08:35:26+00:00",
-      "last_seen_utc": "2026-12-04T13:35:28+00:00",
       "status": "priority",
       "avatarUrl": ""
     },
@@ -37035,6 +37278,22 @@
       "avatarUrl": ""
     },
     {
+      "project": "OwnFlow",
+      "x_account": "ownflowfi",
+      "total_mentions": 3,
+      "unique_alphas": 3,
+      "alphas": [
+        "lakka",
+        "unsynned",
+        "well"
+      ],
+      "description": "Turn every payment into ownership.",
+      "first_seen_utc": "2026-11-30T12:56:54+00:00",
+      "last_seen_utc": "2026-12-05T07:29:35+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
       "project": "Peak Deploy",
       "x_account": "peakdeploy",
       "total_mentions": 3,
@@ -37949,6 +38208,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "Efficient",
+      "x_account": "EfficientDEX",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "unsynned",
+        "well"
+      ],
+      "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
+      "first_seen_utc": "2026-12-04T21:27:26+00:00",
+      "last_seen_utc": "2026-12-05T07:30:36+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Elevate",
       "x_account": "elevatepad",
       "total_mentions": 2,
@@ -38324,6 +38598,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "Helius Labs",
+      "x_account": "HeliusLabsInc",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "unsynned",
+        "well"
+      ],
+      "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
+      "first_seen_utc": "2026-12-04T21:26:27+00:00",
+      "last_seen_utc": "2026-12-05T07:29:35+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Home Of Elysium",
       "x_account": "HomeELYSIUM",
       "total_mentions": 2,
@@ -38365,6 +38654,21 @@
       "description": "a reflexive economic architecture built on HYPE mechanics, bending market activity into autonomous execution and supply decay.",
       "first_seen_utc": "2026-11-01T16:36:27+00:00",
       "last_seen_utc": "2026-11-01T16:43:33+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Hypervolic",
+      "x_account": "hypervolic_x",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "unsynned",
+        "well"
+      ],
+      "description": "Options on prediction markets.",
+      "first_seen_utc": "2026-12-04T21:27:26+00:00",
+      "last_seen_utc": "2026-12-05T07:30:36+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -38965,21 +39269,6 @@
       "description": "The first innovative launchpad on Solana with anti-rug mechanics. NRT : Non-Ruggable Tokens Coming 🔜",
       "first_seen_utc": "2026-11-27T06:25:06+00:00",
       "last_seen_utc": "2026-11-30T08:50:11+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "OwnFlow",
-      "x_account": "ownflowfi",
-      "total_mentions": 2,
-      "unique_alphas": 2,
-      "alphas": [
-        "lakka",
-        "unsynned"
-      ],
-      "description": "Turn every payment into ownership.",
-      "first_seen_utc": "2026-11-30T12:56:54+00:00",
-      "last_seen_utc": "2026-12-04T21:27:31+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -39685,6 +39974,21 @@
       "description": "A next-generation hybrid exchange on Zero. AMM + Orderbook, intelligent liquidity routing and verifiable onchain settlement on @LayerZero_Core",
       "first_seen_utc": "2026-11-15T04:42:47+00:00",
       "last_seen_utc": "2026-12-03T01:34:07+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "zk- 🦈",
+      "x_account": "ZK_shark",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "wake-wake",
+        "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）"
+      ],
+      "description": "@Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz",
+      "first_seen_utc": "2026-12-05T04:43:08+00:00",
+      "last_seen_utc": "2026-12-05T13:09:59+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -41400,20 +41704,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Efficient",
-      "x_account": "EfficientDEX",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "unsynned"
-      ],
-      "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
-      "first_seen_utc": "2026-12-04T21:27:26+00:00",
-      "last_seen_utc": "2026-12-04T21:27:26+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
       "project": "Eidos",
       "x_account": "eidosfoundation",
       "total_mentions": 1,
@@ -42450,20 +42740,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Helius Labs",
-      "x_account": "HeliusLabsInc",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "unsynned"
-      ],
-      "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
-      "first_seen_utc": "2026-12-04T21:26:27+00:00",
-      "last_seen_utc": "2026-12-04T21:26:27+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
       "project": "herdr",
       "x_account": "herdrdev",
       "total_mentions": 1,
@@ -42796,20 +43072,6 @@
       "description": "Terminal for @HyperliquidX outcome markets.",
       "first_seen_utc": "2026-11-25T07:47:37+00:00",
       "last_seen_utc": "2026-11-25T07:47:37+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Hypervolic",
-      "x_account": "hypervolic_x",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "unsynned"
-      ],
-      "description": "Options on prediction markets.",
-      "first_seen_utc": "2026-12-04T21:27:26+00:00",
-      "last_seen_utc": "2026-12-04T21:27:26+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -44564,6 +44826,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Ord Dropz",
+      "x_account": "Ord_Dropz",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "speest 💎"
+      ],
+      "description": "The home for Bitcoin Ordinals ⚡ Launchpad · Marketplace · Auctions · Rare Sats. Mint, trade & collect digital artifacts on Bitcoin.",
+      "first_seen_utc": "2026-12-05T10:07:17+00:00",
+      "last_seen_utc": "2026-12-05T10:07:17+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Orderly",
       "x_account": "OrderlyNetwork",
       "total_mentions": 1,
@@ -44574,6 +44850,20 @@
       "description": "Own the Exchange.\n\nLaunch your own perp DEX in minutes: https://t.co/1lIlmAUeRn\n\nJoin Raydium, WOOFi, Vanta, and 450+ more&#33;",
       "first_seen_utc": "2026-11-04T11:38:10+00:00",
       "last_seen_utc": "2026-11-04T11:38:10+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "OrdVibeHQ ⚡",
+      "x_account": "OrdVibeHQ",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "wake-wake"
+      ],
+      "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
+      "first_seen_utc": "2026-12-05T04:47:15+00:00",
+      "last_seen_utc": "2026-12-05T04:47:15+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -45190,6 +45480,20 @@
       "description": "Perps market making starts here. Built on @Enter_Elysium",
       "first_seen_utc": "2026-11-06T10:04:58+00:00",
       "last_seen_utc": "2026-11-06T10:04:58+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "RAF",
+      "x_account": "RAF_BTC",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）"
+      ],
+      "description": "Building everything. Staying on-chain.",
+      "first_seen_utc": "2026-12-05T13:02:08+00:00",
+      "last_seen_utc": "2026-12-05T13:02:08+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -45890,6 +46194,20 @@
       "description": "Solana Labs is a technology company that develops and invests in web3 products and the builder of @SolanaMobile .",
       "first_seen_utc": "2026-11-05T23:03:56+00:00",
       "last_seen_utc": "2026-11-05T23:03:56+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Solid Intel 📡",
+      "x_account": "solidintel_x",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "Independent, fact-driven coverage of Finance, Macro, Geopolitics & Crypto. Team-curated, market-moving news. An initiative by @solidtradesz",
+      "first_seen_utc": "2026-12-05T11:04:53+00:00",
+      "last_seen_utc": "2026-12-05T11:04:53+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -47563,14 +47881,202 @@
   "daily": [
     {
       "date": "2026-12-05",
-      "totalRows": 19,
-      "projectCount": 18,
-      "focusCount": 1,
-      "candidateCount": 17,
+      "totalRows": 30,
+      "projectCount": 24,
+      "focusCount": 6,
+      "candidateCount": 18,
       "crossSource": 0,
-      "newCount": 15,
-      "repeatCount": 3,
+      "newCount": 20,
+      "repeatCount": 4,
       "projects": [
+        {
+          "project": "Efficient",
+          "account": "EfficientDEX",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "unsynned",
+            "well"
+          ],
+          "tgAlphas": [
+            "unsynned",
+            "well"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-04T21:27:26+00:00",
+          "lastSeen": "2026-12-05T07:30:36+00:00",
+          "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Efficient",
+              "account": "EfficientDEX",
+              "alpha": "unsynned",
+              "seenAt": "2026-12-04T21:27:26+00:00",
+              "messageId": "dodtwitterbot/42545",
+              "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
+              "text": "Coming soon.\n\nBuilt by @foreverlong_io ."
+            },
+            {
+              "source": "TG",
+              "project": "Efficient",
+              "account": "EfficientDEX",
+              "alpha": "well",
+              "seenAt": "2026-12-05T07:30:36+00:00",
+              "messageId": "dodtwitterbot/42562",
+              "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
+              "text": "Coming soon.\n\nBuilt by @foreverlong_io ."
+            }
+          ],
+          "text": " Efficient EfficientDEX Coming soon.\n\nBuilt by @foreverlong_io . Efficient EfficientDEX Coming soon.\n\nBuilt by @foreverlong_io .",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Helius Labs",
+          "account": "HeliusLabsInc",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "unsynned",
+            "well"
+          ],
+          "tgAlphas": [
+            "unsynned",
+            "well"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-04T21:26:27+00:00",
+          "lastSeen": "2026-12-05T07:29:35+00:00",
+          "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Helius Labs",
+              "account": "HeliusLabsInc",
+              "alpha": "unsynned",
+              "seenAt": "2026-12-04T21:26:27+00:00",
+              "messageId": "dodtwitterbot/42541",
+              "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
+              "text": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more"
+            },
+            {
+              "source": "TG",
+              "project": "Helius Labs",
+              "account": "HeliusLabsInc",
+              "alpha": "well",
+              "seenAt": "2026-12-05T07:29:35+00:00",
+              "messageId": "dodtwitterbot/42560",
+              "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
+              "text": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more"
+            }
+          ],
+          "text": " Helius Labs HeliusLabsInc Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more Helius Labs HeliusLabsInc Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Hypervolic",
+          "account": "hypervolic_x",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "unsynned",
+            "well"
+          ],
+          "tgAlphas": [
+            "unsynned",
+            "well"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-04T21:27:26+00:00",
+          "lastSeen": "2026-12-05T07:30:36+00:00",
+          "description": "Options on prediction markets.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Hypervolic",
+              "account": "hypervolic_x",
+              "alpha": "unsynned",
+              "seenAt": "2026-12-04T21:27:26+00:00",
+              "messageId": "dodtwitterbot/42544",
+              "description": "Options on prediction markets.",
+              "text": "Options on prediction markets."
+            },
+            {
+              "source": "TG",
+              "project": "Hypervolic",
+              "account": "hypervolic_x",
+              "alpha": "well",
+              "seenAt": "2026-12-05T07:30:36+00:00",
+              "messageId": "dodtwitterbot/42563",
+              "description": "Options on prediction markets.",
+              "text": "Options on prediction markets."
+            }
+          ],
+          "text": " Hypervolic hypervolic_x Options on prediction markets. Hypervolic hypervolic_x Options on prediction markets.",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "OwnFlow",
+          "account": "ownflowfi",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "unsynned",
+            "well"
+          ],
+          "tgAlphas": [
+            "unsynned",
+            "well"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-04T21:27:31+00:00",
+          "lastSeen": "2026-12-05T07:29:35+00:00",
+          "description": "Turn every payment into ownership.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "OwnFlow",
+              "account": "ownflowfi",
+              "alpha": "unsynned",
+              "seenAt": "2026-12-04T21:27:31+00:00",
+              "messageId": "dodtwitterbot/42549",
+              "description": "Turn every payment into ownership.",
+              "text": "Turn every payment into ownership."
+            },
+            {
+              "source": "TG",
+              "project": "OwnFlow",
+              "account": "ownflowfi",
+              "alpha": "well",
+              "seenAt": "2026-12-05T07:29:35+00:00",
+              "messageId": "dodtwitterbot/42561",
+              "description": "Turn every payment into ownership.",
+              "text": "Turn every payment into ownership."
+            }
+          ],
+          "text": " OwnFlow ownflowfi Turn every payment into ownership. OwnFlow ownflowfi Turn every payment into ownership.",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
         {
           "project": "TacPad",
           "account": "TacPadfun",
@@ -47613,6 +48119,53 @@
             }
           ],
           "text": " TacPad TacPadfun TacPad is the native launchpad for &#036;TAC on Ethereum. Every launch has a fixed supply of 21,000,000, and gas is paid in TAC — no ETH required. TacPad TacPadfun TacPad is the native launchpad for &#036;TAC on Ethereum. Every launch has a fixed supply of 21,000,000, and gas is paid in TAC — no ETH required.",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "zk- 🦈",
+          "account": "ZK_shark",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "wake-wake",
+            "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）"
+          ],
+          "tgAlphas": [
+            "wake-wake",
+            "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-05T04:43:08+00:00",
+          "lastSeen": "2026-12-05T13:09:59+00:00",
+          "description": "@Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "zk- 🦈",
+              "account": "ZK_shark",
+              "alpha": "wake-wake",
+              "seenAt": "2026-12-05T04:43:08+00:00",
+              "messageId": "dodtwitterbot/42553",
+              "description": "@Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz",
+              "text": "@Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz"
+            },
+            {
+              "source": "TG",
+              "project": "zk- 🦈",
+              "account": "ZK_shark",
+              "alpha": "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）",
+              "seenAt": "2026-12-05T13:09:59+00:00",
+              "messageId": "dodtwitterbot/42583",
+              "description": "@Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz",
+              "text": "@Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz"
+            }
+          ],
+          "text": " zk- 🦈 ZK_shark @Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz zk- 🦈 ZK_shark @Parasite_wtf\n_̴̡̧̧̢̧̭̺̣͖̬̲̹̬̭̰̘̫͎̹͓̹̮͔̩̦̫̮̰͕̝̝̲̺͚̪̝̰̲̩̹̱̤͒̄̀̅̍͐̓̀͊̌̍̎̐̔͋̆̈́̽̀̓̀̀̾́̾̑͗́̉̃̎̾͑̆̓̀̒̎̈́͋͜ͅ @OrdinalMaxiBiz",
           "score": 4,
           "displayTier": "focus",
           "avatarUrl": "",
@@ -47794,39 +48347,39 @@
           "dayStatus": "new"
         },
         {
-          "project": "Efficient",
-          "account": "EfficientDEX",
+          "project": "FIST GEN",
+          "account": "FistGen",
           "sources": [
             "TG"
           ],
           "alphas": [
-            "unsynned"
+            "发誓要做永赚大师"
           ],
           "tgAlphas": [
-            "unsynned"
+            "发誓要做永赚大师"
           ],
           "xAlphas": [],
           "mentions": 1,
-          "firstSeen": "2026-12-04T21:27:26+00:00",
-          "lastSeen": "2026-12-04T21:27:26+00:00",
-          "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
+          "firstSeen": "2026-12-05T10:27:04+00:00",
+          "lastSeen": "2026-12-05T10:27:04+00:00",
+          "description": "FIST-powered launchpad for creating and trading tokens on BSC. Liquidity on @PancakeFi .\nPlatform: https://t.co/BL22RhEww3",
           "rows": [
             {
               "source": "TG",
-              "project": "Efficient",
-              "account": "EfficientDEX",
-              "alpha": "unsynned",
-              "seenAt": "2026-12-04T21:27:26+00:00",
-              "messageId": "dodtwitterbot/42545",
-              "description": "Coming soon.\n\nBuilt by @foreverlong_io .",
-              "text": "Coming soon.\n\nBuilt by @foreverlong_io ."
+              "project": "FIST GEN",
+              "account": "FistGen",
+              "alpha": "发誓要做永赚大师",
+              "seenAt": "2026-12-05T10:27:04+00:00",
+              "messageId": "dodtwitterbot/42571",
+              "description": "FIST-powered launchpad for creating and trading tokens on BSC. Liquidity on @PancakeFi .\nPlatform: https://t.co/BL22RhEww3",
+              "text": "FIST-powered launchpad for creating and trading tokens on BSC. Liquidity on @PancakeFi .\nPlatform: https://t.co/BL22RhEww3"
             }
           ],
-          "text": " Efficient EfficientDEX Coming soon.\n\nBuilt by @foreverlong_io .",
+          "text": " FIST GEN FistGen FIST-powered launchpad for creating and trading tokens on BSC. Liquidity on @PancakeFi .\nPlatform: https://t.co/BL22RhEww3",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
-          "dayStatus": "new"
+          "dayStatus": "repeat"
         },
         {
           "project": "Gelatodotfund",
@@ -47858,76 +48411,6 @@
             }
           ],
           "text": " Gelatodotfund gelatodotfund Solana prop trading, served fresh.",
-          "score": 2,
-          "displayTier": "candidate",
-          "avatarUrl": "",
-          "dayStatus": "new"
-        },
-        {
-          "project": "Helius Labs",
-          "account": "HeliusLabsInc",
-          "sources": [
-            "TG"
-          ],
-          "alphas": [
-            "unsynned"
-          ],
-          "tgAlphas": [
-            "unsynned"
-          ],
-          "xAlphas": [],
-          "mentions": 1,
-          "firstSeen": "2026-12-04T21:26:27+00:00",
-          "lastSeen": "2026-12-04T21:26:27+00:00",
-          "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
-          "rows": [
-            {
-              "source": "TG",
-              "project": "Helius Labs",
-              "account": "HeliusLabsInc",
-              "alpha": "unsynned",
-              "seenAt": "2026-12-04T21:26:27+00:00",
-              "messageId": "dodtwitterbot/42541",
-              "description": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
-              "text": "Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more"
-            }
-          ],
-          "text": " Helius Labs HeliusLabsInc Parent company of @Helius , @HeliusPrivacy , @Orb_Markets and more",
-          "score": 2,
-          "displayTier": "candidate",
-          "avatarUrl": "",
-          "dayStatus": "new"
-        },
-        {
-          "project": "Hypervolic",
-          "account": "hypervolic_x",
-          "sources": [
-            "TG"
-          ],
-          "alphas": [
-            "unsynned"
-          ],
-          "tgAlphas": [
-            "unsynned"
-          ],
-          "xAlphas": [],
-          "mentions": 1,
-          "firstSeen": "2026-12-04T21:27:26+00:00",
-          "lastSeen": "2026-12-04T21:27:26+00:00",
-          "description": "Options on prediction markets.",
-          "rows": [
-            {
-              "source": "TG",
-              "project": "Hypervolic",
-              "account": "hypervolic_x",
-              "alpha": "unsynned",
-              "seenAt": "2026-12-04T21:27:26+00:00",
-              "messageId": "dodtwitterbot/42544",
-              "description": "Options on prediction markets.",
-              "text": "Options on prediction markets."
-            }
-          ],
-          "text": " Hypervolic hypervolic_x Options on prediction markets.",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -48109,39 +48592,144 @@
           "dayStatus": "repeat"
         },
         {
-          "project": "OwnFlow",
-          "account": "ownflowfi",
+          "project": "Ord Dropz",
+          "account": "Ord_Dropz",
           "sources": [
             "TG"
           ],
           "alphas": [
-            "unsynned"
+            "speest 💎"
           ],
           "tgAlphas": [
-            "unsynned"
+            "speest 💎"
           ],
           "xAlphas": [],
           "mentions": 1,
-          "firstSeen": "2026-12-04T21:27:31+00:00",
-          "lastSeen": "2026-12-04T21:27:31+00:00",
-          "description": "Turn every payment into ownership.",
+          "firstSeen": "2026-12-05T10:07:17+00:00",
+          "lastSeen": "2026-12-05T10:07:17+00:00",
+          "description": "The home for Bitcoin Ordinals ⚡ Launchpad · Marketplace · Auctions · Rare Sats. Mint, trade & collect digital artifacts on Bitcoin.",
           "rows": [
             {
               "source": "TG",
-              "project": "OwnFlow",
-              "account": "ownflowfi",
-              "alpha": "unsynned",
-              "seenAt": "2026-12-04T21:27:31+00:00",
-              "messageId": "dodtwitterbot/42549",
-              "description": "Turn every payment into ownership.",
-              "text": "Turn every payment into ownership."
+              "project": "Ord Dropz",
+              "account": "Ord_Dropz",
+              "alpha": "speest 💎",
+              "seenAt": "2026-12-05T10:07:17+00:00",
+              "messageId": "dodtwitterbot/42568",
+              "description": "The home for Bitcoin Ordinals ⚡ Launchpad · Marketplace · Auctions · Rare Sats. Mint, trade & collect digital artifacts on Bitcoin.",
+              "text": "The home for Bitcoin Ordinals ⚡ Launchpad · Marketplace · Auctions · Rare Sats. Mint, trade & collect digital artifacts on Bitcoin."
             }
           ],
-          "text": " OwnFlow ownflowfi Turn every payment into ownership.",
+          "text": " Ord Dropz Ord_Dropz The home for Bitcoin Ordinals ⚡ Launchpad · Marketplace · Auctions · Rare Sats. Mint, trade & collect digital artifacts on Bitcoin.",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
-          "dayStatus": "repeat"
+          "dayStatus": "new"
+        },
+        {
+          "project": "OrdVibeHQ ⚡",
+          "account": "OrdVibeHQ",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "wake-wake"
+          ],
+          "tgAlphas": [
+            "wake-wake"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-05T04:47:15+00:00",
+          "lastSeen": "2026-12-05T04:47:15+00:00",
+          "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "OrdVibeHQ ⚡",
+              "account": "OrdVibeHQ",
+              "alpha": "wake-wake",
+              "seenAt": "2026-12-05T04:47:15+00:00",
+              "messageId": "dodtwitterbot/42554",
+              "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
+              "text": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again."
+            }
+          ],
+          "text": " OrdVibeHQ ⚡ OrdVibeHQ HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "RAF",
+          "account": "RAF_BTC",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）"
+          ],
+          "tgAlphas": [
+            "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-05T13:02:08+00:00",
+          "lastSeen": "2026-12-05T13:02:08+00:00",
+          "description": "Building everything. Staying on-chain.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "RAF",
+              "account": "RAF_BTC",
+              "alpha": "亚瑟-鸿运当头（招财版）（看签名进tg阿尔法频道）",
+              "seenAt": "2026-12-05T13:02:08+00:00",
+              "messageId": "dodtwitterbot/42581",
+              "description": "Building everything. Staying on-chain.",
+              "text": "Building everything. Staying on-chain."
+            }
+          ],
+          "text": " RAF RAF_BTC Building everything. Staying on-chain.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Solid Intel 📡",
+          "account": "solidintel_x",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-05T11:04:53+00:00",
+          "lastSeen": "2026-12-05T11:04:53+00:00",
+          "description": "Independent, fact-driven coverage of Finance, Macro, Geopolitics & Crypto. Team-curated, market-moving news. An initiative by @solidtradesz",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Solid Intel 📡",
+              "account": "solidintel_x",
+              "alpha": "守拙",
+              "seenAt": "2026-12-05T11:04:53+00:00",
+              "messageId": "dodtwitterbot/42573",
+              "description": "Independent, fact-driven coverage of Finance, Macro, Geopolitics & Crypto. Team-curated, market-moving news. An initiative by @solidtradesz",
+              "text": "Independent, fact-driven coverage of Finance, Macro, Geopolitics & Crypto. Team-curated, market-moving news. An initiative by @solidtradesz"
+            }
+          ],
+          "text": " Solid Intel 📡 solidintel_x Independent, fact-driven coverage of Finance, Macro, Geopolitics & Crypto. Team-curated, market-moving news. An initiative by @solidtradesz",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
         },
         {
           "project": "Strategy",
@@ -91356,519 +91944,524 @@
   ],
   "reports": [
     {
+      "file": "2026-12-05-1445-telegram-update.md",
+      "title": "2026-12-05-1445-telegram-update",
+      "updatedAt": "2026-12-05T14:45:20.324Z"
+    },
+    {
       "file": "2026-12-05-0310-telegram-update.md",
       "title": "2026-12-05-0310-telegram-update",
-      "updatedAt": "2026-12-05T03:10:27.772Z"
+      "updatedAt": "2026-12-05T14:45:18.067Z"
     },
     {
       "file": "2026-12-04-1827-telegram-update.md",
       "title": "2026-12-04-1827-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.067Z"
     },
     {
       "file": "2026-12-04-0825-telegram-update.md",
       "title": "2026-12-04-0825-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.067Z"
     },
     {
       "file": "2026-12-03-1205-telegram-update.md",
       "title": "2026-12-03-1205-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.067Z"
     },
     {
       "file": "2026-12-02-0719-telegram-update.md",
       "title": "2026-12-02-0719-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.067Z"
     },
     {
       "file": "2026-12-01-0756-telegram-update.md",
       "title": "2026-12-01-0756-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.067Z"
     },
     {
       "file": "2026-11-30-1728-telegram-update.md",
       "title": "2026-11-30-1728-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.067Z"
     },
     {
       "file": "2026-11-30-0259-telegram-update.md",
       "title": "2026-11-30-0259-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.067Z"
     },
     {
       "file": "2026-11-29-1820-telegram-update.md",
       "title": "2026-11-29-1820-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-29-0931-telegram-update.md",
       "title": "2026-11-29-0931-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.066Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.624Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.065Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-12-05T03:10:21.623Z"
+      "updatedAt": "2026-12-05T14:45:18.063Z"
     }
   ]
 }
