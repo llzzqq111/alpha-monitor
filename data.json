@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-05T23:29:46.213Z",
+  "generatedAt": "2026-12-06T09:30:47.005Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 42623,
-    "lastMessageAt": "2026-12-05T18:40:49+00:00",
-    "lastCheckedAt": "2026-12-05T23:29:45.936Z",
-    "previousMessageId": 42587,
+    "lastMessageId": 42648,
+    "lastMessageAt": "2026-12-06T09:30:06+00:00",
+    "lastCheckedAt": "2026-12-06T09:30:46.805Z",
+    "previousMessageId": 42623,
     "pagesRead": 2,
-    "messagesRead": 36,
-    "newProjectRecords": 10,
+    "messagesRead": 25,
+    "newProjectRecords": 9,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 1408,
+    "telegramRows": 1417,
     "xRows": 0,
-    "projects": 855,
+    "projects": 862,
     "crossSource": 0
   },
   "projects": [
@@ -14538,6 +14538,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "Quantum Punks",
+      "account": "Quantum_Punks",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "BTC alpha",
+        "wake-wake"
+      ],
+      "tgAlphas": [
+        "BTC alpha",
+        "wake-wake"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-06T06:55:07+00:00",
+      "lastSeen": "2026-12-06T07:53:50+00:00",
+      "description": "Quantum Punks: The first post-quantum nft. inscribed on Bitcoin.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Quantum Punks",
+          "account": "Quantum_Punks",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-06T06:55:07+00:00",
+          "messageId": "dodtwitterbot/42637",
+          "description": "Quantum Punks: The first post-quantum nft. inscribed on Bitcoin.",
+          "text": "Quantum Punks: The first post-quantum nft. inscribed on Bitcoin."
+        },
+        {
+          "source": "TG",
+          "project": "Quantum Punks",
+          "account": "Quantum_Punks",
+          "alpha": "BTC alpha",
+          "seenAt": "2026-12-06T07:53:50+00:00",
+          "messageId": "dodtwitterbot/42640",
+          "description": "Quantum Punks: The first post-quantum nft. inscribed on Bitcoin.",
+          "text": "Quantum Punks: The first post-quantum nft. inscribed on Bitcoin."
+        }
+      ],
+      "text": " Quantum Punks Quantum_Punks Quantum Punks: The first post-quantum nft. inscribed on Bitcoin. Quantum Punks Quantum_Punks Quantum Punks: The first post-quantum nft. inscribed on Bitcoin.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Quoted",
       "account": "quoted_xyz",
       "sources": [
@@ -15223,6 +15269,52 @@
         }
       ],
       "text": " Stark Launchy StarkLaunchy Your meme. Your market.. Built on @Starknet\n\n&#036;launchy Stark Launchy StarkLaunchy Your meme. Your market.. Built on @Starknet\n\n&#036;launchy",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Starknet",
+      "account": "Starknet",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "lakka",
+        "speest 💎"
+      ],
+      "tgAlphas": [
+        "lakka",
+        "speest 💎"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-04T12:31:06+00:00",
+      "lastSeen": "2026-12-06T02:46:16+00:00",
+      "description": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Starknet",
+          "account": "Starknet",
+          "alpha": "lakka",
+          "seenAt": "2026-12-04T12:31:06+00:00",
+          "messageId": "dodtwitterbot/42489",
+          "description": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
+          "text": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn"
+        },
+        {
+          "source": "TG",
+          "project": "Starknet",
+          "account": "Starknet",
+          "alpha": "speest 💎",
+          "seenAt": "2026-12-06T02:46:16+00:00",
+          "messageId": "dodtwitterbot/42630",
+          "description": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
+          "text": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn"
+        }
+      ],
+      "text": " Starknet Starknet The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn Starknet Starknet The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -20013,6 +20105,40 @@
         }
       ],
       "text": " Creora creora_ai Private and uncensored AI meets limitless creation. Chat with powerful models.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "CryptoMacdy.eth",
+      "account": "Macdy1516",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-06T08:27:30+00:00",
+      "lastSeen": "2026-12-06T08:27:30+00:00",
+      "description": "Building & Hunting Early Gems | Web3 Developer 🌍\nNFT Drops • Smart Contracts- 💻 | AI\nBitcoin & Ordinals 🪙",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "CryptoMacdy.eth",
+          "account": "Macdy1516",
+          "alpha": "守拙",
+          "seenAt": "2026-12-06T08:27:30+00:00",
+          "messageId": "dodtwitterbot/42643",
+          "description": "Building & Hunting Early Gems | Web3 Developer 🌍\nNFT Drops • Smart Contracts- 💻 | AI\nBitcoin & Ordinals 🪙",
+          "text": "Building & Hunting Early Gems | Web3 Developer 🌍\nNFT Drops • Smart Contracts- 💻 | AI\nBitcoin & Ordinals 🪙"
+        }
+      ],
+      "text": " CryptoMacdy.eth Macdy1516 Building & Hunting Early Gems | Web3 Developer 🌍\nNFT Drops • Smart Contracts- 💻 | AI\nBitcoin & Ordinals 🪙",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -28722,6 +28848,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Pavilion",
+      "account": "PavilionMplace",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-06T01:00:37+00:00",
+      "lastSeen": "2026-12-06T01:00:37+00:00",
+      "description": "NFT marketplace on @Starknet 🎪 | List. Bid. Trade.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Pavilion",
+          "account": "PavilionMplace",
+          "alpha": "A佬",
+          "seenAt": "2026-12-06T01:00:37+00:00",
+          "messageId": "dodtwitterbot/42624",
+          "description": "NFT marketplace on @Starknet 🎪 | List. Bid. Trade.",
+          "text": "NFT marketplace on @Starknet 🎪 | List. Bid. Trade."
+        }
+      ],
+      "text": " Pavilion PavilionMplace NFT marketplace on @Starknet 🎪 | List. Bid. Trade.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Peer",
       "account": "peerxyz",
       "sources": [
@@ -29708,6 +29868,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Qaigen",
+      "account": "QaigenSTK",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "Skrchen666(钻石手伤心版 绝对纸手之人）"
+      ],
+      "tgAlphas": [
+        "Skrchen666(钻石手伤心版 绝对纸手之人）"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-06T08:41:33+00:00",
+      "lastSeen": "2026-12-06T08:41:33+00:00",
+      "description": "The private launchpad for Starknet. Your bids stay hidden, the market stays public. Built on STARKs. Post-quantum ready.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Qaigen",
+          "account": "QaigenSTK",
+          "alpha": "Skrchen666(钻石手伤心版 绝对纸手之人）",
+          "seenAt": "2026-12-06T08:41:33+00:00",
+          "messageId": "dodtwitterbot/42644",
+          "description": "The private launchpad for Starknet. Your bids stay hidden, the market stays public. Built on STARKs. Post-quantum ready.",
+          "text": "The private launchpad for Starknet. Your bids stay hidden, the market stays public. Built on STARKs. Post-quantum ready."
+        }
+      ],
+      "text": " Qaigen QaigenSTK The private launchpad for Starknet. Your bids stay hidden, the market stays public. Built on STARKs. Post-quantum ready.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Qday",
       "account": "qday_hl",
       "sources": [
@@ -29737,6 +29931,40 @@
         }
       ],
       "text": " Qday qday_hl Q-Day is coming. Your privacy will survive it. Post-quantum vaults for USDH, tokenized stocks and RWA on @HyperliquidX .",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Qtum",
+      "account": "qtum",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "daaaa"
+      ],
+      "tgAlphas": [
+        "daaaa"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-06T04:18:16+00:00",
+      "lastSeen": "2026-12-06T04:18:16+00:00",
+      "description": "Qtum is a smart contract platform forked from Bitcoin Core and Ethereum. Since launching in 2017, Qtum has not gone offline. In 2025, https://t.co/eLLkYU17Fq was launched",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Qtum",
+          "account": "qtum",
+          "alpha": "daaaa",
+          "seenAt": "2026-12-06T04:18:16+00:00",
+          "messageId": "dodtwitterbot/42633",
+          "description": "Qtum is a smart contract platform forked from Bitcoin Core and Ethereum. Since launching in 2017, Qtum has not gone offline. In 2025, https://t.co/eLLkYU17Fq was launched",
+          "text": "Qtum is a smart contract platform forked from Bitcoin Core and Ethereum. Since launching in 2017, Qtum has not gone offline. In 2025, https://t.co/eLLkYU17Fq was launched"
+        }
+      ],
+      "text": " Qtum qtum Qtum is a smart contract platform forked from Bitcoin Core and Ethereum. Since launching in 2017, Qtum has not gone offline. In 2025, https://t.co/eLLkYU17Fq was launched",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -30898,6 +31126,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "sam",
+      "account": "8am1am",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-06T01:09:30+00:00",
+      "lastSeen": "2026-12-06T01:09:30+00:00",
+      "description": "i build i test\ni run too many agents\npmm @StarkWareLtd",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "sam",
+          "account": "8am1am",
+          "alpha": "A佬",
+          "seenAt": "2026-12-06T01:09:30+00:00",
+          "messageId": "dodtwitterbot/42629",
+          "description": "i build i test\ni run too many agents\npmm @StarkWareLtd",
+          "text": "i build i test\ni run too many agents\npmm @StarkWareLtd"
+        }
+      ],
+      "text": " sam 8am1am i build i test\ni run too many agents\npmm @StarkWareLtd",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "sarn",
       "account": "sarndotfun",
       "sources": [
@@ -31335,6 +31597,40 @@
         }
       ],
       "text": " Shiden ShidenProtocol Advanced Autonomous Defi Protocol on @Enter_Elysium . The most efficient way to supercharge and compound you &#036;HYPE",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Shielded DigiGolds 🛡️ ⚜️",
+      "account": "DigiGolds999",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "BTC alpha"
+      ],
+      "tgAlphas": [
+        "BTC alpha"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-06T07:59:53+00:00",
+      "lastSeen": "2026-12-06T07:59:53+00:00",
+      "description": "ordinals,Zk proofs,the digital gold will be visible but its owners will remain anonymous 🛡️ art inscribed sub 10k shielded protocol 6,055 – 7,053 @Arietoshi",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Shielded DigiGolds 🛡️ ⚜️",
+          "account": "DigiGolds999",
+          "alpha": "BTC alpha",
+          "seenAt": "2026-12-06T07:59:53+00:00",
+          "messageId": "dodtwitterbot/42641",
+          "description": "ordinals,Zk proofs,the digital gold will be visible but its owners will remain anonymous 🛡️ art inscribed sub 10k shielded protocol 6,055 – 7,053 @Arietoshi",
+          "text": "ordinals,Zk proofs,the digital gold will be visible but its owners will remain anonymous 🛡️ art inscribed sub 10k shielded protocol 6,055 – 7,053 @Arietoshi"
+        }
+      ],
+      "text": " Shielded DigiGolds 🛡️ ⚜️ DigiGolds999 ordinals,Zk proofs,the digital gold will be visible but its owners will remain anonymous 🛡️ art inscribed sub 10k shielded protocol 6,055 – 7,053 @Arietoshi",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -31845,40 +32141,6 @@
         }
       ],
       "text": " Stage0.rise stage0_ The infra and launch layer for @risechain — tokens, NFTs, distribution, & onchain identity in a unified flow.\n\nJoin dc → https://t.co/NqPcE41CO1",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Starknet",
-      "account": "Starknet",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "lakka"
-      ],
-      "tgAlphas": [
-        "lakka"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-04T12:31:06+00:00",
-      "lastSeen": "2026-12-04T12:31:06+00:00",
-      "description": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Starknet",
-          "account": "Starknet",
-          "alpha": "lakka",
-          "seenAt": "2026-12-04T12:31:06+00:00",
-          "messageId": "dodtwitterbot/42489",
-          "description": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
-          "text": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn"
-        }
-      ],
-      "text": " Starknet Starknet The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -39698,6 +39960,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "Quantum Punks",
+      "x_account": "Quantum_Punks",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "BTC alpha",
+        "wake-wake"
+      ],
+      "description": "Quantum Punks: The first post-quantum nft. inscribed on Bitcoin.",
+      "first_seen_utc": "2026-12-06T06:55:07+00:00",
+      "last_seen_utc": "2026-12-06T07:53:50+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Quoted",
       "x_account": "quoted_xyz",
       "total_mentions": 2,
@@ -39919,6 +40196,21 @@
       "description": "Your meme. Your market.. Built on @Starknet\n\n&#036;launchy",
       "first_seen_utc": "2026-12-03T13:29:33+00:00",
       "last_seen_utc": "2026-12-04T10:33:39+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Starknet",
+      "x_account": "Starknet",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "lakka",
+        "speest 💎"
+      ],
+      "description": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
+      "first_seen_utc": "2026-12-04T12:31:06+00:00",
+      "last_seen_utc": "2026-12-06T02:46:16+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -41781,6 +42073,20 @@
       "description": "Private and uncensored AI meets limitless creation. Chat with powerful models.",
       "first_seen_utc": "2026-10-28T21:17:00+08:00",
       "last_seen_utc": "2026-10-28T21:17:00+08:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "CryptoMacdy.eth",
+      "x_account": "Macdy1516",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "Building & Hunting Early Gems | Web3 Developer 🌍\nNFT Drops • Smart Contracts- 💻 | AI\nBitcoin & Ordinals 🪙",
+      "first_seen_utc": "2026-12-06T08:27:30+00:00",
+      "last_seen_utc": "2026-12-06T08:27:30+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -45369,6 +45675,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Pavilion",
+      "x_account": "PavilionMplace",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "NFT marketplace on @Starknet 🎪 | List. Bid. Trade.",
+      "first_seen_utc": "2026-12-06T01:00:37+00:00",
+      "last_seen_utc": "2026-12-06T01:00:37+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Peer",
       "x_account": "peerxyz",
       "total_mentions": 1,
@@ -45775,6 +46095,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Qaigen",
+      "x_account": "QaigenSTK",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "Skrchen666(钻石手伤心版 绝对纸手之人）"
+      ],
+      "description": "The private launchpad for Starknet. Your bids stay hidden, the market stays public. Built on STARKs. Post-quantum ready.",
+      "first_seen_utc": "2026-12-06T08:41:33+00:00",
+      "last_seen_utc": "2026-12-06T08:41:33+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Qday",
       "x_account": "qday_hl",
       "total_mentions": 1,
@@ -45785,6 +46119,20 @@
       "description": "Q-Day is coming. Your privacy will survive it. Post-quantum vaults for USDH, tokenized stocks and RWA on @HyperliquidX .",
       "first_seen_utc": "2026-11-02T12:06:48+00:00",
       "last_seen_utc": "2026-11-02T12:06:48+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Qtum",
+      "x_account": "qtum",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "daaaa"
+      ],
+      "description": "Qtum is a smart contract platform forked from Bitcoin Core and Ethereum. Since launching in 2017, Qtum has not gone offline. In 2025, https://t.co/eLLkYU17Fq was launched",
+      "first_seen_utc": "2026-12-06T04:18:16+00:00",
+      "last_seen_utc": "2026-12-06T04:18:16+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -46265,6 +46613,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "sam",
+      "x_account": "8am1am",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "i build i test\ni run too many agents\npmm @StarkWareLtd",
+      "first_seen_utc": "2026-12-06T01:09:30+00:00",
+      "last_seen_utc": "2026-12-06T01:09:30+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "sarn",
       "x_account": "sarndotfun",
       "total_mentions": 1,
@@ -46443,6 +46805,20 @@
       "description": "Advanced Autonomous Defi Protocol on @Enter_Elysium . The most efficient way to supercharge and compound you &#036;HYPE",
       "first_seen_utc": "2026-11-02T18:23:23+00:00",
       "last_seen_utc": "2026-11-02T18:23:23+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Shielded DigiGolds 🛡️ ⚜️",
+      "x_account": "DigiGolds999",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "BTC alpha"
+      ],
+      "description": "ordinals,Zk proofs,the digital gold will be visible but its owners will remain anonymous 🛡️ art inscribed sub 10k shielded protocol 6,055 – 7,053 @Arietoshi",
+      "first_seen_utc": "2026-12-06T07:59:53+00:00",
+      "last_seen_utc": "2026-12-06T07:59:53+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -46653,20 +47029,6 @@
       "description": "The infra and launch layer for @risechain — tokens, NFTs, distribution, & onchain identity in a unified flow.\n\nJoin dc → https://t.co/NqPcE41CO1",
       "first_seen_utc": "2026-12-01T09:10:51+00:00",
       "last_seen_utc": "2026-12-01T09:10:51+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Starknet",
-      "x_account": "Starknet",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "lakka"
-      ],
-      "description": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
-      "first_seen_utc": "2026-12-04T12:31:06+00:00",
-      "last_seen_utc": "2026-12-04T12:31:06+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -48256,13 +48618,13 @@
   "daily": [
     {
       "date": "2026-12-06",
-      "totalRows": 8,
-      "projectCount": 7,
-      "focusCount": 1,
-      "candidateCount": 6,
+      "totalRows": 17,
+      "projectCount": 15,
+      "focusCount": 2,
+      "candidateCount": 13,
       "crossSource": 0,
-      "newCount": 6,
-      "repeatCount": 1,
+      "newCount": 13,
+      "repeatCount": 2,
       "projects": [
         {
           "project": "Ord Dropz",
@@ -48310,6 +48672,88 @@
           "displayTier": "focus",
           "avatarUrl": "",
           "dayStatus": "repeat"
+        },
+        {
+          "project": "Quantum Punks",
+          "account": "Quantum_Punks",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "BTC alpha",
+            "wake-wake"
+          ],
+          "tgAlphas": [
+            "BTC alpha",
+            "wake-wake"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-06T06:55:07+00:00",
+          "lastSeen": "2026-12-06T07:53:50+00:00",
+          "description": "Quantum Punks: The first post-quantum nft. inscribed on Bitcoin.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Quantum Punks",
+              "account": "Quantum_Punks",
+              "alpha": "wake-wake",
+              "seenAt": "2026-12-06T06:55:07+00:00",
+              "messageId": "dodtwitterbot/42637",
+              "description": "Quantum Punks: The first post-quantum nft. inscribed on Bitcoin.",
+              "text": "Quantum Punks: The first post-quantum nft. inscribed on Bitcoin."
+            },
+            {
+              "source": "TG",
+              "project": "Quantum Punks",
+              "account": "Quantum_Punks",
+              "alpha": "BTC alpha",
+              "seenAt": "2026-12-06T07:53:50+00:00",
+              "messageId": "dodtwitterbot/42640",
+              "description": "Quantum Punks: The first post-quantum nft. inscribed on Bitcoin.",
+              "text": "Quantum Punks: The first post-quantum nft. inscribed on Bitcoin."
+            }
+          ],
+          "text": " Quantum Punks Quantum_Punks Quantum Punks: The first post-quantum nft. inscribed on Bitcoin. Quantum Punks Quantum_Punks Quantum Punks: The first post-quantum nft. inscribed on Bitcoin.",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "CryptoMacdy.eth",
+          "account": "Macdy1516",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-06T08:27:30+00:00",
+          "lastSeen": "2026-12-06T08:27:30+00:00",
+          "description": "Building & Hunting Early Gems | Web3 Developer 🌍\nNFT Drops • Smart Contracts- 💻 | AI\nBitcoin & Ordinals 🪙",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "CryptoMacdy.eth",
+              "account": "Macdy1516",
+              "alpha": "守拙",
+              "seenAt": "2026-12-06T08:27:30+00:00",
+              "messageId": "dodtwitterbot/42643",
+              "description": "Building & Hunting Early Gems | Web3 Developer 🌍\nNFT Drops • Smart Contracts- 💻 | AI\nBitcoin & Ordinals 🪙",
+              "text": "Building & Hunting Early Gems | Web3 Developer 🌍\nNFT Drops • Smart Contracts- 💻 | AI\nBitcoin & Ordinals 🪙"
+            }
+          ],
+          "text": " CryptoMacdy.eth Macdy1516 Building & Hunting Early Gems | Web3 Developer 🌍\nNFT Drops • Smart Contracts- 💻 | AI\nBitcoin & Ordinals 🪙",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
         },
         {
           "project": "Espresso ☕️",
@@ -48417,6 +48861,41 @@
           "dayStatus": "new"
         },
         {
+          "project": "Pavilion",
+          "account": "PavilionMplace",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-06T01:00:37+00:00",
+          "lastSeen": "2026-12-06T01:00:37+00:00",
+          "description": "NFT marketplace on @Starknet 🎪 | List. Bid. Trade.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Pavilion",
+              "account": "PavilionMplace",
+              "alpha": "A佬",
+              "seenAt": "2026-12-06T01:00:37+00:00",
+              "messageId": "dodtwitterbot/42624",
+              "description": "NFT marketplace on @Starknet 🎪 | List. Bid. Trade.",
+              "text": "NFT marketplace on @Starknet 🎪 | List. Bid. Trade."
+            }
+          ],
+          "text": " Pavilion PavilionMplace NFT marketplace on @Starknet 🎪 | List. Bid. Trade.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "proof of gas",
           "account": "1024hash",
           "sources": [
@@ -48450,6 +48929,181 @@
           "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "new"
+        },
+        {
+          "project": "Qaigen",
+          "account": "QaigenSTK",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "Skrchen666(钻石手伤心版 绝对纸手之人）"
+          ],
+          "tgAlphas": [
+            "Skrchen666(钻石手伤心版 绝对纸手之人）"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-06T08:41:33+00:00",
+          "lastSeen": "2026-12-06T08:41:33+00:00",
+          "description": "The private launchpad for Starknet. Your bids stay hidden, the market stays public. Built on STARKs. Post-quantum ready.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Qaigen",
+              "account": "QaigenSTK",
+              "alpha": "Skrchen666(钻石手伤心版 绝对纸手之人）",
+              "seenAt": "2026-12-06T08:41:33+00:00",
+              "messageId": "dodtwitterbot/42644",
+              "description": "The private launchpad for Starknet. Your bids stay hidden, the market stays public. Built on STARKs. Post-quantum ready.",
+              "text": "The private launchpad for Starknet. Your bids stay hidden, the market stays public. Built on STARKs. Post-quantum ready."
+            }
+          ],
+          "text": " Qaigen QaigenSTK The private launchpad for Starknet. Your bids stay hidden, the market stays public. Built on STARKs. Post-quantum ready.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Qtum",
+          "account": "qtum",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "daaaa"
+          ],
+          "tgAlphas": [
+            "daaaa"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-06T04:18:16+00:00",
+          "lastSeen": "2026-12-06T04:18:16+00:00",
+          "description": "Qtum is a smart contract platform forked from Bitcoin Core and Ethereum. Since launching in 2017, Qtum has not gone offline. In 2025, https://t.co/eLLkYU17Fq was launched",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Qtum",
+              "account": "qtum",
+              "alpha": "daaaa",
+              "seenAt": "2026-12-06T04:18:16+00:00",
+              "messageId": "dodtwitterbot/42633",
+              "description": "Qtum is a smart contract platform forked from Bitcoin Core and Ethereum. Since launching in 2017, Qtum has not gone offline. In 2025, https://t.co/eLLkYU17Fq was launched",
+              "text": "Qtum is a smart contract platform forked from Bitcoin Core and Ethereum. Since launching in 2017, Qtum has not gone offline. In 2025, https://t.co/eLLkYU17Fq was launched"
+            }
+          ],
+          "text": " Qtum qtum Qtum is a smart contract platform forked from Bitcoin Core and Ethereum. Since launching in 2017, Qtum has not gone offline. In 2025, https://t.co/eLLkYU17Fq was launched",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "sam",
+          "account": "8am1am",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-06T01:09:30+00:00",
+          "lastSeen": "2026-12-06T01:09:30+00:00",
+          "description": "i build i test\ni run too many agents\npmm @StarkWareLtd",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "sam",
+              "account": "8am1am",
+              "alpha": "A佬",
+              "seenAt": "2026-12-06T01:09:30+00:00",
+              "messageId": "dodtwitterbot/42629",
+              "description": "i build i test\ni run too many agents\npmm @StarkWareLtd",
+              "text": "i build i test\ni run too many agents\npmm @StarkWareLtd"
+            }
+          ],
+          "text": " sam 8am1am i build i test\ni run too many agents\npmm @StarkWareLtd",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Shielded DigiGolds 🛡️ ⚜️",
+          "account": "DigiGolds999",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "BTC alpha"
+          ],
+          "tgAlphas": [
+            "BTC alpha"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-06T07:59:53+00:00",
+          "lastSeen": "2026-12-06T07:59:53+00:00",
+          "description": "ordinals,Zk proofs,the digital gold will be visible but its owners will remain anonymous 🛡️ art inscribed sub 10k shielded protocol 6,055 – 7,053 @Arietoshi",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Shielded DigiGolds 🛡️ ⚜️",
+              "account": "DigiGolds999",
+              "alpha": "BTC alpha",
+              "seenAt": "2026-12-06T07:59:53+00:00",
+              "messageId": "dodtwitterbot/42641",
+              "description": "ordinals,Zk proofs,the digital gold will be visible but its owners will remain anonymous 🛡️ art inscribed sub 10k shielded protocol 6,055 – 7,053 @Arietoshi",
+              "text": "ordinals,Zk proofs,the digital gold will be visible but its owners will remain anonymous 🛡️ art inscribed sub 10k shielded protocol 6,055 – 7,053 @Arietoshi"
+            }
+          ],
+          "text": " Shielded DigiGolds 🛡️ ⚜️ DigiGolds999 ordinals,Zk proofs,the digital gold will be visible but its owners will remain anonymous 🛡️ art inscribed sub 10k shielded protocol 6,055 – 7,053 @Arietoshi",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Starknet",
+          "account": "Starknet",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "speest 💎"
+          ],
+          "tgAlphas": [
+            "speest 💎"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-06T02:46:16+00:00",
+          "lastSeen": "2026-12-06T02:46:16+00:00",
+          "description": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Starknet",
+              "account": "Starknet",
+              "alpha": "speest 💎",
+              "seenAt": "2026-12-06T02:46:16+00:00",
+              "messageId": "dodtwitterbot/42630",
+              "description": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
+              "text": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn"
+            }
+          ],
+          "text": " Starknet Starknet The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
         },
         {
           "project": "StillEarly Podcast",
@@ -92635,529 +93289,534 @@
   ],
   "reports": [
     {
+      "file": "2026-12-06-0930-telegram-update.md",
+      "title": "2026-12-06-0930-telegram-update",
+      "updatedAt": "2026-12-06T09:30:46.804Z"
+    },
+    {
       "file": "2026-12-05-2329-telegram-update.md",
       "title": "2026-12-05-2329-telegram-update",
-      "updatedAt": "2026-12-05T23:29:45.935Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-12-05-1445-telegram-update.md",
       "title": "2026-12-05-1445-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-12-05-0310-telegram-update.md",
       "title": "2026-12-05-0310-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-12-04-1827-telegram-update.md",
       "title": "2026-12-04-1827-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-12-04-0825-telegram-update.md",
       "title": "2026-12-04-0825-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-12-03-1205-telegram-update.md",
       "title": "2026-12-03-1205-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-12-02-0719-telegram-update.md",
       "title": "2026-12-02-0719-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-12-01-0756-telegram-update.md",
       "title": "2026-12-01-0756-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-30-1728-telegram-update.md",
       "title": "2026-11-30-1728-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-30-0259-telegram-update.md",
       "title": "2026-11-30-0259-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-29-1820-telegram-update.md",
       "title": "2026-11-29-1820-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-29-0931-telegram-update.md",
       "title": "2026-11-29-0931-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.302Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.792Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-12-05T23:29:43.301Z"
+      "updatedAt": "2026-12-06T09:30:44.791Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-12-05T23:29:43.299Z"
+      "updatedAt": "2026-12-06T09:30:44.790Z"
     }
   ]
 }
