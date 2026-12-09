@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-08T17:15:10.117Z",
+  "generatedAt": "2026-12-09T02:55:32.016Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 42956,
-    "lastMessageAt": "2026-12-08T17:14:24+00:00",
-    "lastCheckedAt": "2026-12-08T17:15:09.694Z",
-    "previousMessageId": 42890,
-    "pagesRead": 4,
-    "messagesRead": 66,
-    "newProjectRecords": 26,
+    "lastMessageId": 42986,
+    "lastMessageAt": "2026-12-09T02:53:51+00:00",
+    "lastCheckedAt": "2026-12-09T02:55:31.746Z",
+    "previousMessageId": 42956,
+    "pagesRead": 2,
+    "messagesRead": 30,
+    "newProjectRecords": 10,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 1531,
+    "telegramRows": 1541,
     "xRows": 0,
-    "projects": 922,
+    "projects": 927,
     "crossSource": 0
   },
   "projects": [
@@ -11070,6 +11070,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "Basemint",
+      "account": "basemintlaunch",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "NΞO",
+        "speest 💎"
+      ],
+      "tgAlphas": [
+        "NΞO",
+        "speest 💎"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-08T19:29:53+00:00",
+      "lastSeen": "2026-12-08T20:36:24+00:00",
+      "description": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Basemint",
+          "account": "basemintlaunch",
+          "alpha": "NΞO",
+          "seenAt": "2026-12-08T19:29:53+00:00",
+          "messageId": "dodtwitterbot/42968",
+          "description": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base.",
+          "text": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base."
+        },
+        {
+          "source": "TG",
+          "project": "Basemint",
+          "account": "basemintlaunch",
+          "alpha": "speest 💎",
+          "seenAt": "2026-12-08T20:36:24+00:00",
+          "messageId": "dodtwitterbot/42975",
+          "description": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base.",
+          "text": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base."
+        }
+      ],
+      "text": " Basemint basemintlaunch Memes that pay their holders. The first launchpad where conviction pays. Live on Base. Basemint basemintlaunch Memes that pay their holders. The first launchpad where conviction pays. Live on Base.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Bee Agent Pad",
       "account": "BeeAgentPad",
       "sources": [
@@ -13554,6 +13600,98 @@
       "avatarUrl": ""
     },
     {
+      "project": "keldrin",
+      "account": "usekeldrin",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "Mutu 🕸️",
+        "flaxsed"
+      ],
+      "tgAlphas": [
+        "Mutu 🕸️",
+        "flaxsed"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-08T18:50:47+00:00",
+      "lastSeen": "2026-12-08T18:53:52+00:00",
+      "description": "The verified record for tokenized stocks on Base. Free API + MCP for agents.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "keldrin",
+          "account": "usekeldrin",
+          "alpha": "flaxsed",
+          "seenAt": "2026-12-08T18:50:47+00:00",
+          "messageId": "dodtwitterbot/42966",
+          "description": "The verified record for tokenized stocks on Base. Free API + MCP for agents.",
+          "text": "The verified record for tokenized stocks on Base. Free API + MCP for agents."
+        },
+        {
+          "source": "TG",
+          "project": "keldrin",
+          "account": "usekeldrin",
+          "alpha": "Mutu 🕸️",
+          "seenAt": "2026-12-08T18:53:52+00:00",
+          "messageId": "dodtwitterbot/42967",
+          "description": "The verified record for tokenized stocks on Base. Free API + MCP for agents.",
+          "text": "The verified record for tokenized stocks on Base. Free API + MCP for agents."
+        }
+      ],
+      "text": " keldrin usekeldrin The verified record for tokenized stocks on Base. Free API + MCP for agents. keldrin usekeldrin The verified record for tokenized stocks on Base. Free API + MCP for agents.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Kenomic",
+      "account": "KenomicAI",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "wake-wake",
+        "蛋总"
+      ],
+      "tgAlphas": [
+        "wake-wake",
+        "蛋总"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-11-27T02:29:00+00:00",
+      "lastSeen": "2026-12-08T18:27:01+00:00",
+      "description": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Kenomic",
+          "account": "KenomicAI",
+          "alpha": "蛋总",
+          "seenAt": "2026-11-27T02:29:00+00:00",
+          "messageId": "dodtwitterbot/41820",
+          "description": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
+          "text": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain."
+        },
+        {
+          "source": "TG",
+          "project": "Kenomic",
+          "account": "KenomicAI",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-08T18:27:01+00:00",
+          "messageId": "dodtwitterbot/42965",
+          "description": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
+          "text": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain."
+        }
+      ],
+      "text": " Kenomic KenomicAI The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain. Kenomic KenomicAI The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Kinetiq",
       "account": "Kinetiq_xyz",
       "sources": [
@@ -15716,6 +15854,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "Quan Troopers",
+      "account": "QuanTroopers",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "daaaa",
+        "wake-wake"
+      ],
+      "tgAlphas": [
+        "daaaa",
+        "wake-wake"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-07T18:47:59+00:00",
+      "lastSeen": "2026-12-08T17:20:09+00:00",
+      "description": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Quan Troopers",
+          "account": "QuanTroopers",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-07T18:47:59+00:00",
+          "messageId": "dodtwitterbot/42857",
+          "description": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
+          "text": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents."
+        },
+        {
+          "source": "TG",
+          "project": "Quan Troopers",
+          "account": "QuanTroopers",
+          "alpha": "daaaa",
+          "seenAt": "2026-12-08T17:20:09+00:00",
+          "messageId": "dodtwitterbot/42957",
+          "description": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
+          "text": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents."
+        }
+      ],
+      "text": " Quan Troopers QuanTroopers Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents. Quan Troopers QuanTroopers Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Quantum Grid",
       "account": "quantumgrid21",
       "sources": [
@@ -15757,6 +15941,52 @@
         }
       ],
       "text": " Quantum Grid quantumgrid21 Quantum proof safe Bitcoin : Post Quantum NFT Inscription Quantum Grid quantumgrid21 Quantum proof safe Bitcoin : Post Quantum NFT Inscription",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "QubitButterflies 🦋",
+      "account": "qubitflap",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "speest 💎",
+        "👑 tank"
+      ],
+      "tgAlphas": [
+        "speest 💎",
+        "👑 tank"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-08T17:14:24+00:00",
+      "lastSeen": "2026-12-08T17:23:14+00:00",
+      "description": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "QubitButterflies 🦋",
+          "account": "qubitflap",
+          "alpha": "speest 💎",
+          "seenAt": "2026-12-08T17:14:24+00:00",
+          "messageId": "dodtwitterbot/42956",
+          "description": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
+          "text": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋"
+        },
+        {
+          "source": "TG",
+          "project": "QubitButterflies 🦋",
+          "account": "qubitflap",
+          "alpha": "👑 tank",
+          "seenAt": "2026-12-08T17:23:14+00:00",
+          "messageId": "dodtwitterbot/42959",
+          "description": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
+          "text": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋"
+        }
+      ],
+      "text": " QubitButterflies 🦋 qubitflap 10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋 QubitButterflies 🦋 qubitflap 10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -19121,6 +19351,40 @@
         }
       ],
       "text": " Arkena arkenaio The Digital Ark for NFTs & DeFi on @CantonNetwork . Marketplace, swap, wallet. Private and self-custodial.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Arklis",
+      "account": "arklisdotapp",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "BTC alpha"
+      ],
+      "tgAlphas": [
+        "BTC alpha"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-08T17:28:20+00:00",
+      "lastSeen": "2026-12-08T17:28:20+00:00",
+      "description": "Launch tokens, share your vision, and trade — all in one place.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Arklis",
+          "account": "arklisdotapp",
+          "alpha": "BTC alpha",
+          "seenAt": "2026-12-08T17:28:20+00:00",
+          "messageId": "dodtwitterbot/42960",
+          "description": "Launch tokens, share your vision, and trade — all in one place.",
+          "text": "Launch tokens, share your vision, and trade — all in one place."
+        }
+      ],
+      "text": " Arklis arklisdotapp Launch tokens, share your vision, and trade — all in one place.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -26470,6 +26734,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Integral",
+      "account": "integral_fi",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "poet"
+      ],
+      "tgAlphas": [
+        "poet"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-08T17:33:44+00:00",
+      "lastSeen": "2026-12-08T17:33:44+00:00",
+      "description": "The multipool factory for @Enter_Elysium . Permissionless indexes, powered by @arbitrum orbit.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Integral",
+          "account": "integral_fi",
+          "alpha": "poet",
+          "seenAt": "2026-12-08T17:33:44+00:00",
+          "messageId": "dodtwitterbot/42962",
+          "description": "The multipool factory for @Enter_Elysium . Permissionless indexes, powered by @arbitrum orbit.",
+          "text": "The multipool factory for @Enter_Elysium . Permissionless indexes, powered by @arbitrum orbit."
+        }
+      ],
+      "text": " Integral integral_fi The multipool factory for @Enter_Elysium . Permissionless indexes, powered by @arbitrum orbit.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "intelligent dance markets",
       "account": "theidmfun",
       "sources": [
@@ -26873,40 +27171,6 @@
         }
       ],
       "text": " kayydees kayydeess 🫂 Velcorian | NFT Collector|",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Kenomic",
-      "account": "KenomicAI",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "蛋总"
-      ],
-      "tgAlphas": [
-        "蛋总"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-11-27T02:29:00+00:00",
-      "lastSeen": "2026-11-27T02:29:00+00:00",
-      "description": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Kenomic",
-          "account": "KenomicAI",
-          "alpha": "蛋总",
-          "seenAt": "2026-11-27T02:29:00+00:00",
-          "messageId": "dodtwitterbot/41820",
-          "description": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
-          "text": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain."
-        }
-      ],
-      "text": " Kenomic KenomicAI The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -32182,40 +32446,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Quan Troopers",
-      "account": "QuanTroopers",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "wake-wake"
-      ],
-      "tgAlphas": [
-        "wake-wake"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-07T18:47:59+00:00",
-      "lastSeen": "2026-12-07T18:47:59+00:00",
-      "description": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Quan Troopers",
-          "account": "QuanTroopers",
-          "alpha": "wake-wake",
-          "seenAt": "2026-12-07T18:47:59+00:00",
-          "messageId": "dodtwitterbot/42857",
-          "description": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
-          "text": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents."
-        }
-      ],
-      "text": " Quan Troopers QuanTroopers Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
       "project": "Quantum Inscriptions",
       "account": "Quantum_insc",
       "sources": [
@@ -32279,40 +32509,6 @@
         }
       ],
       "text": " Quantum Vaults QuantumVaults Keccak-256 anti-quantum vaults that protect your crypto. Open source, no admin.",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
-      "project": "QubitButterflies 🦋",
-      "account": "qubitflap",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "speest 💎"
-      ],
-      "tgAlphas": [
-        "speest 💎"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-08T17:14:24+00:00",
-      "lastSeen": "2026-12-08T17:14:24+00:00",
-      "description": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "QubitButterflies 🦋",
-          "account": "qubitflap",
-          "alpha": "speest 💎",
-          "seenAt": "2026-12-08T17:14:24+00:00",
-          "messageId": "dodtwitterbot/42956",
-          "description": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
-          "text": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋"
-        }
-      ],
-      "text": " QubitButterflies 🦋 qubitflap 10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -38608,6 +38804,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "老白｜LaoBai 🌊 👑",
+      "account": "bclaobai",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-09T02:53:51+00:00",
+      "lastSeen": "2026-12-09T02:53:51+00:00",
+      "description": "中登老韭菜 🌳 活得久才是硬道理，每天发现加密新机会 🏊‍♂️ 独立思考社区主理人 🤔 🟣 Solar member of @solana_zh 所有内容均不构成投资建议 🤝",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "老白｜LaoBai 🌊 👑",
+          "account": "bclaobai",
+          "alpha": "守拙",
+          "seenAt": "2026-12-09T02:53:51+00:00",
+          "messageId": "dodtwitterbot/42986",
+          "description": "中登老韭菜 🌳 活得久才是硬道理，每天发现加密新机会 🏊‍♂️ 独立思考社区主理人 🤔 🟣 Solar member of @solana_zh 所有内容均不构成投资建议 🤝",
+          "text": "中登老韭菜 🌳 活得久才是硬道理，每天发现加密新机会 🏊‍♂️ 独立思考社区主理人 🤔 🟣 Solar member of @solana_zh 所有内容均不构成投资建议 🤝"
+        }
+      ],
+      "text": " 老白｜LaoBai 🌊 👑 bclaobai 中登老韭菜 🌳 活得久才是硬道理，每天发现加密新机会 🏊‍♂️ 独立思考社区主理人 🤔 🟣 Solar member of @solana_zh 所有内容均不构成投资建议 🤝",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "赵铁柱",
       "account": "d515399",
       "sources": [
@@ -41421,6 +41651,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "Basemint",
+      "x_account": "basemintlaunch",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "NΞO",
+        "speest 💎"
+      ],
+      "description": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base.",
+      "first_seen_utc": "2026-12-08T19:29:53+00:00",
+      "last_seen_utc": "2026-12-08T20:36:24+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Bee Agent Pad",
       "x_account": "BeeAgentPad",
       "total_mentions": 2,
@@ -42231,6 +42476,36 @@
       "avatarUrl": ""
     },
     {
+      "project": "keldrin",
+      "x_account": "usekeldrin",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "Mutu 🕸️",
+        "flaxsed"
+      ],
+      "description": "The verified record for tokenized stocks on Base. Free API + MCP for agents.",
+      "first_seen_utc": "2026-12-08T18:50:47+00:00",
+      "last_seen_utc": "2026-12-08T18:53:52+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Kenomic",
+      "x_account": "KenomicAI",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "wake-wake",
+        "蛋总"
+      ],
+      "description": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
+      "first_seen_utc": "2026-11-27T02:29:00+00:00",
+      "last_seen_utc": "2026-12-08T18:27:01+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Kinetiq",
       "x_account": "Kinetiq_xyz",
       "total_mentions": 2,
@@ -42936,6 +43211,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "Quan Troopers",
+      "x_account": "QuanTroopers",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "daaaa",
+        "wake-wake"
+      ],
+      "description": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
+      "first_seen_utc": "2026-12-07T18:47:59+00:00",
+      "last_seen_utc": "2026-12-08T17:20:09+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Quantum Grid",
       "x_account": "quantumgrid21",
       "total_mentions": 2,
@@ -42947,6 +43237,21 @@
       "description": "Quantum proof safe Bitcoin : Post Quantum NFT Inscription",
       "first_seen_utc": "2026-12-07T05:36:35+00:00",
       "last_seen_utc": "2026-12-07T10:32:49+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "QubitButterflies 🦋",
+      "x_account": "qubitflap",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "speest 💎",
+        "👑 tank"
+      ],
+      "description": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
+      "first_seen_utc": "2026-12-08T17:14:24+00:00",
+      "last_seen_utc": "2026-12-08T17:23:14+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -44143,6 +44448,20 @@
       "description": "The Digital Ark for NFTs & DeFi on @CantonNetwork . Marketplace, swap, wallet. Private and self-custodial.",
       "first_seen_utc": "2026-11-04T12:59:24+00:00",
       "last_seen_utc": "2026-11-04T12:59:24+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Arklis",
+      "x_account": "arklisdotapp",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "BTC alpha"
+      ],
+      "description": "Launch tokens, share your vision, and trade — all in one place.",
+      "first_seen_utc": "2026-12-08T17:28:20+00:00",
+      "last_seen_utc": "2026-12-08T17:28:20+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -47171,6 +47490,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Integral",
+      "x_account": "integral_fi",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "poet"
+      ],
+      "description": "The multipool factory for @Enter_Elysium . Permissionless indexes, powered by @arbitrum orbit.",
+      "first_seen_utc": "2026-12-08T17:33:44+00:00",
+      "last_seen_utc": "2026-12-08T17:33:44+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "intelligent dance markets",
       "x_account": "theidmfun",
       "total_mentions": 1,
@@ -47335,20 +47668,6 @@
       "description": "🫂 Velcorian | NFT Collector|",
       "first_seen_utc": "2026-12-06T11:18:46+00:00",
       "last_seen_utc": "2026-12-06T11:18:46+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Kenomic",
-      "x_account": "KenomicAI",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "蛋总"
-      ],
-      "description": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
-      "first_seen_utc": "2026-11-27T02:29:00+00:00",
-      "last_seen_utc": "2026-11-27T02:29:00+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -49523,20 +49842,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Quan Troopers",
-      "x_account": "QuanTroopers",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "wake-wake"
-      ],
-      "description": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
-      "first_seen_utc": "2026-12-07T18:47:59+00:00",
-      "last_seen_utc": "2026-12-07T18:47:59+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
       "project": "Quantum Inscriptions",
       "x_account": "Quantum_insc",
       "total_mentions": 1,
@@ -49561,20 +49866,6 @@
       "description": "Keccak-256 anti-quantum vaults that protect your crypto. Open source, no admin.",
       "first_seen_utc": "2026-12-07T14:19:23+00:00",
       "last_seen_utc": "2026-12-07T14:19:23+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "QubitButterflies 🦋",
-      "x_account": "qubitflap",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "speest 💎"
-      ],
-      "description": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
-      "first_seen_utc": "2026-12-08T17:14:24+00:00",
-      "last_seen_utc": "2026-12-08T17:14:24+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -52169,6 +52460,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "老白｜LaoBai 🌊 👑",
+      "x_account": "bclaobai",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "中登老韭菜 🌳 活得久才是硬道理，每天发现加密新机会 🏊‍♂️ 独立思考社区主理人 🤔 🟣 Solar member of @solana_zh 所有内容均不构成投资建议 🤝",
+      "first_seen_utc": "2026-12-09T02:53:51+00:00",
+      "last_seen_utc": "2026-12-09T02:53:51+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "赵铁柱",
       "x_account": "d515399",
       "total_mentions": 1,
@@ -52200,14 +52505,108 @@
   "daily": [
     {
       "date": "2026-12-09",
-      "totalRows": 1,
-      "projectCount": 1,
-      "focusCount": 0,
-      "candidateCount": 1,
+      "totalRows": 11,
+      "projectCount": 8,
+      "focusCount": 3,
+      "candidateCount": 5,
       "crossSource": 0,
-      "newCount": 1,
-      "repeatCount": 0,
+      "newCount": 6,
+      "repeatCount": 2,
       "projects": [
+        {
+          "project": "Basemint",
+          "account": "basemintlaunch",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "NΞO",
+            "speest 💎"
+          ],
+          "tgAlphas": [
+            "NΞO",
+            "speest 💎"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-08T19:29:53+00:00",
+          "lastSeen": "2026-12-08T20:36:24+00:00",
+          "description": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Basemint",
+              "account": "basemintlaunch",
+              "alpha": "NΞO",
+              "seenAt": "2026-12-08T19:29:53+00:00",
+              "messageId": "dodtwitterbot/42968",
+              "description": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base.",
+              "text": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base."
+            },
+            {
+              "source": "TG",
+              "project": "Basemint",
+              "account": "basemintlaunch",
+              "alpha": "speest 💎",
+              "seenAt": "2026-12-08T20:36:24+00:00",
+              "messageId": "dodtwitterbot/42975",
+              "description": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base.",
+              "text": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base."
+            }
+          ],
+          "text": " Basemint basemintlaunch Memes that pay their holders. The first launchpad where conviction pays. Live on Base. Basemint basemintlaunch Memes that pay their holders. The first launchpad where conviction pays. Live on Base.",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "keldrin",
+          "account": "usekeldrin",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "Mutu 🕸️",
+            "flaxsed"
+          ],
+          "tgAlphas": [
+            "Mutu 🕸️",
+            "flaxsed"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-08T18:50:47+00:00",
+          "lastSeen": "2026-12-08T18:53:52+00:00",
+          "description": "The verified record for tokenized stocks on Base. Free API + MCP for agents.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "keldrin",
+              "account": "usekeldrin",
+              "alpha": "flaxsed",
+              "seenAt": "2026-12-08T18:50:47+00:00",
+              "messageId": "dodtwitterbot/42966",
+              "description": "The verified record for tokenized stocks on Base. Free API + MCP for agents.",
+              "text": "The verified record for tokenized stocks on Base. Free API + MCP for agents."
+            },
+            {
+              "source": "TG",
+              "project": "keldrin",
+              "account": "usekeldrin",
+              "alpha": "Mutu 🕸️",
+              "seenAt": "2026-12-08T18:53:52+00:00",
+              "messageId": "dodtwitterbot/42967",
+              "description": "The verified record for tokenized stocks on Base. Free API + MCP for agents.",
+              "text": "The verified record for tokenized stocks on Base. Free API + MCP for agents."
+            }
+          ],
+          "text": " keldrin usekeldrin The verified record for tokenized stocks on Base. Free API + MCP for agents. keldrin usekeldrin The verified record for tokenized stocks on Base. Free API + MCP for agents.",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
         {
           "project": "QubitButterflies 🦋",
           "account": "qubitflap",
@@ -52215,15 +52614,17 @@
             "TG"
           ],
           "alphas": [
-            "speest 💎"
+            "speest 💎",
+            "👑 tank"
           ],
           "tgAlphas": [
-            "speest 💎"
+            "speest 💎",
+            "👑 tank"
           ],
           "xAlphas": [],
-          "mentions": 1,
+          "mentions": 2,
           "firstSeen": "2026-12-08T17:14:24+00:00",
-          "lastSeen": "2026-12-08T17:14:24+00:00",
+          "lastSeen": "2026-12-08T17:23:14+00:00",
           "description": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
           "rows": [
             {
@@ -52235,9 +52636,194 @@
               "messageId": "dodtwitterbot/42956",
               "description": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
               "text": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋"
+            },
+            {
+              "source": "TG",
+              "project": "QubitButterflies 🦋",
+              "account": "qubitflap",
+              "alpha": "👑 tank",
+              "seenAt": "2026-12-08T17:23:14+00:00",
+              "messageId": "dodtwitterbot/42959",
+              "description": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
+              "text": "10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋"
             }
           ],
-          "text": " QubitButterflies 🦋 qubitflap 10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
+          "text": " QubitButterflies 🦋 qubitflap 10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋 QubitButterflies 🦋 qubitflap 10,000 quantum butterflies made of light. Vaults secured by one-time hash signatures, not wallet keys. Their forms stay hidden until they emerge. 🦋",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Arklis",
+          "account": "arklisdotapp",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "BTC alpha"
+          ],
+          "tgAlphas": [
+            "BTC alpha"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-08T17:28:20+00:00",
+          "lastSeen": "2026-12-08T17:28:20+00:00",
+          "description": "Launch tokens, share your vision, and trade — all in one place.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Arklis",
+              "account": "arklisdotapp",
+              "alpha": "BTC alpha",
+              "seenAt": "2026-12-08T17:28:20+00:00",
+              "messageId": "dodtwitterbot/42960",
+              "description": "Launch tokens, share your vision, and trade — all in one place.",
+              "text": "Launch tokens, share your vision, and trade — all in one place."
+            }
+          ],
+          "text": " Arklis arklisdotapp Launch tokens, share your vision, and trade — all in one place.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Integral",
+          "account": "integral_fi",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "poet"
+          ],
+          "tgAlphas": [
+            "poet"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-08T17:33:44+00:00",
+          "lastSeen": "2026-12-08T17:33:44+00:00",
+          "description": "The multipool factory for @Enter_Elysium . Permissionless indexes, powered by @arbitrum orbit.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Integral",
+              "account": "integral_fi",
+              "alpha": "poet",
+              "seenAt": "2026-12-08T17:33:44+00:00",
+              "messageId": "dodtwitterbot/42962",
+              "description": "The multipool factory for @Enter_Elysium . Permissionless indexes, powered by @arbitrum orbit.",
+              "text": "The multipool factory for @Enter_Elysium . Permissionless indexes, powered by @arbitrum orbit."
+            }
+          ],
+          "text": " Integral integral_fi The multipool factory for @Enter_Elysium . Permissionless indexes, powered by @arbitrum orbit.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Kenomic",
+          "account": "KenomicAI",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "wake-wake"
+          ],
+          "tgAlphas": [
+            "wake-wake"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-08T18:27:01+00:00",
+          "lastSeen": "2026-12-08T18:27:01+00:00",
+          "description": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Kenomic",
+              "account": "KenomicAI",
+              "alpha": "wake-wake",
+              "seenAt": "2026-12-08T18:27:01+00:00",
+              "messageId": "dodtwitterbot/42965",
+              "description": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
+              "text": "The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain."
+            }
+          ],
+          "text": " Kenomic KenomicAI The AI that launches Digital Assets. And keeps them alive.\n\nDesign | Validate | Launch | Manage\n\nAny type of token, on any blockchain.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "Quan Troopers",
+          "account": "QuanTroopers",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "daaaa"
+          ],
+          "tgAlphas": [
+            "daaaa"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-08T17:20:09+00:00",
+          "lastSeen": "2026-12-08T17:20:09+00:00",
+          "description": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Quan Troopers",
+              "account": "QuanTroopers",
+              "alpha": "daaaa",
+              "seenAt": "2026-12-08T17:20:09+00:00",
+              "messageId": "dodtwitterbot/42957",
+              "description": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
+              "text": "Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents."
+            }
+          ],
+          "text": " Quan Troopers QuanTroopers Quantum can't catch these Troopers. Built on ERC-8519 secured with PQ signatures and minted by AI agents.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "老白｜LaoBai 🌊 👑",
+          "account": "bclaobai",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-09T02:53:51+00:00",
+          "lastSeen": "2026-12-09T02:53:51+00:00",
+          "description": "中登老韭菜 🌳 活得久才是硬道理，每天发现加密新机会 🏊‍♂️ 独立思考社区主理人 🤔 🟣 Solar member of @solana_zh 所有内容均不构成投资建议 🤝",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "老白｜LaoBai 🌊 👑",
+              "account": "bclaobai",
+              "alpha": "守拙",
+              "seenAt": "2026-12-09T02:53:51+00:00",
+              "messageId": "dodtwitterbot/42986",
+              "description": "中登老韭菜 🌳 活得久才是硬道理，每天发现加密新机会 🏊‍♂️ 独立思考社区主理人 🤔 🟣 Solar member of @solana_zh 所有内容均不构成投资建议 🤝",
+              "text": "中登老韭菜 🌳 活得久才是硬道理，每天发现加密新机会 🏊‍♂️ 独立思考社区主理人 🤔 🟣 Solar member of @solana_zh 所有内容均不构成投资建议 🤝"
+            }
+          ],
+          "text": " 老白｜LaoBai 🌊 👑 bclaobai 中登老韭菜 🌳 活得久才是硬道理，每天发现加密新机会 🏊‍♂️ 独立思考社区主理人 🤔 🟣 Solar member of @solana_zh 所有内容均不构成投资建议 🤝",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -100253,559 +100839,564 @@
   ],
   "reports": [
     {
+      "file": "2026-12-09-0255-telegram-update.md",
+      "title": "2026-12-09-0255-telegram-update",
+      "updatedAt": "2026-12-09T02:55:31.745Z"
+    },
+    {
       "file": "2026-12-08-1715-telegram-update.md",
       "title": "2026-12-08-1715-telegram-update",
-      "updatedAt": "2026-12-08T17:15:09.693Z"
+      "updatedAt": "2026-12-09T02:55:29.598Z"
     },
     {
       "file": "2026-12-08-0548-telegram-update.md",
       "title": "2026-12-08-0548-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.598Z"
     },
     {
       "file": "2026-12-07-1736-telegram-update.md",
       "title": "2026-12-07-1736-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.598Z"
     },
     {
       "file": "2026-12-07-0255-telegram-update.md",
       "title": "2026-12-07-0255-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.598Z"
     },
     {
       "file": "2026-12-06-1819-telegram-update.md",
       "title": "2026-12-06-1819-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.598Z"
     },
     {
       "file": "2026-12-06-0930-telegram-update.md",
       "title": "2026-12-06-0930-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.598Z"
     },
     {
       "file": "2026-12-05-2329-telegram-update.md",
       "title": "2026-12-05-2329-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.598Z"
     },
     {
       "file": "2026-12-05-1445-telegram-update.md",
       "title": "2026-12-05-1445-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.598Z"
     },
     {
       "file": "2026-12-05-0310-telegram-update.md",
       "title": "2026-12-05-0310-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.598Z"
     },
     {
       "file": "2026-12-04-1827-telegram-update.md",
       "title": "2026-12-04-1827-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.598Z"
     },
     {
       "file": "2026-12-04-0825-telegram-update.md",
       "title": "2026-12-04-0825-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.598Z"
     },
     {
       "file": "2026-12-03-1205-telegram-update.md",
       "title": "2026-12-03-1205-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-12-02-0719-telegram-update.md",
       "title": "2026-12-02-0719-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-12-01-0756-telegram-update.md",
       "title": "2026-12-01-0756-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-30-1728-telegram-update.md",
       "title": "2026-11-30-1728-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-30-0259-telegram-update.md",
       "title": "2026-11-30-0259-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-29-1820-telegram-update.md",
       "title": "2026-11-29-1820-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.335Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-29-0931-telegram-update.md",
       "title": "2026-11-29-0931-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.334Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.333Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-12-08T17:15:06.332Z"
+      "updatedAt": "2026-12-09T02:55:29.597Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-12-08T17:15:06.331Z"
+      "updatedAt": "2026-12-09T02:55:29.595Z"
     }
   ]
 }
