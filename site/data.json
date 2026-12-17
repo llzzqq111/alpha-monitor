@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-16T19:41:18.652Z",
+  "generatedAt": "2026-12-17T01:57:41.311Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 43752,
-    "lastMessageAt": "2026-12-16T19:37:46+00:00",
-    "lastCheckedAt": "2026-12-16T19:41:18.325Z",
-    "previousMessageId": 43678,
-    "pagesRead": 4,
-    "messagesRead": 74,
-    "newProjectRecords": 36,
+    "lastMessageId": 43775,
+    "lastMessageAt": "2026-12-16T23:08:34+00:00",
+    "lastCheckedAt": "2026-12-17T01:57:40.979Z",
+    "previousMessageId": 43752,
+    "pagesRead": 2,
+    "messagesRead": 23,
+    "newProjectRecords": 11,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 1827,
+    "telegramRows": 1838,
     "xRows": 0,
-    "projects": 1108,
+    "projects": 1117,
     "crossSource": 0
   },
   "projects": [
@@ -6270,6 +6270,76 @@
       "avatarUrl": ""
     },
     {
+      "project": "RGBVOX",
+      "account": "RGBVOX",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "lakka",
+        "wake-wake",
+        "八九",
+        "守拙"
+      ],
+      "tgAlphas": [
+        "lakka",
+        "wake-wake",
+        "八九",
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 4,
+      "firstSeen": "2026-12-06T18:13:10+00:00",
+      "lastSeen": "2026-12-16T21:08:08+00:00",
+      "description": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "RGBVOX",
+          "account": "RGBVOX",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-06T18:13:10+00:00",
+          "messageId": "dodtwitterbot/42753",
+          "description": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection",
+          "text": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection"
+        },
+        {
+          "source": "TG",
+          "project": "RGBVOX",
+          "account": "RGBVOX",
+          "alpha": "守拙",
+          "seenAt": "2026-12-06T18:26:59+00:00",
+          "messageId": "dodtwitterbot/42755",
+          "description": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection",
+          "text": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection"
+        },
+        {
+          "source": "TG",
+          "project": "RGBVOX",
+          "account": "RGBVOX",
+          "alpha": "八九",
+          "seenAt": "2026-12-08T06:35:14+00:00",
+          "messageId": "dodtwitterbot/42894",
+          "description": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection",
+          "text": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection"
+        },
+        {
+          "source": "TG",
+          "project": "RGBVOX",
+          "account": "RGBVOX",
+          "alpha": "lakka",
+          "seenAt": "2026-12-16T21:08:08+00:00",
+          "messageId": "dodtwitterbot/43760",
+          "description": "6666 Private voxel avatars on Bitcoin RGB\nBuilt as Private UDAs Collection\nReal World Utility",
+          "text": "6666 Private voxel avatars on Bitcoin RGB\nBuilt as Private UDAs Collection\nReal World Utility"
+        }
+      ],
+      "text": " RGBVOX RGBVOX Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection RGBVOX RGBVOX Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection RGBVOX RGBVOX Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection RGBVOX RGBVOX 6666 Private voxel avatars on Bitcoin RGB\nBuilt as Private UDAs Collection\nReal World Utility",
+      "score": 8,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Rostrum",
       "account": "rostrumsale",
       "sources": [
@@ -10525,64 +10595,6 @@
         }
       ],
       "text": " Revvy tryrevvy The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world Revvy tryrevvy The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world Revvy tryrevvy The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
-      "score": 6,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
-      "project": "RGBVOX",
-      "account": "RGBVOX",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "wake-wake",
-        "八九",
-        "守拙"
-      ],
-      "tgAlphas": [
-        "wake-wake",
-        "八九",
-        "守拙"
-      ],
-      "xAlphas": [],
-      "mentions": 3,
-      "firstSeen": "2026-12-06T18:13:10+00:00",
-      "lastSeen": "2026-12-08T06:35:14+00:00",
-      "description": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "RGBVOX",
-          "account": "RGBVOX",
-          "alpha": "wake-wake",
-          "seenAt": "2026-12-06T18:13:10+00:00",
-          "messageId": "dodtwitterbot/42753",
-          "description": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection",
-          "text": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection"
-        },
-        {
-          "source": "TG",
-          "project": "RGBVOX",
-          "account": "RGBVOX",
-          "alpha": "守拙",
-          "seenAt": "2026-12-06T18:26:59+00:00",
-          "messageId": "dodtwitterbot/42755",
-          "description": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection",
-          "text": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection"
-        },
-        {
-          "source": "TG",
-          "project": "RGBVOX",
-          "account": "RGBVOX",
-          "alpha": "八九",
-          "seenAt": "2026-12-08T06:35:14+00:00",
-          "messageId": "dodtwitterbot/42894",
-          "description": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection",
-          "text": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection"
-        }
-      ],
-      "text": " RGBVOX RGBVOX Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection RGBVOX RGBVOX Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection RGBVOX RGBVOX Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection",
       "score": 6,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -17512,6 +17524,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "Ordirats 🐀 building MASKED",
+      "account": "ratsonchain",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "daaaa",
+        "lakka"
+      ],
+      "tgAlphas": [
+        "daaaa",
+        "lakka"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-15T09:35:09+00:00",
+      "lastSeen": "2026-12-16T21:08:08+00:00",
+      "description": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Ordirats 🐀 building MASKED",
+          "account": "ratsonchain",
+          "alpha": "daaaa",
+          "seenAt": "2026-12-15T09:35:09+00:00",
+          "messageId": "dodtwitterbot/43610",
+          "description": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
+          "text": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀"
+        },
+        {
+          "source": "TG",
+          "project": "Ordirats 🐀 building MASKED",
+          "account": "ratsonchain",
+          "alpha": "lakka",
+          "seenAt": "2026-12-16T21:08:08+00:00",
+          "messageId": "dodtwitterbot/43759",
+          "description": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
+          "text": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀"
+        }
+      ],
+      "text": " Ordirats 🐀 building MASKED ratsonchain Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀 Ordirats 🐀 building MASKED ratsonchain Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Origin",
       "account": "Originonzero",
       "sources": [
@@ -23093,6 +23151,40 @@
         }
       ],
       "text": " Atlas Atlas_Elysium The hedged liquidity layer of @Enter_Elysium . Earn the fees, skip the impermanent loss.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "ATOMA.fi",
+      "account": "atoma_fi",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-16T22:32:39+00:00",
+      "lastSeen": "2026-12-16T22:32:39+00:00",
+      "description": "Earn market-neutral RWA yield and perp DEX points with one USDC deposit. Powered by @Lighter_xyz @tradexyz @QFEX @entropyIO @extendedapp",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "ATOMA.fi",
+          "account": "atoma_fi",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-16T22:32:39+00:00",
+          "messageId": "dodtwitterbot/43763",
+          "description": "Earn market-neutral RWA yield and perp DEX points with one USDC deposit. Powered by @Lighter_xyz @tradexyz @QFEX @entropyIO @extendedapp",
+          "text": "Earn market-neutral RWA yield and perp DEX points with one USDC deposit. Powered by @Lighter_xyz @tradexyz @QFEX @entropyIO @extendedapp"
+        }
+      ],
+      "text": " ATOMA.fi atoma_fi Earn market-neutral RWA yield and perp DEX points with one USDC deposit. Powered by @Lighter_xyz @tradexyz @QFEX @entropyIO @extendedapp",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -35644,6 +35736,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Nora",
+      "account": "norafinancexyz",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-16T22:33:39+00:00",
+      "lastSeen": "2026-12-16T22:33:39+00:00",
+      "description": "The home of &#036;BRS and &#036;BRS+ / The Brazilian Real Stablecoin ecosystem for Neobanks, DeFi and beyond 🇧🇷 | Live on Solana, Ethereum, Base and Polygon",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Nora",
+          "account": "norafinancexyz",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-16T22:33:39+00:00",
+          "messageId": "dodtwitterbot/43770",
+          "description": "The home of &#036;BRS and &#036;BRS+ / The Brazilian Real Stablecoin ecosystem for Neobanks, DeFi and beyond 🇧🇷 | Live on Solana, Ethereum, Base and Polygon",
+          "text": "The home of &#036;BRS and &#036;BRS+ / The Brazilian Real Stablecoin ecosystem for Neobanks, DeFi and beyond 🇧🇷 | Live on Solana, Ethereum, Base and Polygon"
+        }
+      ],
+      "text": " Nora norafinancexyz The home of &#036;BRS and &#036;BRS+ / The Brazilian Real Stablecoin ecosystem for Neobanks, DeFi and beyond 🇧🇷 | Live on Solana, Ethereum, Base and Polygon",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "NorenAgent",
       "account": "NorenAgent",
       "sources": [
@@ -36392,40 +36518,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Ordirats 🐀 building MASKED",
-      "account": "ratsonchain",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "daaaa"
-      ],
-      "tgAlphas": [
-        "daaaa"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-15T09:35:09+00:00",
-      "lastSeen": "2026-12-15T09:35:09+00:00",
-      "description": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Ordirats 🐀 building MASKED",
-          "account": "ratsonchain",
-          "alpha": "daaaa",
-          "seenAt": "2026-12-15T09:35:09+00:00",
-          "messageId": "dodtwitterbot/43610",
-          "description": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
-          "text": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀"
-        }
-      ],
-      "text": " Ordirats 🐀 building MASKED ratsonchain Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
       "project": "OrdVibeHQ ⚡",
       "account": "OrdVibeHQ",
       "sources": [
@@ -36523,6 +36615,40 @@
         }
       ],
       "text": " Orionpad orionpad Orionpad launch tokens with post-quantum proof of origin anchored to Monero.\n@Enter_Elysium provides verifiable digital birth certificates for tokens.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "over.computer ¬‿¬",
+      "account": "overdotcomputer",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-16T22:33:39+00:00",
+      "lastSeen": "2026-12-16T22:33:39+00:00",
+      "description": "final boss prop trading terminal. on solana.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "over.computer ¬‿¬",
+          "account": "overdotcomputer",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-16T22:33:39+00:00",
+          "messageId": "dodtwitterbot/43767",
+          "description": "final boss prop trading terminal. on solana.",
+          "text": "final boss prop trading terminal. on solana."
+        }
+      ],
+      "text": " over.computer ¬‿¬ overdotcomputer final boss prop trading terminal. on solana.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -37101,6 +37227,40 @@
         }
       ],
       "text": " Perch AI PerchTerminal Autonomous multi-agent workspace for financial, writing, research, coding and operational work.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Peridot Finance",
+      "account": "peridotprotocol",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-16T22:32:39+00:00",
+      "lastSeen": "2026-12-16T22:32:39+00:00",
+      "description": "The First DeFi Broker. 🟢\nOne account for every chain. Earn interest on your crypto, borrow against collateral, and stay in control with non-custodial DeFi.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Peridot Finance",
+          "account": "peridotprotocol",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-16T22:32:39+00:00",
+          "messageId": "dodtwitterbot/43764",
+          "description": "The First DeFi Broker. 🟢\nOne account for every chain. Earn interest on your crypto, borrow against collateral, and stay in control with non-custodial DeFi.",
+          "text": "The First DeFi Broker. 🟢\nOne account for every chain. Earn interest on your crypto, borrow against collateral, and stay in control with non-custodial DeFi."
+        }
+      ],
+      "text": " Peridot Finance peridotprotocol The First DeFi Broker. 🟢\nOne account for every chain. Earn interest on your crypto, borrow against collateral, and stay in control with non-custodial DeFi.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -38393,6 +38553,40 @@
         }
       ],
       "text": " Qtum qtum Qtum is a smart contract platform forked from Bitcoin Core and Ethereum. Since launching in 2017, Qtum has not gone offline. In 2025, https://t.co/eLLkYU17Fq was launched",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Quantillon Protocol",
+      "account": "QuantillonFX",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-16T22:37:46+00:00",
+      "lastSeen": "2026-12-16T22:37:46+00:00",
+      "description": "Quantillon Protocol",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Quantillon Protocol",
+          "account": "QuantillonFX",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-16T22:37:46+00:00",
+          "messageId": "dodtwitterbot/43771",
+          "description": "Quantillon Protocol",
+          "text": "Quantillon Protocol"
+        }
+      ],
+      "text": " Quantillon Protocol QuantillonFX Quantillon Protocol",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -39860,6 +40054,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Runner",
+      "account": "RunnerDEX",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-16T22:33:39+00:00",
+      "lastSeen": "2026-12-16T22:33:39+00:00",
+      "description": "You have options. Long or short any tokenized asset, including fresh new memes.\n\nFully onchain options DEX on @solana . Backed by @colosseum .",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Runner",
+          "account": "RunnerDEX",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-16T22:33:39+00:00",
+          "messageId": "dodtwitterbot/43769",
+          "description": "You have options. Long or short any tokenized asset, including fresh new memes.\n\nFully onchain options DEX on @solana . Backed by @colosseum .",
+          "text": "You have options. Long or short any tokenized asset, including fresh new memes.\n\nFully onchain options DEX on @solana . Backed by @colosseum ."
+        }
+      ],
+      "text": " Runner RunnerDEX You have options. Long or short any tokenized asset, including fresh new memes.\n\nFully onchain options DEX on @solana . Backed by @colosseum .",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Rush_Agent",
       "account": "Rush_agentb",
       "sources": [
@@ -40438,6 +40666,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "sentry",
+      "account": "sentry_exchange",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "阿宏"
+      ],
+      "tgAlphas": [
+        "阿宏"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-16T23:07:34+00:00",
+      "lastSeen": "2026-12-16T23:07:34+00:00",
+      "description": "fully onchain spot | perp dex on @solana",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "sentry",
+          "account": "sentry_exchange",
+          "alpha": "阿宏",
+          "seenAt": "2026-12-16T23:07:34+00:00",
+          "messageId": "dodtwitterbot/43772",
+          "description": "fully onchain spot | perp dex on @solana",
+          "text": "fully onchain spot | perp dex on @solana"
+        }
+      ],
+      "text": " sentry sentry_exchange fully onchain spot | perp dex on @solana",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Set Sail&#33;",
       "account": "PlaySetSail",
       "sources": [
@@ -40943,6 +41205,40 @@
         }
       ],
       "text": " smol salvatormundi cidadededeus36 PULSANTI OPERIETUR. Bitcoin @pepespixel @ordinalswallet",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Snow",
+      "account": "snowsign_io",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "lakka"
+      ],
+      "tgAlphas": [
+        "lakka"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-16T21:46:00+00:00",
+      "lastSeen": "2026-12-16T21:46:00+00:00",
+      "description": "Self-custody with no single private key. Enforceable policies for you, your team, and your AI agents. Quantum-ready. Cross-chain.\n\nNo token. No KYC.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Snow",
+          "account": "snowsign_io",
+          "alpha": "lakka",
+          "seenAt": "2026-12-16T21:46:00+00:00",
+          "messageId": "dodtwitterbot/43762",
+          "description": "Self-custody with no single private key. Enforceable policies for you, your team, and your AI agents. Quantum-ready. Cross-chain.\n\nNo token. No KYC.",
+          "text": "Self-custody with no single private key. Enforceable policies for you, your team, and your AI agents. Quantum-ready. Cross-chain.\n\nNo token. No KYC."
+        }
+      ],
+      "text": " Snow snowsign_io Self-custody with no single private key. Enforceable policies for you, your team, and your AI agents. Quantum-ready. Cross-chain.\n\nNo token. No KYC.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -45538,6 +45834,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Zona",
+      "account": "zona_io",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-16T22:32:39+00:00",
+      "lastSeen": "2026-12-16T22:32:39+00:00",
+      "description": "Trade and Lend Stock Tokens on @robinhoodcrypto\n\nBacked by @animocabrands @PurpleSlurping @robinhoodcrypto @arbitrum",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Zona",
+          "account": "zona_io",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-16T22:32:39+00:00",
+          "messageId": "dodtwitterbot/43765",
+          "description": "Trade and Lend Stock Tokens on @robinhoodcrypto\n\nBacked by @animocabrands @PurpleSlurping @robinhoodcrypto @arbitrum",
+          "text": "Trade and Lend Stock Tokens on @robinhoodcrypto\n\nBacked by @animocabrands @PurpleSlurping @robinhoodcrypto @arbitrum"
+        }
+      ],
+      "text": " Zona zona_io Trade and Lend Stock Tokens on @robinhoodcrypto\n\nBacked by @animocabrands @PurpleSlurping @robinhoodcrypto @arbitrum",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Zonks",
       "account": "ZonksFun",
       "sources": [
@@ -47660,6 +47990,23 @@
       "avatarUrl": ""
     },
     {
+      "project": "RGBVOX",
+      "x_account": "RGBVOX",
+      "total_mentions": 4,
+      "unique_alphas": 4,
+      "alphas": [
+        "lakka",
+        "wake-wake",
+        "八九",
+        "守拙"
+      ],
+      "description": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection",
+      "first_seen_utc": "2026-12-06T18:13:10+00:00",
+      "last_seen_utc": "2026-12-16T21:08:08+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
       "project": "Rostrum",
       "x_account": "rostrumsale",
       "total_mentions": 4,
@@ -48815,22 +49162,6 @@
       "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
       "first_seen_utc": "2026-11-04T21:55:06+00:00",
       "last_seen_utc": "2026-11-24T13:06:13+00:00",
-      "status": "priority",
-      "avatarUrl": ""
-    },
-    {
-      "project": "RGBVOX",
-      "x_account": "RGBVOX",
-      "total_mentions": 3,
-      "unique_alphas": 3,
-      "alphas": [
-        "wake-wake",
-        "八九",
-        "守拙"
-      ],
-      "description": "Private voxel avatars on Bitcoin RGB\nPublic character · Private side only the holder unlocks\nBuilt as Private UDAs\nWL FreeMint Collection",
-      "first_seen_utc": "2026-12-06T18:13:10+00:00",
-      "last_seen_utc": "2026-12-08T06:35:14+00:00",
       "status": "priority",
       "avatarUrl": ""
     },
@@ -51020,6 +51351,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "Ordirats 🐀 building MASKED",
+      "x_account": "ratsonchain",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "daaaa",
+        "lakka"
+      ],
+      "description": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
+      "first_seen_utc": "2026-12-15T09:35:09+00:00",
+      "last_seen_utc": "2026-12-16T21:08:08+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Origin",
       "x_account": "Originonzero",
       "total_mentions": 2,
@@ -52989,6 +53335,20 @@
       "description": "The hedged liquidity layer of @Enter_Elysium . Earn the fees, skip the impermanent loss.",
       "first_seen_utc": "2026-10-29T12:00:51+00:00",
       "last_seen_utc": "2026-10-29T12:00:51+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "ATOMA.fi",
+      "x_account": "atoma_fi",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "Earn market-neutral RWA yield and perp DEX points with one USDC deposit. Powered by @Lighter_xyz @tradexyz @QFEX @entropyIO @extendedapp",
+      "first_seen_utc": "2026-12-16T22:32:39+00:00",
+      "last_seen_utc": "2026-12-16T22:32:39+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -58159,6 +58519,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Nora",
+      "x_account": "norafinancexyz",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "The home of &#036;BRS and &#036;BRS+ / The Brazilian Real Stablecoin ecosystem for Neobanks, DeFi and beyond 🇧🇷 | Live on Solana, Ethereum, Base and Polygon",
+      "first_seen_utc": "2026-12-16T22:33:39+00:00",
+      "last_seen_utc": "2026-12-16T22:33:39+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "NorenAgent",
       "x_account": "NorenAgent",
       "total_mentions": 1,
@@ -58467,20 +58841,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Ordirats 🐀 building MASKED",
-      "x_account": "ratsonchain",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "daaaa"
-      ],
-      "description": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
-      "first_seen_utc": "2026-12-15T09:35:09+00:00",
-      "last_seen_utc": "2026-12-15T09:35:09+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
       "project": "OrdVibeHQ ⚡",
       "x_account": "OrdVibeHQ",
       "total_mentions": 1,
@@ -58519,6 +58879,20 @@
       "description": "Orionpad launch tokens with post-quantum proof of origin anchored to Monero.\n@Enter_Elysium provides verifiable digital birth certificates for tokens.",
       "first_seen_utc": "2026-11-09T09:31:23+00:00",
       "last_seen_utc": "2026-11-09T09:31:23+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "over.computer ¬‿¬",
+      "x_account": "overdotcomputer",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "final boss prop trading terminal. on solana.",
+      "first_seen_utc": "2026-12-16T22:33:39+00:00",
+      "last_seen_utc": "2026-12-16T22:33:39+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -58757,6 +59131,20 @@
       "description": "Autonomous multi-agent workspace for financial, writing, research, coding and operational work.",
       "first_seen_utc": "2026-11-05T10:50:12+00:00",
       "last_seen_utc": "2026-11-05T10:50:12+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Peridot Finance",
+      "x_account": "peridotprotocol",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "The First DeFi Broker. 🟢\nOne account for every chain. Earn interest on your crypto, borrow against collateral, and stay in control with non-custodial DeFi.",
+      "first_seen_utc": "2026-12-16T22:32:39+00:00",
+      "last_seen_utc": "2026-12-16T22:32:39+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -59289,6 +59677,20 @@
       "description": "Qtum is a smart contract platform forked from Bitcoin Core and Ethereum. Since launching in 2017, Qtum has not gone offline. In 2025, https://t.co/eLLkYU17Fq was launched",
       "first_seen_utc": "2026-12-06T04:18:16+00:00",
       "last_seen_utc": "2026-12-06T04:18:16+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Quantillon Protocol",
+      "x_account": "QuantillonFX",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "Quantillon Protocol",
+      "first_seen_utc": "2026-12-16T22:37:46+00:00",
+      "last_seen_utc": "2026-12-16T22:37:46+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -59895,6 +60297,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Runner",
+      "x_account": "RunnerDEX",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "You have options. Long or short any tokenized asset, including fresh new memes.\n\nFully onchain options DEX on @solana . Backed by @colosseum .",
+      "first_seen_utc": "2026-12-16T22:33:39+00:00",
+      "last_seen_utc": "2026-12-16T22:33:39+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Rush_Agent",
       "x_account": "Rush_agentb",
       "total_mentions": 1,
@@ -60133,6 +60549,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "sentry",
+      "x_account": "sentry_exchange",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "阿宏"
+      ],
+      "description": "fully onchain spot | perp dex on @solana",
+      "first_seen_utc": "2026-12-16T23:07:34+00:00",
+      "last_seen_utc": "2026-12-16T23:07:34+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Set Sail&#33;",
       "x_account": "PlaySetSail",
       "total_mentions": 1,
@@ -60339,6 +60769,20 @@
       "description": "PULSANTI OPERIETUR. Bitcoin @pepespixel @ordinalswallet",
       "first_seen_utc": "2026-12-06T19:03:02+00:00",
       "last_seen_utc": "2026-12-06T19:03:02+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Snow",
+      "x_account": "snowsign_io",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "lakka"
+      ],
+      "description": "Self-custody with no single private key. Enforceable policies for you, your team, and your AI agents. Quantum-ready. Cross-chain.\n\nNo token. No KYC.",
+      "first_seen_utc": "2026-12-16T21:46:00+00:00",
+      "last_seen_utc": "2026-12-16T21:46:00+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -62233,6 +62677,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Zona",
+      "x_account": "zona_io",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "Trade and Lend Stock Tokens on @robinhoodcrypto\n\nBacked by @animocabrands @PurpleSlurping @robinhoodcrypto @arbitrum",
+      "first_seen_utc": "2026-12-16T22:32:39+00:00",
+      "last_seen_utc": "2026-12-16T22:32:39+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Zonks",
       "x_account": "ZonksFun",
       "total_mentions": 1,
@@ -62558,13 +63016,13 @@
   "daily": [
     {
       "date": "2026-12-17",
-      "totalRows": 16,
-      "projectCount": 14,
+      "totalRows": 27,
+      "projectCount": 25,
       "focusCount": 2,
-      "candidateCount": 12,
+      "candidateCount": 23,
       "crossSource": 0,
-      "newCount": 12,
-      "repeatCount": 2,
+      "newCount": 21,
+      "repeatCount": 4,
       "projects": [
         {
           "project": "Snowroll",
@@ -62657,6 +63115,41 @@
           "text": " Xuan Robotics xuanrobotics Towards zero-shot, generalised physical superintelligence (ZGPSI) Xuan Robotics xuanrobotics Towards zero-shot, generalised physical superintelligence (ZGPSI)",
           "score": 4,
           "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "ATOMA.fi",
+          "account": "atoma_fi",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-16T22:32:39+00:00",
+          "lastSeen": "2026-12-16T22:32:39+00:00",
+          "description": "Earn market-neutral RWA yield and perp DEX points with one USDC deposit. Powered by @Lighter_xyz @tradexyz @QFEX @entropyIO @extendedapp",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "ATOMA.fi",
+              "account": "atoma_fi",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-16T22:32:39+00:00",
+              "messageId": "dodtwitterbot/43763",
+              "description": "Earn market-neutral RWA yield and perp DEX points with one USDC deposit. Powered by @Lighter_xyz @tradexyz @QFEX @entropyIO @extendedapp",
+              "text": "Earn market-neutral RWA yield and perp DEX points with one USDC deposit. Powered by @Lighter_xyz @tradexyz @QFEX @entropyIO @extendedapp"
+            }
+          ],
+          "text": " ATOMA.fi atoma_fi Earn market-neutral RWA yield and perp DEX points with one USDC deposit. Powered by @Lighter_xyz @tradexyz @QFEX @entropyIO @extendedapp",
+          "score": 2,
+          "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "new"
         },
@@ -62906,6 +63399,146 @@
           "dayStatus": "new"
         },
         {
+          "project": "Nora",
+          "account": "norafinancexyz",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-16T22:33:39+00:00",
+          "lastSeen": "2026-12-16T22:33:39+00:00",
+          "description": "The home of &#036;BRS and &#036;BRS+ / The Brazilian Real Stablecoin ecosystem for Neobanks, DeFi and beyond 🇧🇷 | Live on Solana, Ethereum, Base and Polygon",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Nora",
+              "account": "norafinancexyz",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-16T22:33:39+00:00",
+              "messageId": "dodtwitterbot/43770",
+              "description": "The home of &#036;BRS and &#036;BRS+ / The Brazilian Real Stablecoin ecosystem for Neobanks, DeFi and beyond 🇧🇷 | Live on Solana, Ethereum, Base and Polygon",
+              "text": "The home of &#036;BRS and &#036;BRS+ / The Brazilian Real Stablecoin ecosystem for Neobanks, DeFi and beyond 🇧🇷 | Live on Solana, Ethereum, Base and Polygon"
+            }
+          ],
+          "text": " Nora norafinancexyz The home of &#036;BRS and &#036;BRS+ / The Brazilian Real Stablecoin ecosystem for Neobanks, DeFi and beyond 🇧🇷 | Live on Solana, Ethereum, Base and Polygon",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Ordirats 🐀 building MASKED",
+          "account": "ratsonchain",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "lakka"
+          ],
+          "tgAlphas": [
+            "lakka"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-16T21:08:08+00:00",
+          "lastSeen": "2026-12-16T21:08:08+00:00",
+          "description": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Ordirats 🐀 building MASKED",
+              "account": "ratsonchain",
+              "alpha": "lakka",
+              "seenAt": "2026-12-16T21:08:08+00:00",
+              "messageId": "dodtwitterbot/43759",
+              "description": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
+              "text": "Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀"
+            }
+          ],
+          "text": " Ordirats 🐀 building MASKED ratsonchain Building MASKED, a free, open-source Bitcoin wallet with a private side (silent payments, RGB, ordinals). Shipping on Bitcoin, Solana, ETH & Zcash since 2022 🐀",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "over.computer ¬‿¬",
+          "account": "overdotcomputer",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-16T22:33:39+00:00",
+          "lastSeen": "2026-12-16T22:33:39+00:00",
+          "description": "final boss prop trading terminal. on solana.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "over.computer ¬‿¬",
+              "account": "overdotcomputer",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-16T22:33:39+00:00",
+              "messageId": "dodtwitterbot/43767",
+              "description": "final boss prop trading terminal. on solana.",
+              "text": "final boss prop trading terminal. on solana."
+            }
+          ],
+          "text": " over.computer ¬‿¬ overdotcomputer final boss prop trading terminal. on solana.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Peridot Finance",
+          "account": "peridotprotocol",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-16T22:32:39+00:00",
+          "lastSeen": "2026-12-16T22:32:39+00:00",
+          "description": "The First DeFi Broker. 🟢\nOne account for every chain. Earn interest on your crypto, borrow against collateral, and stay in control with non-custodial DeFi.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Peridot Finance",
+              "account": "peridotprotocol",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-16T22:32:39+00:00",
+              "messageId": "dodtwitterbot/43764",
+              "description": "The First DeFi Broker. 🟢\nOne account for every chain. Earn interest on your crypto, borrow against collateral, and stay in control with non-custodial DeFi.",
+              "text": "The First DeFi Broker. 🟢\nOne account for every chain. Earn interest on your crypto, borrow against collateral, and stay in control with non-custodial DeFi."
+            }
+          ],
+          "text": " Peridot Finance peridotprotocol The First DeFi Broker. 🟢\nOne account for every chain. Earn interest on your crypto, borrow against collateral, and stay in control with non-custodial DeFi.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "Project Harmonia",
           "account": "JoinHarmonia",
           "sources": [
@@ -62976,6 +63609,76 @@
           "dayStatus": "new"
         },
         {
+          "project": "Quantillon Protocol",
+          "account": "QuantillonFX",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-16T22:37:46+00:00",
+          "lastSeen": "2026-12-16T22:37:46+00:00",
+          "description": "Quantillon Protocol",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Quantillon Protocol",
+              "account": "QuantillonFX",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-16T22:37:46+00:00",
+              "messageId": "dodtwitterbot/43771",
+              "description": "Quantillon Protocol",
+              "text": "Quantillon Protocol"
+            }
+          ],
+          "text": " Quantillon Protocol QuantillonFX Quantillon Protocol",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "RGBVOX",
+          "account": "RGBVOX",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "lakka"
+          ],
+          "tgAlphas": [
+            "lakka"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-16T21:08:08+00:00",
+          "lastSeen": "2026-12-16T21:08:08+00:00",
+          "description": "6666 Private voxel avatars on Bitcoin RGB\nBuilt as Private UDAs Collection\nReal World Utility",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "RGBVOX",
+              "account": "RGBVOX",
+              "alpha": "lakka",
+              "seenAt": "2026-12-16T21:08:08+00:00",
+              "messageId": "dodtwitterbot/43760",
+              "description": "6666 Private voxel avatars on Bitcoin RGB\nBuilt as Private UDAs Collection\nReal World Utility",
+              "text": "6666 Private voxel avatars on Bitcoin RGB\nBuilt as Private UDAs Collection\nReal World Utility"
+            }
+          ],
+          "text": " RGBVOX RGBVOX 6666 Private voxel avatars on Bitcoin RGB\nBuilt as Private UDAs Collection\nReal World Utility",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
           "project": "Rob Hadick ＞|＜",
           "account": "HadickM",
           "sources": [
@@ -63005,6 +63708,111 @@
             }
           ],
           "text": " Rob Hadick ＞|＜ HadickM Co-Managing Partner @Dragonfly\n\nInvesting at the frontier of money and markets | Previously Goldentree, @goldmansachs , and others",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Runner",
+          "account": "RunnerDEX",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-16T22:33:39+00:00",
+          "lastSeen": "2026-12-16T22:33:39+00:00",
+          "description": "You have options. Long or short any tokenized asset, including fresh new memes.\n\nFully onchain options DEX on @solana . Backed by @colosseum .",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Runner",
+              "account": "RunnerDEX",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-16T22:33:39+00:00",
+              "messageId": "dodtwitterbot/43769",
+              "description": "You have options. Long or short any tokenized asset, including fresh new memes.\n\nFully onchain options DEX on @solana . Backed by @colosseum .",
+              "text": "You have options. Long or short any tokenized asset, including fresh new memes.\n\nFully onchain options DEX on @solana . Backed by @colosseum ."
+            }
+          ],
+          "text": " Runner RunnerDEX You have options. Long or short any tokenized asset, including fresh new memes.\n\nFully onchain options DEX on @solana . Backed by @colosseum .",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "sentry",
+          "account": "sentry_exchange",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "阿宏"
+          ],
+          "tgAlphas": [
+            "阿宏"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-16T23:07:34+00:00",
+          "lastSeen": "2026-12-16T23:07:34+00:00",
+          "description": "fully onchain spot | perp dex on @solana",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "sentry",
+              "account": "sentry_exchange",
+              "alpha": "阿宏",
+              "seenAt": "2026-12-16T23:07:34+00:00",
+              "messageId": "dodtwitterbot/43772",
+              "description": "fully onchain spot | perp dex on @solana",
+              "text": "fully onchain spot | perp dex on @solana"
+            }
+          ],
+          "text": " sentry sentry_exchange fully onchain spot | perp dex on @solana",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Snow",
+          "account": "snowsign_io",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "lakka"
+          ],
+          "tgAlphas": [
+            "lakka"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-16T21:46:00+00:00",
+          "lastSeen": "2026-12-16T21:46:00+00:00",
+          "description": "Self-custody with no single private key. Enforceable policies for you, your team, and your AI agents. Quantum-ready. Cross-chain.\n\nNo token. No KYC.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Snow",
+              "account": "snowsign_io",
+              "alpha": "lakka",
+              "seenAt": "2026-12-16T21:46:00+00:00",
+              "messageId": "dodtwitterbot/43762",
+              "description": "Self-custody with no single private key. Enforceable policies for you, your team, and your AI agents. Quantum-ready. Cross-chain.\n\nNo token. No KYC.",
+              "text": "Self-custody with no single private key. Enforceable policies for you, your team, and your AI agents. Quantum-ready. Cross-chain.\n\nNo token. No KYC."
+            }
+          ],
+          "text": " Snow snowsign_io Self-custody with no single private key. Enforceable policies for you, your team, and your AI agents. Quantum-ready. Cross-chain.\n\nNo token. No KYC.",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -63075,6 +63883,41 @@
             }
           ],
           "text": " Vuon vuon_ai Reliable, reproducible agentic analytics",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Zona",
+          "account": "zona_io",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-16T22:32:39+00:00",
+          "lastSeen": "2026-12-16T22:32:39+00:00",
+          "description": "Trade and Lend Stock Tokens on @robinhoodcrypto\n\nBacked by @animocabrands @PurpleSlurping @robinhoodcrypto @arbitrum",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Zona",
+              "account": "zona_io",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-16T22:32:39+00:00",
+              "messageId": "dodtwitterbot/43765",
+              "description": "Trade and Lend Stock Tokens on @robinhoodcrypto\n\nBacked by @animocabrands @PurpleSlurping @robinhoodcrypto @arbitrum",
+              "text": "Trade and Lend Stock Tokens on @robinhoodcrypto\n\nBacked by @animocabrands @PurpleSlurping @robinhoodcrypto @arbitrum"
+            }
+          ],
+          "text": " Zona zona_io Trade and Lend Stock Tokens on @robinhoodcrypto\n\nBacked by @animocabrands @PurpleSlurping @robinhoodcrypto @arbitrum",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -119963,619 +120806,624 @@
   ],
   "reports": [
     {
+      "file": "2026-12-17-0157-telegram-update.md",
+      "title": "2026-12-17-0157-telegram-update",
+      "updatedAt": "2026-12-17T01:57:40.978Z"
+    },
+    {
       "file": "2026-12-16-1941-telegram-update.md",
       "title": "2026-12-16-1941-telegram-update",
-      "updatedAt": "2026-12-16T19:41:18.325Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-16-0649-telegram-update.md",
       "title": "2026-12-16-0649-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-15-1330-telegram-update.md",
       "title": "2026-12-15-1330-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-14-1625-telegram-update.md",
       "title": "2026-12-14-1625-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-14-0124-telegram-update.md",
       "title": "2026-12-14-0124-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-13-0918-telegram-update.md",
       "title": "2026-12-13-0918-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-12-2106-telegram-update.md",
       "title": "2026-12-12-2106-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-12-0255-telegram-update.md",
       "title": "2026-12-12-0255-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-11-0650-telegram-update.md",
       "title": "2026-12-11-0650-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-10-1000-telegram-update.md",
       "title": "2026-12-10-1000-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-09-1929-telegram-update.md",
       "title": "2026-12-09-1929-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-09-0255-telegram-update.md",
       "title": "2026-12-09-0255-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-08-1715-telegram-update.md",
       "title": "2026-12-08-1715-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-08-0548-telegram-update.md",
       "title": "2026-12-08-0548-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-07-1736-telegram-update.md",
       "title": "2026-12-07-1736-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-07-0255-telegram-update.md",
       "title": "2026-12-07-0255-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-06-1819-telegram-update.md",
       "title": "2026-12-06-1819-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-06-0930-telegram-update.md",
       "title": "2026-12-06-0930-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-05-2329-telegram-update.md",
       "title": "2026-12-05-2329-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-05-1445-telegram-update.md",
       "title": "2026-12-05-1445-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-05-0310-telegram-update.md",
       "title": "2026-12-05-0310-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-04-1827-telegram-update.md",
       "title": "2026-12-04-1827-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-04-0825-telegram-update.md",
       "title": "2026-12-04-0825-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-03-1205-telegram-update.md",
       "title": "2026-12-03-1205-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.242Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-02-0719-telegram-update.md",
       "title": "2026-12-02-0719-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-12-01-0756-telegram-update.md",
       "title": "2026-12-01-0756-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-11-30-1728-telegram-update.md",
       "title": "2026-11-30-1728-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-11-30-0259-telegram-update.md",
       "title": "2026-11-30-0259-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-11-29-1820-telegram-update.md",
       "title": "2026-11-29-1820-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-11-29-0931-telegram-update.md",
       "title": "2026-11-29-0931-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.003Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.241Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.002Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-12-16T19:41:10.240Z"
+      "updatedAt": "2026-12-17T01:57:25.001Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-12-16T19:41:10.239Z"
+      "updatedAt": "2026-12-17T01:57:25.000Z"
     }
   ]
 }
