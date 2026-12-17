@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-17T01:57:41.311Z",
+  "generatedAt": "2026-12-17T07:59:27.090Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 43775,
-    "lastMessageAt": "2026-12-16T23:08:34+00:00",
-    "lastCheckedAt": "2026-12-17T01:57:40.979Z",
-    "previousMessageId": 43752,
-    "pagesRead": 2,
-    "messagesRead": 23,
-    "newProjectRecords": 11,
+    "lastMessageId": 43788,
+    "lastMessageAt": "2026-12-17T07:48:14+00:00",
+    "lastCheckedAt": "2026-12-17T07:59:26.642Z",
+    "previousMessageId": 43775,
+    "pagesRead": 1,
+    "messagesRead": 13,
+    "newProjectRecords": 5,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 1838,
+    "telegramRows": 1843,
     "xRows": 0,
-    "projects": 1117,
+    "projects": 1120,
     "crossSource": 0
   },
   "projects": [
@@ -10542,6 +10542,64 @@
       "avatarUrl": ""
     },
     {
+      "project": "RealFi",
+      "account": "realfi_co",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "speest 💎",
+        "wake-wake",
+        "蛋总"
+      ],
+      "tgAlphas": [
+        "speest 💎",
+        "wake-wake",
+        "蛋总"
+      ],
+      "xAlphas": [],
+      "mentions": 3,
+      "firstSeen": "2026-12-11T20:10:14+00:00",
+      "lastSeen": "2026-12-17T02:12:53+00:00",
+      "description": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "RealFi",
+          "account": "realfi_co",
+          "alpha": "蛋总",
+          "seenAt": "2026-12-11T20:10:14+00:00",
+          "messageId": "dodtwitterbot/43339",
+          "description": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
+          "text": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙"
+        },
+        {
+          "source": "TG",
+          "project": "RealFi",
+          "account": "realfi_co",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-12T04:12:54+00:00",
+          "messageId": "dodtwitterbot/43354",
+          "description": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
+          "text": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙"
+        },
+        {
+          "source": "TG",
+          "project": "RealFi",
+          "account": "realfi_co",
+          "alpha": "speest 💎",
+          "seenAt": "2026-12-17T02:12:53+00:00",
+          "messageId": "dodtwitterbot/43776",
+          "description": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
+          "text": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙"
+        }
+      ],
+      "text": " RealFi realfi_co Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙 RealFi realfi_co Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙 RealFi realfi_co Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
+      "score": 6,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Revvy",
       "account": "tryrevvy",
       "sources": [
@@ -15500,6 +15558,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "inkonchain_cn",
+      "account": "inkonchain_cn",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "发誓要做永赚大师",
+        "蛋总"
+      ],
+      "tgAlphas": [
+        "发誓要做永赚大师",
+        "蛋总"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-15T13:26:26+00:00",
+      "lastSeen": "2026-12-17T06:35:20+00:00",
+      "description": "@inkonchain in 🇨🇳",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "inkonchain_cn",
+          "account": "inkonchain_cn",
+          "alpha": "蛋总",
+          "seenAt": "2026-12-15T13:26:26+00:00",
+          "messageId": "dodtwitterbot/43642",
+          "description": "@inkonchain in 🇨🇳",
+          "text": "@inkonchain in 🇨🇳"
+        },
+        {
+          "source": "TG",
+          "project": "inkonchain_cn",
+          "account": "inkonchain_cn",
+          "alpha": "发誓要做永赚大师",
+          "seenAt": "2026-12-17T06:35:20+00:00",
+          "messageId": "dodtwitterbot/43785",
+          "description": "@inkonchain in 🇨🇳",
+          "text": "@inkonchain in 🇨🇳"
+        }
+      ],
+      "text": " inkonchain_cn inkonchain_cn @inkonchain in 🇨🇳 inkonchain_cn inkonchain_cn @inkonchain in 🇨🇳",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Instance Labs",
       "account": "InstanceLab",
       "sources": [
@@ -18807,52 +18911,6 @@
         }
       ],
       "text": " Realbond realbondai Real agents ，Real bonding curve.\nBind your agent address to X /Launchpad On BNB Chain Realbond realbondai Real agents ，Real bonding curve.\nBind your agent address to X /Launchpad On BNB Chain",
-      "score": 4,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
-      "project": "RealFi",
-      "account": "realfi_co",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "wake-wake",
-        "蛋总"
-      ],
-      "tgAlphas": [
-        "wake-wake",
-        "蛋总"
-      ],
-      "xAlphas": [],
-      "mentions": 2,
-      "firstSeen": "2026-12-11T20:10:14+00:00",
-      "lastSeen": "2026-12-12T04:12:54+00:00",
-      "description": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "RealFi",
-          "account": "realfi_co",
-          "alpha": "蛋总",
-          "seenAt": "2026-12-11T20:10:14+00:00",
-          "messageId": "dodtwitterbot/43339",
-          "description": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
-          "text": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙"
-        },
-        {
-          "source": "TG",
-          "project": "RealFi",
-          "account": "realfi_co",
-          "alpha": "wake-wake",
-          "seenAt": "2026-12-12T04:12:54+00:00",
-          "messageId": "dodtwitterbot/43354",
-          "description": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
-          "text": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙"
-        }
-      ],
-      "text": " RealFi realfi_co Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙 RealFi realfi_co Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -31622,40 +31680,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "inkonchain_cn",
-      "account": "inkonchain_cn",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "蛋总"
-      ],
-      "tgAlphas": [
-        "蛋总"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-15T13:26:26+00:00",
-      "lastSeen": "2026-12-15T13:26:26+00:00",
-      "description": "@inkonchain in 🇨🇳",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "inkonchain_cn",
-          "account": "inkonchain_cn",
-          "alpha": "蛋总",
-          "seenAt": "2026-12-15T13:26:26+00:00",
-          "messageId": "dodtwitterbot/43642",
-          "description": "@inkonchain in 🇨🇳",
-          "text": "@inkonchain in 🇨🇳"
-        }
-      ],
-      "text": " inkonchain_cn inkonchain_cn @inkonchain in 🇨🇳",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
       "project": "InkQuests",
       "account": "inkquests",
       "sources": [
@@ -35561,6 +35585,40 @@
         }
       ],
       "text": " nft_mint_speed nft_mint_speed 🚨 Read and write comments to identify scam projects 🚨\n\nReal-time Ethereum NFT mint tracker\nLive EVM collection alerts\nDiscover new mints before they trend",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "nftsupply",
+      "account": "nftsupply",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "Mutu 🕸️"
+      ],
+      "tgAlphas": [
+        "Mutu 🕸️"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-17T07:48:14+00:00",
+      "lastSeen": "2026-12-17T07:48:14+00:00",
+      "description": "nftsupply",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "nftsupply",
+          "account": "nftsupply",
+          "alpha": "Mutu 🕸️",
+          "seenAt": "2026-12-17T07:48:14+00:00",
+          "messageId": "dodtwitterbot/43787",
+          "description": "nftsupply",
+          "text": "nftsupply"
+        }
+      ],
+      "text": " nftsupply nftsupply nftsupply",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -45018,6 +45076,74 @@
       "avatarUrl": ""
     },
     {
+      "project": "Witnesszk",
+      "account": "Witontac",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "NΞO"
+      ],
+      "tgAlphas": [
+        "NΞO"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-17T03:02:11+00:00",
+      "lastSeen": "2026-12-17T03:02:11+00:00",
+      "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Witnesszk",
+          "account": "Witontac",
+          "alpha": "NΞO",
+          "seenAt": "2026-12-17T03:02:11+00:00",
+          "messageId": "dodtwitterbot/43777",
+          "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+          "text": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof."
+        }
+      ],
+      "text": " Witnesszk Witontac The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Wotspad",
+      "account": "wots_pad",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zhiluo"
+      ],
+      "tgAlphas": [
+        "zhiluo"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-17T04:06:17+00:00",
+      "lastSeen": "2026-12-17T04:06:17+00:00",
+      "description": "Post-Quantum Security. Fair Launch. Privacy Capsule OTC Market. @flapdotsh APP",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Wotspad",
+          "account": "wots_pad",
+          "alpha": "zhiluo",
+          "seenAt": "2026-12-17T04:06:17+00:00",
+          "messageId": "dodtwitterbot/43781",
+          "description": "Post-Quantum Security. Fair Launch. Privacy Capsule OTC Market. @flapdotsh APP",
+          "text": "Post-Quantum Security. Fair Launch. Privacy Capsule OTC Market. @flapdotsh APP"
+        }
+      ],
+      "text": " Wotspad wots_pad Post-Quantum Security. Fair Launch. Privacy Capsule OTC Market. @flapdotsh APP",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Xochi.fi",
       "account": "xochi_fi",
       "sources": [
@@ -49150,6 +49276,22 @@
       "avatarUrl": ""
     },
     {
+      "project": "RealFi",
+      "x_account": "realfi_co",
+      "total_mentions": 3,
+      "unique_alphas": 3,
+      "alphas": [
+        "speest 💎",
+        "wake-wake",
+        "蛋总"
+      ],
+      "description": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
+      "first_seen_utc": "2026-12-11T20:10:14+00:00",
+      "last_seen_utc": "2026-12-17T02:12:53+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
       "project": "Revvy",
       "x_account": "tryrevvy",
       "total_mentions": 3,
@@ -50691,6 +50833,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "inkonchain_cn",
+      "x_account": "inkonchain_cn",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "发誓要做永赚大师",
+        "蛋总"
+      ],
+      "description": "@inkonchain in 🇨🇳",
+      "first_seen_utc": "2026-12-15T13:26:26+00:00",
+      "last_seen_utc": "2026-12-17T06:35:20+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Instance Labs",
       "x_account": "InstanceLab",
       "total_mentions": 2,
@@ -51767,21 +51924,6 @@
       "description": "Real agents ，Real bonding curve.\nBind your agent address to X /Launchpad On BNB Chain",
       "first_seen_utc": "2026-10-29T07:28:41+00:00",
       "last_seen_utc": "2026-10-29T13:15:58+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "RealFi",
-      "x_account": "realfi_co",
-      "total_mentions": 2,
-      "unique_alphas": 2,
-      "alphas": [
-        "wake-wake",
-        "蛋总"
-      ],
-      "description": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
-      "first_seen_utc": "2026-12-11T20:10:14+00:00",
-      "last_seen_utc": "2026-12-12T04:12:54+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -56825,20 +56967,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "inkonchain_cn",
-      "x_account": "inkonchain_cn",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "蛋总"
-      ],
-      "description": "@inkonchain in 🇨🇳",
-      "first_seen_utc": "2026-12-15T13:26:26+00:00",
-      "last_seen_utc": "2026-12-15T13:26:26+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
       "project": "InkQuests",
       "x_account": "inkquests",
       "total_mentions": 1,
@@ -58445,6 +58573,20 @@
       "description": "🚨 Read and write comments to identify scam projects 🚨\n\nReal-time Ethereum NFT mint tracker\nLive EVM collection alerts\nDiscover new mints before they trend",
       "first_seen_utc": "2026-12-06T14:53:51+00:00",
       "last_seen_utc": "2026-12-06T14:53:51+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "nftsupply",
+      "x_account": "nftsupply",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "Mutu 🕸️"
+      ],
+      "description": "nftsupply",
+      "first_seen_utc": "2026-12-17T07:48:14+00:00",
+      "last_seen_utc": "2026-12-17T07:48:14+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -62341,6 +62483,34 @@
       "avatarUrl": ""
     },
     {
+      "project": "Witnesszk",
+      "x_account": "Witontac",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "NΞO"
+      ],
+      "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+      "first_seen_utc": "2026-12-17T03:02:11+00:00",
+      "last_seen_utc": "2026-12-17T03:02:11+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Wotspad",
+      "x_account": "wots_pad",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zhiluo"
+      ],
+      "description": "Post-Quantum Security. Fair Launch. Privacy Capsule OTC Market. @flapdotsh APP",
+      "first_seen_utc": "2026-12-17T04:06:17+00:00",
+      "last_seen_utc": "2026-12-17T04:06:17+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Xochi.fi",
       "x_account": "xochi_fi",
       "total_mentions": 1,
@@ -63016,13 +63186,13 @@
   "daily": [
     {
       "date": "2026-12-17",
-      "totalRows": 27,
-      "projectCount": 25,
+      "totalRows": 32,
+      "projectCount": 30,
       "focusCount": 2,
-      "candidateCount": 23,
+      "candidateCount": 28,
       "crossSource": 0,
-      "newCount": 21,
-      "repeatCount": 4,
+      "newCount": 24,
+      "repeatCount": 6,
       "projects": [
         {
           "project": "Snowroll",
@@ -63259,6 +63429,41 @@
           "dayStatus": "new"
         },
         {
+          "project": "inkonchain_cn",
+          "account": "inkonchain_cn",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "发誓要做永赚大师"
+          ],
+          "tgAlphas": [
+            "发誓要做永赚大师"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-17T06:35:20+00:00",
+          "lastSeen": "2026-12-17T06:35:20+00:00",
+          "description": "@inkonchain in 🇨🇳",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "inkonchain_cn",
+              "account": "inkonchain_cn",
+              "alpha": "发誓要做永赚大师",
+              "seenAt": "2026-12-17T06:35:20+00:00",
+              "messageId": "dodtwitterbot/43785",
+              "description": "@inkonchain in 🇨🇳",
+              "text": "@inkonchain in 🇨🇳"
+            }
+          ],
+          "text": " inkonchain_cn inkonchain_cn @inkonchain in 🇨🇳",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
           "project": "Karman Industries",
           "account": "Karman_ind",
           "sources": [
@@ -63358,6 +63563,41 @@
             }
           ],
           "text": " MRMARKET MRMARKETETH Trades ETH. Burns &#036;MRMKT.\nBuy the bottom. Get paid to wait.\n\nDon't chase him. Let MRMKT come to you.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "nftsupply",
+          "account": "nftsupply",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "Mutu 🕸️"
+          ],
+          "tgAlphas": [
+            "Mutu 🕸️"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-17T07:48:14+00:00",
+          "lastSeen": "2026-12-17T07:48:14+00:00",
+          "description": "nftsupply",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "nftsupply",
+              "account": "nftsupply",
+              "alpha": "Mutu 🕸️",
+              "seenAt": "2026-12-17T07:48:14+00:00",
+              "messageId": "dodtwitterbot/43787",
+              "description": "nftsupply",
+              "text": "nftsupply"
+            }
+          ],
+          "text": " nftsupply nftsupply nftsupply",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -63644,6 +63884,41 @@
           "dayStatus": "new"
         },
         {
+          "project": "RealFi",
+          "account": "realfi_co",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "speest 💎"
+          ],
+          "tgAlphas": [
+            "speest 💎"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-17T02:12:53+00:00",
+          "lastSeen": "2026-12-17T02:12:53+00:00",
+          "description": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "RealFi",
+              "account": "realfi_co",
+              "alpha": "speest 💎",
+              "seenAt": "2026-12-17T02:12:53+00:00",
+              "messageId": "dodtwitterbot/43776",
+              "description": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
+              "text": "Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙"
+            }
+          ],
+          "text": " RealFi realfi_co Connecting on-chain capital to real-world markets: A next-gen stablecoin, where holding becomes owning. 🪙",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
           "project": "RGBVOX",
           "account": "RGBVOX",
           "sources": [
@@ -63883,6 +64158,76 @@
             }
           ],
           "text": " Vuon vuon_ai Reliable, reproducible agentic analytics",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Witnesszk",
+          "account": "Witontac",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "NΞO"
+          ],
+          "tgAlphas": [
+            "NΞO"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-17T03:02:11+00:00",
+          "lastSeen": "2026-12-17T03:02:11+00:00",
+          "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Witnesszk",
+              "account": "Witontac",
+              "alpha": "NΞO",
+              "seenAt": "2026-12-17T03:02:11+00:00",
+              "messageId": "dodtwitterbot/43777",
+              "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+              "text": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof."
+            }
+          ],
+          "text": " Witnesszk Witontac The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Wotspad",
+          "account": "wots_pad",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zhiluo"
+          ],
+          "tgAlphas": [
+            "zhiluo"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-17T04:06:17+00:00",
+          "lastSeen": "2026-12-17T04:06:17+00:00",
+          "description": "Post-Quantum Security. Fair Launch. Privacy Capsule OTC Market. @flapdotsh APP",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Wotspad",
+              "account": "wots_pad",
+              "alpha": "zhiluo",
+              "seenAt": "2026-12-17T04:06:17+00:00",
+              "messageId": "dodtwitterbot/43781",
+              "description": "Post-Quantum Security. Fair Launch. Privacy Capsule OTC Market. @flapdotsh APP",
+              "text": "Post-Quantum Security. Fair Launch. Privacy Capsule OTC Market. @flapdotsh APP"
+            }
+          ],
+          "text": " Wotspad wots_pad Post-Quantum Security. Fair Launch. Privacy Capsule OTC Market. @flapdotsh APP",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -120806,624 +121151,629 @@
   ],
   "reports": [
     {
+      "file": "2026-12-17-0759-telegram-update.md",
+      "title": "2026-12-17-0759-telegram-update",
+      "updatedAt": "2026-12-17T07:59:26.641Z"
+    },
+    {
       "file": "2026-12-17-0157-telegram-update.md",
       "title": "2026-12-17-0157-telegram-update",
-      "updatedAt": "2026-12-17T01:57:40.978Z"
+      "updatedAt": "2026-12-17T07:59:24.467Z"
     },
     {
       "file": "2026-12-16-1941-telegram-update.md",
       "title": "2026-12-16-1941-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.467Z"
     },
     {
       "file": "2026-12-16-0649-telegram-update.md",
       "title": "2026-12-16-0649-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.467Z"
     },
     {
       "file": "2026-12-15-1330-telegram-update.md",
       "title": "2026-12-15-1330-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.467Z"
     },
     {
       "file": "2026-12-14-1625-telegram-update.md",
       "title": "2026-12-14-1625-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.467Z"
     },
     {
       "file": "2026-12-14-0124-telegram-update.md",
       "title": "2026-12-14-0124-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.467Z"
     },
     {
       "file": "2026-12-13-0918-telegram-update.md",
       "title": "2026-12-13-0918-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.467Z"
     },
     {
       "file": "2026-12-12-2106-telegram-update.md",
       "title": "2026-12-12-2106-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.467Z"
     },
     {
       "file": "2026-12-12-0255-telegram-update.md",
       "title": "2026-12-12-0255-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.467Z"
     },
     {
       "file": "2026-12-11-0650-telegram-update.md",
       "title": "2026-12-11-0650-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.467Z"
     },
     {
       "file": "2026-12-10-1000-telegram-update.md",
       "title": "2026-12-10-1000-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-09-1929-telegram-update.md",
       "title": "2026-12-09-1929-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-09-0255-telegram-update.md",
       "title": "2026-12-09-0255-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-08-1715-telegram-update.md",
       "title": "2026-12-08-1715-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-08-0548-telegram-update.md",
       "title": "2026-12-08-0548-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-07-1736-telegram-update.md",
       "title": "2026-12-07-1736-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-07-0255-telegram-update.md",
       "title": "2026-12-07-0255-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-06-1819-telegram-update.md",
       "title": "2026-12-06-1819-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-06-0930-telegram-update.md",
       "title": "2026-12-06-0930-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-05-2329-telegram-update.md",
       "title": "2026-12-05-2329-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-05-1445-telegram-update.md",
       "title": "2026-12-05-1445-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-05-0310-telegram-update.md",
       "title": "2026-12-05-0310-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-04-1827-telegram-update.md",
       "title": "2026-12-04-1827-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-04-0825-telegram-update.md",
       "title": "2026-12-04-0825-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-03-1205-telegram-update.md",
       "title": "2026-12-03-1205-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-02-0719-telegram-update.md",
       "title": "2026-12-02-0719-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-12-01-0756-telegram-update.md",
       "title": "2026-12-01-0756-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-11-30-1728-telegram-update.md",
       "title": "2026-11-30-1728-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-11-30-0259-telegram-update.md",
       "title": "2026-11-30-0259-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-11-29-1820-telegram-update.md",
       "title": "2026-11-29-1820-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-11-29-0931-telegram-update.md",
       "title": "2026-11-29-0931-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.003Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.466Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.465Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.002Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-12-17T01:57:25.001Z"
+      "updatedAt": "2026-12-17T07:59:24.464Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-12-17T01:57:25.000Z"
+      "updatedAt": "2026-12-17T07:59:24.462Z"
     }
   ]
 }
