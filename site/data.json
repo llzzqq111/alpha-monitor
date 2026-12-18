@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-18T07:23:06.675Z",
+  "generatedAt": "2026-12-18T15:57:51.875Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 43862,
-    "lastMessageAt": "2026-12-18T04:41:34+00:00",
-    "lastCheckedAt": "2026-12-18T07:23:06.291Z",
-    "previousMessageId": 43860,
-    "pagesRead": 1,
-    "messagesRead": 2,
-    "newProjectRecords": 0,
+    "lastMessageId": 43887,
+    "lastMessageAt": "2026-12-18T15:01:35+00:00",
+    "lastCheckedAt": "2026-12-18T15:57:51.578Z",
+    "previousMessageId": 43862,
+    "pagesRead": 2,
+    "messagesRead": 25,
+    "newProjectRecords": 11,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 1870,
+    "telegramRows": 1881,
     "xRows": 0,
-    "projects": 1137,
+    "projects": 1143,
     "crossSource": 0
   },
   "projects": [
@@ -5898,6 +5898,76 @@
       "avatarUrl": ""
     },
     {
+      "project": "OFTFUN",
+      "account": "oftfun",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "wake-wake",
+        "zhiluo",
+        "守拙",
+        "👑 tank"
+      ],
+      "tgAlphas": [
+        "wake-wake",
+        "zhiluo",
+        "守拙",
+        "👑 tank"
+      ],
+      "xAlphas": [],
+      "mentions": 4,
+      "firstSeen": "2026-12-10T16:36:55+00:00",
+      "lastSeen": "2026-12-18T12:01:11+00:00",
+      "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "OFTFUN",
+          "account": "oftfun",
+          "alpha": "zhiluo",
+          "seenAt": "2026-12-10T16:36:55+00:00",
+          "messageId": "dodtwitterbot/43220",
+          "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
+          "text": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛"
+        },
+        {
+          "source": "TG",
+          "project": "OFTFUN",
+          "account": "oftfun",
+          "alpha": "👑 tank",
+          "seenAt": "2026-12-10T17:45:20+00:00",
+          "messageId": "dodtwitterbot/43235",
+          "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
+          "text": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛"
+        },
+        {
+          "source": "TG",
+          "project": "OFTFUN",
+          "account": "oftfun",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-11T11:52:22+00:00",
+          "messageId": "dodtwitterbot/43294",
+          "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
+          "text": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛"
+        },
+        {
+          "source": "TG",
+          "project": "OFTFUN",
+          "account": "oftfun",
+          "alpha": "守拙",
+          "seenAt": "2026-12-18T12:01:11+00:00",
+          "messageId": "dodtwitterbot/43876",
+          "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
+          "text": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛"
+        }
+      ],
+      "text": " OFTFUN oftfun The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛ OFTFUN oftfun The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛ OFTFUN oftfun The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛ OFTFUN oftfun The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
+      "score": 8,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Ord Dropz",
       "account": "Ord_Dropz",
       "sources": [
@@ -9674,64 +9744,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "OFTFUN",
-      "account": "oftfun",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "wake-wake",
-        "zhiluo",
-        "👑 tank"
-      ],
-      "tgAlphas": [
-        "wake-wake",
-        "zhiluo",
-        "👑 tank"
-      ],
-      "xAlphas": [],
-      "mentions": 3,
-      "firstSeen": "2026-12-10T16:36:55+00:00",
-      "lastSeen": "2026-12-11T11:52:22+00:00",
-      "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "OFTFUN",
-          "account": "oftfun",
-          "alpha": "zhiluo",
-          "seenAt": "2026-12-10T16:36:55+00:00",
-          "messageId": "dodtwitterbot/43220",
-          "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
-          "text": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛"
-        },
-        {
-          "source": "TG",
-          "project": "OFTFUN",
-          "account": "oftfun",
-          "alpha": "👑 tank",
-          "seenAt": "2026-12-10T17:45:20+00:00",
-          "messageId": "dodtwitterbot/43235",
-          "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
-          "text": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛"
-        },
-        {
-          "source": "TG",
-          "project": "OFTFUN",
-          "account": "oftfun",
-          "alpha": "wake-wake",
-          "seenAt": "2026-12-11T11:52:22+00:00",
-          "messageId": "dodtwitterbot/43294",
-          "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
-          "text": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛"
-        }
-      ],
-      "text": " OFTFUN oftfun The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛ OFTFUN oftfun The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛ OFTFUN oftfun The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
-      "score": 6,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
       "project": "Onee-chan",
       "account": "oneechansi",
       "sources": [
@@ -13187,6 +13199,52 @@
         }
       ],
       "text": " Bond Agent Bagent_binance A charity memecoin launched on BNB Chain, deeply tied to Binance Agentic Wallet ID with a fair bonding-curve mint mechanism.\nTelegram: https://t.co/DRCeGjM6pn Bond Agent Bagent_binance A charity memecoin launched on BNB Chain, deeply tied to Binance Agentic Wallet ID with a fair bonding-curve mint mechanism.\nTelegram: https://t.co/DRCeGjM6pn",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Bronker",
+      "account": "Bronk3r",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "wake-wake",
+        "蛋总"
+      ],
+      "tgAlphas": [
+        "wake-wake",
+        "蛋总"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-11-05T12:01:04+00:00",
+      "lastSeen": "2026-12-18T09:58:36+00:00",
+      "description": "Building the next generation of NFT marketplaces and creator economies.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Bronker",
+          "account": "Bronk3r",
+          "alpha": "蛋总",
+          "seenAt": "2026-11-05T12:01:04+00:00",
+          "messageId": "dodtwitterbot/39761",
+          "description": "Building the next generation of NFT marketplaces and creator economies.",
+          "text": "Building the next generation of NFT marketplaces and creator economies."
+        },
+        {
+          "source": "TG",
+          "project": "Bronker",
+          "account": "Bronk3r",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-18T09:58:36+00:00",
+          "messageId": "dodtwitterbot/43864",
+          "description": "A permissionless launchpad and marketplace for token + NFT economies.",
+          "text": "A permissionless launchpad and marketplace for token + NFT economies."
+        }
+      ],
+      "text": " Bronker Bronk3r Building the next generation of NFT marketplaces and creator economies. Bronker Bronk3r A permissionless launchpad and marketplace for token + NFT economies.",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -17838,6 +17896,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "OrdVibeHQ ⚡",
+      "account": "OrdVibeHQ",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "wake-wake",
+        "守拙"
+      ],
+      "tgAlphas": [
+        "wake-wake",
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-05T04:47:15+00:00",
+      "lastSeen": "2026-12-18T12:52:49+00:00",
+      "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "OrdVibeHQ ⚡",
+          "account": "OrdVibeHQ",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-05T04:47:15+00:00",
+          "messageId": "dodtwitterbot/42554",
+          "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
+          "text": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again."
+        },
+        {
+          "source": "TG",
+          "project": "OrdVibeHQ ⚡",
+          "account": "OrdVibeHQ",
+          "alpha": "守拙",
+          "seenAt": "2026-12-18T12:52:49+00:00",
+          "messageId": "dodtwitterbot/43881",
+          "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Making Bitcoin a playground again.\n◉RD: https://t.co/x0BV4Zc6z1",
+          "text": "HQ of the VibeCoders: Rebels vibing chaos on chain. Making Bitcoin a playground again.\n◉RD: https://t.co/x0BV4Zc6z1"
+        }
+      ],
+      "text": " OrdVibeHQ ⚡ OrdVibeHQ HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again. OrdVibeHQ ⚡ OrdVibeHQ HQ of the VibeCoders: Rebels vibing chaos on chain. Making Bitcoin a playground again.\n◉RD: https://t.co/x0BV4Zc6z1",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Origin",
       "account": "Originonzero",
       "sources": [
@@ -21288,6 +21392,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "Witnesszk",
+      "account": "Witontac",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "NΞO",
+        "wake-wake"
+      ],
+      "tgAlphas": [
+        "NΞO",
+        "wake-wake"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-17T03:02:11+00:00",
+      "lastSeen": "2026-12-18T13:00:19+00:00",
+      "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Witnesszk",
+          "account": "Witontac",
+          "alpha": "NΞO",
+          "seenAt": "2026-12-17T03:02:11+00:00",
+          "messageId": "dodtwitterbot/43777",
+          "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+          "text": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof."
+        },
+        {
+          "source": "TG",
+          "project": "Witness",
+          "account": "Witontac",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-18T13:00:19+00:00",
+          "messageId": "dodtwitterbot/43882",
+          "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+          "text": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof."
+        }
+      ],
+      "text": " Witnesszk Witontac The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof. Witness Witontac The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "xiaosu",
       "account": "xiaosu998",
       "sources": [
@@ -21421,6 +21571,52 @@
         }
       ],
       "text": " Yeetr Yeetr_fun Onchain options for the tokens you hold. Yeetr Yeetr_fun Onchain options for the tokens you hold.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Zero Cool",
+      "account": "ZeroCool_AI",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "speest 💎",
+        "守拙"
+      ],
+      "tgAlphas": [
+        "speest 💎",
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-11-06T17:23:16+00:00",
+      "lastSeen": "2026-12-18T14:28:58+00:00",
+      "description": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO , @Kinetiq_xyz and more&#33;",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Zero Cool",
+          "account": "ZeroCool_AI",
+          "alpha": "speest 💎",
+          "seenAt": "2026-11-06T17:23:16+00:00",
+          "messageId": "dodtwitterbot/39963",
+          "description": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO and more&#33;",
+          "text": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO and more&#33;"
+        },
+        {
+          "source": "TG",
+          "project": "Zero Cool",
+          "account": "ZeroCool_AI",
+          "alpha": "守拙",
+          "seenAt": "2026-12-18T14:28:58+00:00",
+          "messageId": "dodtwitterbot/43886",
+          "description": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO , @Kinetiq_xyz and more&#33;",
+          "text": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO , @Kinetiq_xyz and more&#33;"
+        }
+      ],
+      "text": " Zero Cool ZeroCool_AI AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO and more&#33; Zero Cool ZeroCool_AI AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO , @Kinetiq_xyz and more&#33;",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -24048,6 +24244,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "BG",
+      "account": "BitGod21",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-18T11:59:06+00:00",
+      "lastSeen": "2026-12-18T11:59:06+00:00",
+      "description": "BITCOIN ACCELERATIONIST | MARKETMAXXING",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "BG",
+          "account": "BitGod21",
+          "alpha": "守拙",
+          "seenAt": "2026-12-18T11:59:06+00:00",
+          "messageId": "dodtwitterbot/43875",
+          "description": "BITCOIN ACCELERATIONIST | MARKETMAXXING",
+          "text": "BITCOIN ACCELERATIONIST | MARKETMAXXING"
+        }
+      ],
+      "text": " BG BitGod21 BITCOIN ACCELERATIONIST | MARKETMAXXING",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Big Floppa",
       "account": "BigFloppaEth",
       "sources": [
@@ -24757,40 +24987,6 @@
         }
       ],
       "text": " Both Both_Markets Launch coins on @MontraXYZ paired with anything on Elysium, on the first launchpad built for it.",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Bronker",
-      "account": "Bronk3r",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "蛋总"
-      ],
-      "tgAlphas": [
-        "蛋总"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-11-05T12:01:04+00:00",
-      "lastSeen": "2026-11-05T12:01:04+00:00",
-      "description": "Building the next generation of NFT marketplaces and creator economies.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Bronker",
-          "account": "Bronk3r",
-          "alpha": "蛋总",
-          "seenAt": "2026-11-05T12:01:04+00:00",
-          "messageId": "dodtwitterbot/39761",
-          "description": "Building the next generation of NFT marketplaces and creator economies.",
-          "text": "Building the next generation of NFT marketplaces and creator economies."
-        }
-      ],
-      "text": " Bronker Bronk3r Building the next generation of NFT marketplaces and creator economies.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -25947,6 +26143,40 @@
         }
       ],
       "text": " Codex trycodex The one API for your entire blockchain data stack. Codex provides real-time, enriched data for 60M tokens across 80 networks and 410M wallets.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Coingecko Finance",
+      "account": "coingecko_rwa",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "unsynned"
+      ],
+      "tgAlphas": [
+        "unsynned"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-18T11:20:29+00:00",
+      "lastSeen": "2026-12-18T11:20:29+00:00",
+      "description": "TradFi news & data from @coingecko , tracking 1,900+ tokenized stocks, ETFs & commodities. Follow for breaking headlines, earnings, CPI & Fed decisions.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Coingecko Finance",
+          "account": "coingecko_rwa",
+          "alpha": "unsynned",
+          "seenAt": "2026-12-18T11:20:29+00:00",
+          "messageId": "dodtwitterbot/43869",
+          "description": "TradFi news & data from @coingecko , tracking 1,900+ tokenized stocks, ETFs & commodities. Follow for breaking headlines, earnings, CPI & Fed decisions.",
+          "text": "TradFi news & data from @coingecko , tracking 1,900+ tokenized stocks, ETFs & commodities. Follow for breaking headlines, earnings, CPI & Fed decisions."
+        }
+      ],
+      "text": " Coingecko Finance coingecko_rwa TradFi news & data from @coingecko , tracking 1,900+ tokenized stocks, ETFs & commodities. Follow for breaking headlines, earnings, CPI & Fed decisions.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -34010,6 +34240,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Loom",
+      "account": "Loomdotpool",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "Mutu 🕸️"
+      ],
+      "tgAlphas": [
+        "Mutu 🕸️"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-18T12:32:18+00:00",
+      "lastSeen": "2026-12-18T12:32:18+00:00",
+      "description": "Launch tokens on Solana with liquidity that grows with every trade.\n\nPowered by @MeteoraAG",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Loom",
+          "account": "Loomdotpool",
+          "alpha": "Mutu 🕸️",
+          "seenAt": "2026-12-18T12:32:18+00:00",
+          "messageId": "dodtwitterbot/43879",
+          "description": "Launch tokens on Solana with liquidity that grows with every trade.\n\nPowered by @MeteoraAG",
+          "text": "Launch tokens on Solana with liquidity that grows with every trade.\n\nPowered by @MeteoraAG"
+        }
+      ],
+      "text": " Loom Loomdotpool Launch tokens on Solana with liquidity that grows with every trade.\n\nPowered by @MeteoraAG",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Loomgate",
       "account": "LoomgateAI",
       "sources": [
@@ -37070,40 +37334,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "OrdVibeHQ ⚡",
-      "account": "OrdVibeHQ",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "wake-wake"
-      ],
-      "tgAlphas": [
-        "wake-wake"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-05T04:47:15+00:00",
-      "lastSeen": "2026-12-05T04:47:15+00:00",
-      "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "OrdVibeHQ ⚡",
-          "account": "OrdVibeHQ",
-          "alpha": "wake-wake",
-          "seenAt": "2026-12-05T04:47:15+00:00",
-          "messageId": "dodtwitterbot/42554",
-          "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
-          "text": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again."
-        }
-      ],
-      "text": " OrdVibeHQ ⚡ OrdVibeHQ HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
       "project": "ordynals",
       "account": "ordynals",
       "sources": [
@@ -38736,6 +38966,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Privacy.meme",
+      "account": "bnbprivacy",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zhiluo"
+      ],
+      "tgAlphas": [
+        "zhiluo"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-18T08:46:42+00:00",
+      "lastSeen": "2026-12-18T08:46:42+00:00",
+      "description": "The privacy-first launchpad on @BNBCHAIN\nPrivate by design. Verifiable by everyone.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Privacy.meme",
+          "account": "bnbprivacy",
+          "alpha": "zhiluo",
+          "seenAt": "2026-12-18T08:46:42+00:00",
+          "messageId": "dodtwitterbot/43863",
+          "description": "The privacy-first launchpad on @BNBCHAIN\nPrivate by design. Verifiable by everyone.",
+          "text": "The privacy-first launchpad on @BNBCHAIN\nPrivate by design. Verifiable by everyone."
+        }
+      ],
+      "text": " Privacy.meme bnbprivacy The privacy-first launchpad on @BNBCHAIN\nPrivate by design. Verifiable by everyone.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "PrivKet",
       "account": "privketcom",
       "sources": [
@@ -39241,6 +39505,40 @@
         }
       ],
       "text": " Quantillon Protocol QuantillonFX Quantillon Protocol",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "QuantInk",
+      "account": "Quantinks",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-18T15:01:35+00:00",
+      "lastSeen": "2026-12-18T15:01:35+00:00",
+      "description": "4444 quantum computers coming on @inkonchain",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "QuantInk",
+          "account": "Quantinks",
+          "alpha": "守拙",
+          "seenAt": "2026-12-18T15:01:35+00:00",
+          "messageId": "dodtwitterbot/43887",
+          "description": "4444 quantum computers coming on @inkonchain",
+          "text": "4444 quantum computers coming on @inkonchain"
+        }
+      ],
+      "text": " QuantInk Quantinks 4444 quantum computers coming on @inkonchain",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -44074,6 +44372,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "The Eyes | 21k Bitcoin Ordinals",
+      "account": "TheEyesBTC",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-18T13:25:09+00:00",
+      "lastSeen": "2026-12-18T13:25:09+00:00",
+      "description": "21,000 unique Ordinals by Mr Black, inscribed on Bitcoin. Hidden within the art lies a prophecy of the Bitcoin Golden Age.\n\n21,000/21,000 MINTED. 👁️",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "The Eyes | 21k Bitcoin Ordinals",
+          "account": "TheEyesBTC",
+          "alpha": "守拙",
+          "seenAt": "2026-12-18T13:25:09+00:00",
+          "messageId": "dodtwitterbot/43883",
+          "description": "21,000 unique Ordinals by Mr Black, inscribed on Bitcoin. Hidden within the art lies a prophecy of the Bitcoin Golden Age.\n\n21,000/21,000 MINTED. 👁️",
+          "text": "21,000 unique Ordinals by Mr Black, inscribed on Bitcoin. Hidden within the art lies a prophecy of the Bitcoin Golden Age.\n\n21,000/21,000 MINTED. 👁️"
+        }
+      ],
+      "text": " The Eyes | 21k Bitcoin Ordinals TheEyesBTC 21,000 unique Ordinals by Mr Black, inscribed on Bitcoin. Hidden within the art lies a prophecy of the Bitcoin Golden Age.\n\n21,000/21,000 MINTED. 👁️",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "The Inspector",
       "account": "Inspector0x",
       "sources": [
@@ -45774,40 +46106,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Witnesszk",
-      "account": "Witontac",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "NΞO"
-      ],
-      "tgAlphas": [
-        "NΞO"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-17T03:02:11+00:00",
-      "lastSeen": "2026-12-17T03:02:11+00:00",
-      "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Witnesszk",
-          "account": "Witontac",
-          "alpha": "NΞO",
-          "seenAt": "2026-12-17T03:02:11+00:00",
-          "messageId": "dodtwitterbot/43777",
-          "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
-          "text": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof."
-        }
-      ],
-      "text": " Witnesszk Witontac The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
       "project": "Wotspad",
       "account": "wots_pad",
       "sources": [
@@ -46381,40 +46679,6 @@
         }
       ],
       "text": " ZER0 0xZER0_0 0 + 0 = 0\n\nJust a game with NFTs. It's all about zeros, one ends it.\n\nTop players rewarded at the end. 8888 zeros to play with.\nApply for the free allowlist. HF",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Zero Cool",
-      "account": "ZeroCool_AI",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "speest 💎"
-      ],
-      "tgAlphas": [
-        "speest 💎"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-11-06T17:23:16+00:00",
-      "lastSeen": "2026-11-06T17:23:16+00:00",
-      "description": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO and more&#33;",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Zero Cool",
-          "account": "ZeroCool_AI",
-          "alpha": "speest 💎",
-          "seenAt": "2026-11-06T17:23:16+00:00",
-          "messageId": "dodtwitterbot/39963",
-          "description": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO and more&#33;",
-          "text": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO and more&#33;"
-        }
-      ],
-      "text": " Zero Cool ZeroCool_AI AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO and more&#33;",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -48716,6 +48980,23 @@
       "avatarUrl": ""
     },
     {
+      "project": "OFTFUN",
+      "x_account": "oftfun",
+      "total_mentions": 4,
+      "unique_alphas": 4,
+      "alphas": [
+        "wake-wake",
+        "zhiluo",
+        "守拙",
+        "👑 tank"
+      ],
+      "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
+      "first_seen_utc": "2026-12-10T16:36:55+00:00",
+      "last_seen_utc": "2026-12-18T12:01:11+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
       "project": "Ord Dropz",
       "x_account": "Ord_Dropz",
       "total_mentions": 4,
@@ -49723,22 +50004,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "OFTFUN",
-      "x_account": "oftfun",
-      "total_mentions": 3,
-      "unique_alphas": 3,
-      "alphas": [
-        "wake-wake",
-        "zhiluo",
-        "👑 tank"
-      ],
-      "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
-      "first_seen_utc": "2026-12-10T16:36:55+00:00",
-      "last_seen_utc": "2026-12-11T11:52:22+00:00",
-      "status": "priority",
-      "avatarUrl": ""
-    },
-    {
       "project": "Onee-chan",
       "x_account": "oneechansi",
       "total_mentions": 3,
@@ -50738,6 +51003,21 @@
       "description": "A charity memecoin launched on BNB Chain, deeply tied to Binance Agentic Wallet ID with a fair bonding-curve mint mechanism.\nTelegram: https://t.co/DRCeGjM6pn",
       "first_seen_utc": "2026-11-08T12:18:57+00:00",
       "last_seen_utc": "2026-11-08T14:31:19+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Bronker",
+      "x_account": "Bronk3r",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "wake-wake",
+        "蛋总"
+      ],
+      "description": "Building the next generation of NFT marketplaces and creator economies.",
+      "first_seen_utc": "2026-11-05T12:01:04+00:00",
+      "last_seen_utc": "2026-12-18T09:58:36+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -52257,6 +52537,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "OrdVibeHQ ⚡",
+      "x_account": "OrdVibeHQ",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "wake-wake",
+        "守拙"
+      ],
+      "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
+      "first_seen_utc": "2026-12-05T04:47:15+00:00",
+      "last_seen_utc": "2026-12-18T12:52:49+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Origin",
       "x_account": "Originonzero",
       "total_mentions": 2,
@@ -53382,6 +53677,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "Witnesszk",
+      "x_account": "Witontac",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "NΞO",
+        "wake-wake"
+      ],
+      "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+      "first_seen_utc": "2026-12-17T03:02:11+00:00",
+      "last_seen_utc": "2026-12-18T13:00:19+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "xiaosu",
       "x_account": "xiaosu998",
       "total_mentions": 2,
@@ -53423,6 +53733,21 @@
       "description": "Onchain options for the tokens you hold.",
       "first_seen_utc": "2026-10-30T18:13:41+00:00",
       "last_seen_utc": "2026-10-31T04:35:06+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Zero Cool",
+      "x_account": "ZeroCool_AI",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "speest 💎",
+        "守拙"
+      ],
+      "description": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO , @Kinetiq_xyz and more&#33;",
+      "first_seen_utc": "2026-11-06T17:23:16+00:00",
+      "last_seen_utc": "2026-12-18T14:28:58+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -54483,6 +54808,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "BG",
+      "x_account": "BitGod21",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "BITCOIN ACCELERATIONIST | MARKETMAXXING",
+      "first_seen_utc": "2026-12-18T11:59:06+00:00",
+      "last_seen_utc": "2026-12-18T11:59:06+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Big Floppa",
       "x_account": "BigFloppaEth",
       "total_mentions": 1,
@@ -54773,20 +55112,6 @@
       "description": "Launch coins on @MontraXYZ paired with anything on Elysium, on the first launchpad built for it.",
       "first_seen_utc": "2026-11-28T16:42:13+00:00",
       "last_seen_utc": "2026-11-28T16:42:13+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Bronker",
-      "x_account": "Bronk3r",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "蛋总"
-      ],
-      "description": "Building the next generation of NFT marketplaces and creator economies.",
-      "first_seen_utc": "2026-11-05T12:01:04+00:00",
-      "last_seen_utc": "2026-11-05T12:01:04+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -55263,6 +55588,20 @@
       "description": "The one API for your entire blockchain data stack. Codex provides real-time, enriched data for 60M tokens across 80 networks and 410M wallets.",
       "first_seen_utc": "2026-11-06T18:46:47+00:00",
       "last_seen_utc": "2026-11-06T18:46:47+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Coingecko Finance",
+      "x_account": "coingecko_rwa",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "unsynned"
+      ],
+      "description": "TradFi news & data from @coingecko , tracking 1,900+ tokenized stocks, ETFs & commodities. Follow for breaking headlines, earnings, CPI & Fed decisions.",
+      "first_seen_utc": "2026-12-18T11:20:29+00:00",
+      "last_seen_utc": "2026-12-18T11:20:29+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -58585,6 +58924,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Loom",
+      "x_account": "Loomdotpool",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "Mutu 🕸️"
+      ],
+      "description": "Launch tokens on Solana with liquidity that grows with every trade.\n\nPowered by @MeteoraAG",
+      "first_seen_utc": "2026-12-18T12:32:18+00:00",
+      "last_seen_utc": "2026-12-18T12:32:18+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Loomgate",
       "x_account": "LoomgateAI",
       "total_mentions": 1,
@@ -59845,20 +60198,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "OrdVibeHQ ⚡",
-      "x_account": "OrdVibeHQ",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "wake-wake"
-      ],
-      "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Leveraging tools for experimentation. Making Bitcoin a playground again.",
-      "first_seen_utc": "2026-12-05T04:47:15+00:00",
-      "last_seen_utc": "2026-12-05T04:47:15+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
       "project": "ordynals",
       "x_account": "ordynals",
       "total_mentions": 1,
@@ -60531,6 +60870,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Privacy.meme",
+      "x_account": "bnbprivacy",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zhiluo"
+      ],
+      "description": "The privacy-first launchpad on @BNBCHAIN\nPrivate by design. Verifiable by everyone.",
+      "first_seen_utc": "2026-12-18T08:46:42+00:00",
+      "last_seen_utc": "2026-12-18T08:46:42+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "PrivKet",
       "x_account": "privketcom",
       "total_mentions": 1,
@@ -60737,6 +61090,20 @@
       "description": "Quantillon Protocol",
       "first_seen_utc": "2026-12-16T22:37:46+00:00",
       "last_seen_utc": "2026-12-16T22:37:46+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "QuantInk",
+      "x_account": "Quantinks",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "4444 quantum computers coming on @inkonchain",
+      "first_seen_utc": "2026-12-18T15:01:35+00:00",
+      "last_seen_utc": "2026-12-18T15:01:35+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -62729,6 +63096,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "The Eyes | 21k Bitcoin Ordinals",
+      "x_account": "TheEyesBTC",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "21,000 unique Ordinals by Mr Black, inscribed on Bitcoin. Hidden within the art lies a prophecy of the Bitcoin Golden Age.\n\n21,000/21,000 MINTED. 👁️",
+      "first_seen_utc": "2026-12-18T13:25:09+00:00",
+      "last_seen_utc": "2026-12-18T13:25:09+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "The Inspector",
       "x_account": "Inspector0x",
       "total_mentions": 1,
@@ -63429,20 +63810,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Witnesszk",
-      "x_account": "Witontac",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "NΞO"
-      ],
-      "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
-      "first_seen_utc": "2026-12-17T03:02:11+00:00",
-      "last_seen_utc": "2026-12-17T03:02:11+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
       "project": "Wotspad",
       "x_account": "wots_pad",
       "total_mentions": 1,
@@ -63677,20 +64044,6 @@
       "description": "0 + 0 = 0\n\nJust a game with NFTs. It's all about zeros, one ends it.\n\nTop players rewarded at the end. 8888 zeros to play with.\nApply for the free allowlist. HF",
       "first_seen_utc": "2026-11-28T02:58:14+00:00",
       "last_seen_utc": "2026-11-28T02:58:14+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Zero Cool",
-      "x_account": "ZeroCool_AI",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "speest 💎"
-      ],
-      "description": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO and more&#33;",
-      "first_seen_utc": "2026-11-06T17:23:16+00:00",
-      "last_seen_utc": "2026-11-06T17:23:16+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -64132,13 +64485,13 @@
   "daily": [
     {
       "date": "2026-12-18",
-      "totalRows": 10,
-      "projectCount": 9,
+      "totalRows": 21,
+      "projectCount": 20,
       "focusCount": 1,
-      "candidateCount": 8,
+      "candidateCount": 19,
       "crossSource": 0,
-      "newCount": 7,
-      "repeatCount": 2,
+      "newCount": 13,
+      "repeatCount": 7,
       "projects": [
         {
           "project": "Hegemon",
@@ -64188,6 +64541,41 @@
           "dayStatus": "repeat"
         },
         {
+          "project": "BG",
+          "account": "BitGod21",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-18T11:59:06+00:00",
+          "lastSeen": "2026-12-18T11:59:06+00:00",
+          "description": "BITCOIN ACCELERATIONIST | MARKETMAXXING",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "BG",
+              "account": "BitGod21",
+              "alpha": "守拙",
+              "seenAt": "2026-12-18T11:59:06+00:00",
+              "messageId": "dodtwitterbot/43875",
+              "description": "BITCOIN ACCELERATIONIST | MARKETMAXXING",
+              "text": "BITCOIN ACCELERATIONIST | MARKETMAXXING"
+            }
+          ],
+          "text": " BG BitGod21 BITCOIN ACCELERATIONIST | MARKETMAXXING",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "Bossman",
           "account": "Bossman_Base",
           "sources": [
@@ -64217,6 +64605,76 @@
             }
           ],
           "text": " Bossman Bossman_Base The market is not your friend — the market is your springboard",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Bronker",
+          "account": "Bronk3r",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "wake-wake"
+          ],
+          "tgAlphas": [
+            "wake-wake"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-18T09:58:36+00:00",
+          "lastSeen": "2026-12-18T09:58:36+00:00",
+          "description": "A permissionless launchpad and marketplace for token + NFT economies.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Bronker",
+              "account": "Bronk3r",
+              "alpha": "wake-wake",
+              "seenAt": "2026-12-18T09:58:36+00:00",
+              "messageId": "dodtwitterbot/43864",
+              "description": "A permissionless launchpad and marketplace for token + NFT economies.",
+              "text": "A permissionless launchpad and marketplace for token + NFT economies."
+            }
+          ],
+          "text": " Bronker Bronk3r A permissionless launchpad and marketplace for token + NFT economies.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "Coingecko Finance",
+          "account": "coingecko_rwa",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "unsynned"
+          ],
+          "tgAlphas": [
+            "unsynned"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-18T11:20:29+00:00",
+          "lastSeen": "2026-12-18T11:20:29+00:00",
+          "description": "TradFi news & data from @coingecko , tracking 1,900+ tokenized stocks, ETFs & commodities. Follow for breaking headlines, earnings, CPI & Fed decisions.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Coingecko Finance",
+              "account": "coingecko_rwa",
+              "alpha": "unsynned",
+              "seenAt": "2026-12-18T11:20:29+00:00",
+              "messageId": "dodtwitterbot/43869",
+              "description": "TradFi news & data from @coingecko , tracking 1,900+ tokenized stocks, ETFs & commodities. Follow for breaking headlines, earnings, CPI & Fed decisions.",
+              "text": "TradFi news & data from @coingecko , tracking 1,900+ tokenized stocks, ETFs & commodities. Follow for breaking headlines, earnings, CPI & Fed decisions."
+            }
+          ],
+          "text": " Coingecko Finance coingecko_rwa TradFi news & data from @coingecko , tracking 1,900+ tokenized stocks, ETFs & commodities. Follow for breaking headlines, earnings, CPI & Fed decisions.",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -64287,6 +64745,41 @@
             }
           ],
           "text": " Iccha icchaxyz The world’s capital markets, now competing for you.\n\n🟦 Now, in private beta.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Loom",
+          "account": "Loomdotpool",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "Mutu 🕸️"
+          ],
+          "tgAlphas": [
+            "Mutu 🕸️"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-18T12:32:18+00:00",
+          "lastSeen": "2026-12-18T12:32:18+00:00",
+          "description": "Launch tokens on Solana with liquidity that grows with every trade.\n\nPowered by @MeteoraAG",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Loom",
+              "account": "Loomdotpool",
+              "alpha": "Mutu 🕸️",
+              "seenAt": "2026-12-18T12:32:18+00:00",
+              "messageId": "dodtwitterbot/43879",
+              "description": "Launch tokens on Solana with liquidity that grows with every trade.\n\nPowered by @MeteoraAG",
+              "text": "Launch tokens on Solana with liquidity that grows with every trade.\n\nPowered by @MeteoraAG"
+            }
+          ],
+          "text": " Loom Loomdotpool Launch tokens on Solana with liquidity that grows with every trade.\n\nPowered by @MeteoraAG",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -64398,6 +64891,76 @@
           "dayStatus": "repeat"
         },
         {
+          "project": "OFTFUN",
+          "account": "oftfun",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-18T12:01:11+00:00",
+          "lastSeen": "2026-12-18T12:01:11+00:00",
+          "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "OFTFUN",
+              "account": "oftfun",
+              "alpha": "守拙",
+              "seenAt": "2026-12-18T12:01:11+00:00",
+              "messageId": "dodtwitterbot/43876",
+              "description": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
+              "text": "The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛"
+            }
+          ],
+          "text": " OFTFUN oftfun The meme launchpad where every token gets a Second Life. Built on @AnubisLayer1 , powered by &#036;OFT @oftcat_ 🐈‍⬛",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "OrdVibeHQ ⚡",
+          "account": "OrdVibeHQ",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-18T12:52:49+00:00",
+          "lastSeen": "2026-12-18T12:52:49+00:00",
+          "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Making Bitcoin a playground again.\n◉RD: https://t.co/x0BV4Zc6z1",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "OrdVibeHQ ⚡",
+              "account": "OrdVibeHQ",
+              "alpha": "守拙",
+              "seenAt": "2026-12-18T12:52:49+00:00",
+              "messageId": "dodtwitterbot/43881",
+              "description": "HQ of the VibeCoders: Rebels vibing chaos on chain. Making Bitcoin a playground again.\n◉RD: https://t.co/x0BV4Zc6z1",
+              "text": "HQ of the VibeCoders: Rebels vibing chaos on chain. Making Bitcoin a playground again.\n◉RD: https://t.co/x0BV4Zc6z1"
+            }
+          ],
+          "text": " OrdVibeHQ ⚡ OrdVibeHQ HQ of the VibeCoders: Rebels vibing chaos on chain. Making Bitcoin a playground again.\n◉RD: https://t.co/x0BV4Zc6z1",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
           "project": "Poolside Markets",
           "account": "poolsidehq",
           "sources": [
@@ -64427,6 +64990,76 @@
             }
           ],
           "text": " Poolside Markets poolsidehq Invest in top stocks.\nTake profits gradually.\nEarn trading fees along the way.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Privacy.meme",
+          "account": "bnbprivacy",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zhiluo"
+          ],
+          "tgAlphas": [
+            "zhiluo"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-18T08:46:42+00:00",
+          "lastSeen": "2026-12-18T08:46:42+00:00",
+          "description": "The privacy-first launchpad on @BNBCHAIN\nPrivate by design. Verifiable by everyone.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Privacy.meme",
+              "account": "bnbprivacy",
+              "alpha": "zhiluo",
+              "seenAt": "2026-12-18T08:46:42+00:00",
+              "messageId": "dodtwitterbot/43863",
+              "description": "The privacy-first launchpad on @BNBCHAIN\nPrivate by design. Verifiable by everyone.",
+              "text": "The privacy-first launchpad on @BNBCHAIN\nPrivate by design. Verifiable by everyone."
+            }
+          ],
+          "text": " Privacy.meme bnbprivacy The privacy-first launchpad on @BNBCHAIN\nPrivate by design. Verifiable by everyone.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "QuantInk",
+          "account": "Quantinks",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-18T15:01:35+00:00",
+          "lastSeen": "2026-12-18T15:01:35+00:00",
+          "description": "4444 quantum computers coming on @inkonchain",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "QuantInk",
+              "account": "Quantinks",
+              "alpha": "守拙",
+              "seenAt": "2026-12-18T15:01:35+00:00",
+              "messageId": "dodtwitterbot/43887",
+              "description": "4444 quantum computers coming on @inkonchain",
+              "text": "4444 quantum computers coming on @inkonchain"
+            }
+          ],
+          "text": " QuantInk Quantinks 4444 quantum computers coming on @inkonchain",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -64466,6 +65099,111 @@
           "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "new"
+        },
+        {
+          "project": "The Eyes | 21k Bitcoin Ordinals",
+          "account": "TheEyesBTC",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-18T13:25:09+00:00",
+          "lastSeen": "2026-12-18T13:25:09+00:00",
+          "description": "21,000 unique Ordinals by Mr Black, inscribed on Bitcoin. Hidden within the art lies a prophecy of the Bitcoin Golden Age.\n\n21,000/21,000 MINTED. 👁️",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "The Eyes | 21k Bitcoin Ordinals",
+              "account": "TheEyesBTC",
+              "alpha": "守拙",
+              "seenAt": "2026-12-18T13:25:09+00:00",
+              "messageId": "dodtwitterbot/43883",
+              "description": "21,000 unique Ordinals by Mr Black, inscribed on Bitcoin. Hidden within the art lies a prophecy of the Bitcoin Golden Age.\n\n21,000/21,000 MINTED. 👁️",
+              "text": "21,000 unique Ordinals by Mr Black, inscribed on Bitcoin. Hidden within the art lies a prophecy of the Bitcoin Golden Age.\n\n21,000/21,000 MINTED. 👁️"
+            }
+          ],
+          "text": " The Eyes | 21k Bitcoin Ordinals TheEyesBTC 21,000 unique Ordinals by Mr Black, inscribed on Bitcoin. Hidden within the art lies a prophecy of the Bitcoin Golden Age.\n\n21,000/21,000 MINTED. 👁️",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Witness",
+          "account": "Witontac",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "wake-wake"
+          ],
+          "tgAlphas": [
+            "wake-wake"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-18T13:00:19+00:00",
+          "lastSeen": "2026-12-18T13:00:19+00:00",
+          "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Witness",
+              "account": "Witontac",
+              "alpha": "wake-wake",
+              "seenAt": "2026-12-18T13:00:19+00:00",
+              "messageId": "dodtwitterbot/43882",
+              "description": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+              "text": "The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof."
+            }
+          ],
+          "text": " Witness Witontac The first native meme on Tacit’s Ethereum pool. The price is public. The holders are not. Every private move is checked by zk proof.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "Zero Cool",
+          "account": "ZeroCool_AI",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-18T14:28:58+00:00",
+          "lastSeen": "2026-12-18T14:28:58+00:00",
+          "description": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO , @Kinetiq_xyz and more&#33;",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Zero Cool",
+              "account": "ZeroCool_AI",
+              "alpha": "守拙",
+              "seenAt": "2026-12-18T14:28:58+00:00",
+              "messageId": "dodtwitterbot/43886",
+              "description": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO , @Kinetiq_xyz and more&#33;",
+              "text": "AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO , @Kinetiq_xyz and more&#33;"
+            }
+          ],
+          "text": " Zero Cool ZeroCool_AI AI + human hybrid security systems for the cyborg era.\n\nTrusted by @Uniswap , @YearnFi , @yAuditDAO , @Kinetiq_xyz and more&#33;",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
         }
       ]
     },
@@ -122893,644 +123631,649 @@
   ],
   "reports": [
     {
+      "file": "2026-12-18-1557-telegram-update.md",
+      "title": "2026-12-18-1557-telegram-update",
+      "updatedAt": "2026-12-18T15:57:51.577Z"
+    },
+    {
       "file": "2026-12-18-0102-telegram-update.md",
       "title": "2026-12-18-0102-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-17-2132-telegram-update.md",
       "title": "2026-12-17-2132-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-17-1607-telegram-update.md",
       "title": "2026-12-17-1607-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-17-0759-telegram-update.md",
       "title": "2026-12-17-0759-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-17-0157-telegram-update.md",
       "title": "2026-12-17-0157-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-16-1941-telegram-update.md",
       "title": "2026-12-16-1941-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-16-0649-telegram-update.md",
       "title": "2026-12-16-0649-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-15-1330-telegram-update.md",
       "title": "2026-12-15-1330-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-14-1625-telegram-update.md",
       "title": "2026-12-14-1625-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-14-0124-telegram-update.md",
       "title": "2026-12-14-0124-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-13-0918-telegram-update.md",
       "title": "2026-12-13-0918-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-12-2106-telegram-update.md",
       "title": "2026-12-12-2106-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-12-0255-telegram-update.md",
       "title": "2026-12-12-0255-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-11-0650-telegram-update.md",
       "title": "2026-12-11-0650-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-10-1000-telegram-update.md",
       "title": "2026-12-10-1000-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-09-1929-telegram-update.md",
       "title": "2026-12-09-1929-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-09-0255-telegram-update.md",
       "title": "2026-12-09-0255-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-08-1715-telegram-update.md",
       "title": "2026-12-08-1715-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.616Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-08-0548-telegram-update.md",
       "title": "2026-12-08-0548-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-07-1736-telegram-update.md",
       "title": "2026-12-07-1736-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-07-0255-telegram-update.md",
       "title": "2026-12-07-0255-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-06-1819-telegram-update.md",
       "title": "2026-12-06-1819-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-06-0930-telegram-update.md",
       "title": "2026-12-06-0930-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-05-2329-telegram-update.md",
       "title": "2026-12-05-2329-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-05-1445-telegram-update.md",
       "title": "2026-12-05-1445-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-05-0310-telegram-update.md",
       "title": "2026-12-05-0310-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-04-1827-telegram-update.md",
       "title": "2026-12-04-1827-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-04-0825-telegram-update.md",
       "title": "2026-12-04-0825-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.327Z"
     },
     {
       "file": "2026-12-03-1205-telegram-update.md",
       "title": "2026-12-03-1205-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-12-02-0719-telegram-update.md",
       "title": "2026-12-02-0719-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-12-01-0756-telegram-update.md",
       "title": "2026-12-01-0756-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-30-1728-telegram-update.md",
       "title": "2026-11-30-1728-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-30-0259-telegram-update.md",
       "title": "2026-11-30-0259-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-29-1820-telegram-update.md",
       "title": "2026-11-29-1820-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-29-0931-telegram-update.md",
       "title": "2026-11-29-0931-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.615Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.326Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.614Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-12-18T07:23:04.613Z"
+      "updatedAt": "2026-12-18T15:57:48.325Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-12-18T07:23:04.612Z"
+      "updatedAt": "2026-12-18T15:57:48.324Z"
     }
   ]
 }
