@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-20T00:11:14.741Z",
+  "generatedAt": "2026-12-20T07:10:44.541Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 43976,
-    "lastMessageAt": "2026-12-19T23:54:42+00:00",
-    "lastCheckedAt": "2026-12-20T00:11:14.250Z",
-    "previousMessageId": 43973,
+    "lastMessageId": 43984,
+    "lastMessageAt": "2026-12-20T05:18:14+00:00",
+    "lastCheckedAt": "2026-12-20T07:10:44.196Z",
+    "previousMessageId": 43976,
     "pagesRead": 1,
-    "messagesRead": 3,
-    "newProjectRecords": 0,
+    "messagesRead": 8,
+    "newProjectRecords": 3,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 1914,
+    "telegramRows": 1917,
     "xRows": 0,
-    "projects": 1165,
+    "projects": 1166,
     "crossSource": 0
   },
   "projects": [
@@ -6458,6 +6458,76 @@
       "avatarUrl": ""
     },
     {
+      "project": "Revvy",
+      "account": "tryrevvy",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬",
+        "Mutu 🕸️",
+        "lakka",
+        "speest 💎"
+      ],
+      "tgAlphas": [
+        "A佬",
+        "Mutu 🕸️",
+        "lakka",
+        "speest 💎"
+      ],
+      "xAlphas": [],
+      "mentions": 4,
+      "firstSeen": "2026-11-04T21:55:06+00:00",
+      "lastSeen": "2026-12-20T04:43:59+00:00",
+      "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Revvy",
+          "account": "tryrevvy",
+          "alpha": "lakka",
+          "seenAt": "2026-11-04T21:55:06+00:00",
+          "messageId": "dodtwitterbot/39684",
+          "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
+          "text": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world"
+        },
+        {
+          "source": "TG",
+          "project": "Revvy",
+          "account": "tryrevvy",
+          "alpha": "Mutu 🕸️",
+          "seenAt": "2026-11-11T17:15:54+00:00",
+          "messageId": "dodtwitterbot/40651",
+          "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
+          "text": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world"
+        },
+        {
+          "source": "TG",
+          "project": "Revvy",
+          "account": "tryrevvy",
+          "alpha": "speest 💎",
+          "seenAt": "2026-11-24T13:06:13+00:00",
+          "messageId": "dodtwitterbot/41574",
+          "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
+          "text": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world"
+        },
+        {
+          "source": "TG",
+          "project": "Revvy",
+          "account": "tryrevvy",
+          "alpha": "A佬",
+          "seenAt": "2026-12-20T04:43:59+00:00",
+          "messageId": "dodtwitterbot/43980",
+          "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
+          "text": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world"
+        }
+      ],
+      "text": " Revvy tryrevvy The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world Revvy tryrevvy The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world Revvy tryrevvy The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world Revvy tryrevvy The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
+      "score": 8,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "RGBVOX",
       "account": "RGBVOX",
       "sources": [
@@ -10962,64 +11032,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Revvy",
-      "account": "tryrevvy",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "Mutu 🕸️",
-        "lakka",
-        "speest 💎"
-      ],
-      "tgAlphas": [
-        "Mutu 🕸️",
-        "lakka",
-        "speest 💎"
-      ],
-      "xAlphas": [],
-      "mentions": 3,
-      "firstSeen": "2026-11-04T21:55:06+00:00",
-      "lastSeen": "2026-11-24T13:06:13+00:00",
-      "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Revvy",
-          "account": "tryrevvy",
-          "alpha": "lakka",
-          "seenAt": "2026-11-04T21:55:06+00:00",
-          "messageId": "dodtwitterbot/39684",
-          "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
-          "text": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world"
-        },
-        {
-          "source": "TG",
-          "project": "Revvy",
-          "account": "tryrevvy",
-          "alpha": "Mutu 🕸️",
-          "seenAt": "2026-11-11T17:15:54+00:00",
-          "messageId": "dodtwitterbot/40651",
-          "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
-          "text": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world"
-        },
-        {
-          "source": "TG",
-          "project": "Revvy",
-          "account": "tryrevvy",
-          "alpha": "speest 💎",
-          "seenAt": "2026-11-24T13:06:13+00:00",
-          "messageId": "dodtwitterbot/41574",
-          "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
-          "text": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world"
-        }
-      ],
-      "text": " Revvy tryrevvy The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world Revvy tryrevvy The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world Revvy tryrevvy The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
-      "score": 6,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
       "project": "RISEx",
       "account": "risextrade",
       "sources": [
@@ -11073,6 +11085,64 @@
         }
       ],
       "text": " RISEx risextrade Next-generation decentralized spot & perpetuals trading powered by @risechain . Backed by @galaxyhq . RISEx risextrade Next-generation decentralized spot & perpetuals trading powered by @risechain . Backed by @galaxyhq . RISEx risextrade Next-generation decentralized spot & perpetuals trading powered by @risechain . Backed by @galaxyhq .",
+      "score": 6,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "ScrapCage",
+      "account": "ScrapCage",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "hit.ink",
+        "lakka",
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "hit.ink",
+        "lakka",
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 3,
+      "firstSeen": "2026-12-17T15:59:53+00:00",
+      "lastSeen": "2026-12-20T01:54:02+00:00",
+      "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "ScrapCage",
+          "account": "ScrapCage",
+          "alpha": "lakka",
+          "seenAt": "2026-12-17T15:59:53+00:00",
+          "messageId": "dodtwitterbot/43831",
+          "description": "what app is this? @inkonchain",
+          "text": "what app is this? @inkonchain"
+        },
+        {
+          "source": "TG",
+          "project": "ScrapCage",
+          "account": "ScrapCage",
+          "alpha": "hit.ink",
+          "seenAt": "2026-12-19T19:26:14+00:00",
+          "messageId": "dodtwitterbot/43973",
+          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
+        },
+        {
+          "source": "TG",
+          "project": "ScrapCage",
+          "account": "ScrapCage",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-20T01:54:02+00:00",
+          "messageId": "dodtwitterbot/43977",
+          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
+        }
+      ],
+      "text": " ScrapCage ScrapCage what app is this? @inkonchain ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams. ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams.",
       "score": 6,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -19963,52 +20033,6 @@
         }
       ],
       "text": " SatSea thesatsea The first UDA (NFT) marketplace on Bitcoin RGB\n\nConnect with us: https://t.co/21R714Juet SatSea thesatsea The first UDA (NFT) marketplace on Bitcoin RGB\n\nConnect with us: https://t.co/21R714Juet",
-      "score": 4,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
-      "project": "ScrapCage",
-      "account": "ScrapCage",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "hit.ink",
-        "lakka"
-      ],
-      "tgAlphas": [
-        "hit.ink",
-        "lakka"
-      ],
-      "xAlphas": [],
-      "mentions": 2,
-      "firstSeen": "2026-12-17T15:59:53+00:00",
-      "lastSeen": "2026-12-19T19:26:14+00:00",
-      "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "ScrapCage",
-          "account": "ScrapCage",
-          "alpha": "lakka",
-          "seenAt": "2026-12-17T15:59:53+00:00",
-          "messageId": "dodtwitterbot/43831",
-          "description": "what app is this? @inkonchain",
-          "text": "what app is this? @inkonchain"
-        },
-        {
-          "source": "TG",
-          "project": "ScrapCage",
-          "account": "ScrapCage",
-          "alpha": "hit.ink",
-          "seenAt": "2026-12-19T19:26:14+00:00",
-          "messageId": "dodtwitterbot/43973",
-          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
-        }
-      ],
-      "text": " ScrapCage ScrapCage what app is this? @inkonchain ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams.",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -28961,6 +28985,40 @@
         }
       ],
       "text": " ElyWord elyword_xyz Building a daily word game on Elysium",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Ensemble",
+      "account": "ensembleio",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-20T04:50:07+00:00",
+      "lastSeen": "2026-12-20T04:50:07+00:00",
+      "description": "Ensemble turns a leveraged trade into a single token you buy. You pick the view, long, short, or hedge, the token runs the position for you: no perps to manage.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Ensemble",
+          "account": "ensembleio",
+          "alpha": "A佬",
+          "seenAt": "2026-12-20T04:50:07+00:00",
+          "messageId": "dodtwitterbot/43983",
+          "description": "Ensemble turns a leveraged trade into a single token you buy. You pick the view, long, short, or hedge, the token runs the position for you: no perps to manage.",
+          "text": "Ensemble turns a leveraged trade into a single token you buy. You pick the view, long, short, or hedge, the token runs the position for you: no perps to manage."
+        }
+      ],
+      "text": " Ensemble ensembleio Ensemble turns a leveraged trade into a single token you buy. You pick the view, long, short, or hedge, the token runs the position for you: no perps to manage.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -49996,6 +50054,23 @@
       "avatarUrl": ""
     },
     {
+      "project": "Revvy",
+      "x_account": "tryrevvy",
+      "total_mentions": 4,
+      "unique_alphas": 4,
+      "alphas": [
+        "A佬",
+        "Mutu 🕸️",
+        "lakka",
+        "speest 💎"
+      ],
+      "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
+      "first_seen_utc": "2026-11-04T21:55:06+00:00",
+      "last_seen_utc": "2026-12-20T04:43:59+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
       "project": "RGBVOX",
       "x_account": "RGBVOX",
       "total_mentions": 4,
@@ -51220,22 +51295,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Revvy",
-      "x_account": "tryrevvy",
-      "total_mentions": 3,
-      "unique_alphas": 3,
-      "alphas": [
-        "Mutu 🕸️",
-        "lakka",
-        "speest 💎"
-      ],
-      "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
-      "first_seen_utc": "2026-11-04T21:55:06+00:00",
-      "last_seen_utc": "2026-11-24T13:06:13+00:00",
-      "status": "priority",
-      "avatarUrl": ""
-    },
-    {
       "project": "RISEx",
       "x_account": "risextrade",
       "total_mentions": 3,
@@ -51248,6 +51307,22 @@
       "description": "Next-generation decentralized spot & perpetuals trading powered by @risechain . Backed by @galaxyhq .",
       "first_seen_utc": "2026-11-30T23:04:34+00:00",
       "last_seen_utc": "2026-12-10T12:06:57+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
+      "project": "ScrapCage",
+      "x_account": "ScrapCage",
+      "total_mentions": 3,
+      "unique_alphas": 3,
+      "alphas": [
+        "hit.ink",
+        "lakka",
+        "zac.eth"
+      ],
+      "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+      "first_seen_utc": "2026-12-17T15:59:53+00:00",
+      "last_seen_utc": "2026-12-20T01:54:02+00:00",
       "status": "priority",
       "avatarUrl": ""
     },
@@ -54077,21 +54152,6 @@
       "description": "The first UDA (NFT) marketplace on Bitcoin RGB\n\nConnect with us: https://t.co/21R714Juet",
       "first_seen_utc": "2026-11-24T07:00:05+00:00",
       "last_seen_utc": "2026-12-03T10:06:08+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "ScrapCage",
-      "x_account": "ScrapCage",
-      "total_mentions": 2,
-      "unique_alphas": 2,
-      "alphas": [
-        "hit.ink",
-        "lakka"
-      ],
-      "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-      "first_seen_utc": "2026-12-17T15:59:53+00:00",
-      "last_seen_utc": "2026-12-19T19:26:14+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -57585,6 +57645,20 @@
       "description": "Building a daily word game on Elysium",
       "first_seen_utc": "2026-11-01T08:09:52+00:00",
       "last_seen_utc": "2026-11-01T08:09:52+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Ensemble",
+      "x_account": "ensembleio",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "Ensemble turns a leveraged trade into a single token you buy. You pick the view, long, short, or hedge, the token runs the position for you: no perps to manage.",
+      "first_seen_utc": "2026-12-20T04:50:07+00:00",
+      "last_seen_utc": "2026-12-20T04:50:07+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -65684,13 +65758,13 @@
   "daily": [
     {
       "date": "2026-12-20",
-      "totalRows": 18,
-      "projectCount": 17,
-      "focusCount": 1,
-      "candidateCount": 16,
+      "totalRows": 21,
+      "projectCount": 19,
+      "focusCount": 2,
+      "candidateCount": 17,
       "crossSource": 0,
-      "newCount": 12,
-      "repeatCount": 5,
+      "newCount": 13,
+      "repeatCount": 6,
       "projects": [
         {
           "project": "ASHI",
@@ -65734,6 +65808,53 @@
             }
           ],
           "text": " ASHI ashi_fi Send tokens and stocks privately. The shielded vault on @inkonchain . ASHI ashi_fi Send tokens and stocks privately. The shielded vault on @inkonchain .",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "ScrapCage",
+          "account": "ScrapCage",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "hit.ink",
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "hit.ink",
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-19T19:26:14+00:00",
+          "lastSeen": "2026-12-20T01:54:02+00:00",
+          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "ScrapCage",
+              "account": "ScrapCage",
+              "alpha": "hit.ink",
+              "seenAt": "2026-12-19T19:26:14+00:00",
+              "messageId": "dodtwitterbot/43973",
+              "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+              "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
+            },
+            {
+              "source": "TG",
+              "project": "ScrapCage",
+              "account": "ScrapCage",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-20T01:54:02+00:00",
+              "messageId": "dodtwitterbot/43977",
+              "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+              "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
+            }
+          ],
+          "text": " ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams. ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams.",
           "score": 4,
           "displayTier": "focus",
           "avatarUrl": "",
@@ -65909,6 +66030,41 @@
             }
           ],
           "text": " Decohere Decohereproof The first quantum proof of work NFT on @inkonchain ψ 2,148 observers. First 1,000 mint free.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Ensemble",
+          "account": "ensembleio",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-20T04:50:07+00:00",
+          "lastSeen": "2026-12-20T04:50:07+00:00",
+          "description": "Ensemble turns a leveraged trade into a single token you buy. You pick the view, long, short, or hedge, the token runs the position for you: no perps to manage.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Ensemble",
+              "account": "ensembleio",
+              "alpha": "A佬",
+              "seenAt": "2026-12-20T04:50:07+00:00",
+              "messageId": "dodtwitterbot/43983",
+              "description": "Ensemble turns a leveraged trade into a single token you buy. You pick the view, long, short, or hedge, the token runs the position for you: no perps to manage.",
+              "text": "Ensemble turns a leveraged trade into a single token you buy. You pick the view, long, short, or hedge, the token runs the position for you: no perps to manage."
+            }
+          ],
+          "text": " Ensemble ensembleio Ensemble turns a leveraged trade into a single token you buy. You pick the view, long, short, or hedge, the token runs the position for you: no perps to manage.",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -66160,6 +66316,41 @@
           "dayStatus": "new"
         },
         {
+          "project": "Revvy",
+          "account": "tryrevvy",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-20T04:43:59+00:00",
+          "lastSeen": "2026-12-20T04:43:59+00:00",
+          "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Revvy",
+              "account": "tryrevvy",
+              "alpha": "A佬",
+              "seenAt": "2026-12-20T04:43:59+00:00",
+              "messageId": "dodtwitterbot/43980",
+              "description": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
+              "text": "The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world"
+            }
+          ],
+          "text": " Revvy tryrevvy The custom launchpad for Base coins that build themselves.\n\nPowered by programmable fees. Built on @clanker_world",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
           "project": "Rings",
           "account": "RingsSOL",
           "sources": [
@@ -66193,41 +66384,6 @@
           "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "new"
-        },
-        {
-          "project": "ScrapCage",
-          "account": "ScrapCage",
-          "sources": [
-            "TG"
-          ],
-          "alphas": [
-            "hit.ink"
-          ],
-          "tgAlphas": [
-            "hit.ink"
-          ],
-          "xAlphas": [],
-          "mentions": 1,
-          "firstSeen": "2026-12-19T19:26:14+00:00",
-          "lastSeen": "2026-12-19T19:26:14+00:00",
-          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-          "rows": [
-            {
-              "source": "TG",
-              "project": "ScrapCage",
-              "account": "ScrapCage",
-              "alpha": "hit.ink",
-              "seenAt": "2026-12-19T19:26:14+00:00",
-              "messageId": "dodtwitterbot/43973",
-              "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-              "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
-            }
-          ],
-          "text": " ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-          "score": 2,
-          "displayTier": "candidate",
-          "avatarUrl": "",
-          "dayStatus": "repeat"
         },
         {
           "project": "Sonny_Crockett 🟧 ⛏️ ▣",
@@ -125917,664 +126073,669 @@
   ],
   "reports": [
     {
+      "file": "2026-12-20-0710-telegram-update.md",
+      "title": "2026-12-20-0710-telegram-update",
+      "updatedAt": "2026-12-20T07:10:44.196Z"
+    },
+    {
       "file": "2026-12-19-2036-telegram-update.md",
       "title": "2026-12-19-2036-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.602Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-19-1513-telegram-update.md",
       "title": "2026-12-19-1513-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.602Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-18-2119-telegram-update.md",
       "title": "2026-12-18-2119-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.602Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-18-1557-telegram-update.md",
       "title": "2026-12-18-1557-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.602Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-18-0102-telegram-update.md",
       "title": "2026-12-18-0102-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.602Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-17-2132-telegram-update.md",
       "title": "2026-12-17-2132-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.602Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-17-1607-telegram-update.md",
       "title": "2026-12-17-1607-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.602Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-17-0759-telegram-update.md",
       "title": "2026-12-17-0759-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.602Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-17-0157-telegram-update.md",
       "title": "2026-12-17-0157-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.602Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-16-1941-telegram-update.md",
       "title": "2026-12-16-1941-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.602Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-16-0649-telegram-update.md",
       "title": "2026-12-16-0649-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-15-1330-telegram-update.md",
       "title": "2026-12-15-1330-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-14-1625-telegram-update.md",
       "title": "2026-12-14-1625-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-14-0124-telegram-update.md",
       "title": "2026-12-14-0124-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-13-0918-telegram-update.md",
       "title": "2026-12-13-0918-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-12-2106-telegram-update.md",
       "title": "2026-12-12-2106-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-12-0255-telegram-update.md",
       "title": "2026-12-12-0255-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-11-0650-telegram-update.md",
       "title": "2026-12-11-0650-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-10-1000-telegram-update.md",
       "title": "2026-12-10-1000-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-09-1929-telegram-update.md",
       "title": "2026-12-09-1929-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-09-0255-telegram-update.md",
       "title": "2026-12-09-0255-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.808Z"
     },
     {
       "file": "2026-12-08-1715-telegram-update.md",
       "title": "2026-12-08-1715-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-08-0548-telegram-update.md",
       "title": "2026-12-08-0548-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-07-1736-telegram-update.md",
       "title": "2026-12-07-1736-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-07-0255-telegram-update.md",
       "title": "2026-12-07-0255-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-06-1819-telegram-update.md",
       "title": "2026-12-06-1819-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-06-0930-telegram-update.md",
       "title": "2026-12-06-0930-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-05-2329-telegram-update.md",
       "title": "2026-12-05-2329-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-05-1445-telegram-update.md",
       "title": "2026-12-05-1445-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-05-0310-telegram-update.md",
       "title": "2026-12-05-0310-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-04-1827-telegram-update.md",
       "title": "2026-12-04-1827-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-04-0825-telegram-update.md",
       "title": "2026-12-04-0825-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-03-1205-telegram-update.md",
       "title": "2026-12-03-1205-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.601Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-02-0719-telegram-update.md",
       "title": "2026-12-02-0719-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-12-01-0756-telegram-update.md",
       "title": "2026-12-01-0756-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-30-1728-telegram-update.md",
       "title": "2026-11-30-1728-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-30-0259-telegram-update.md",
       "title": "2026-11-30-0259-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-29-1820-telegram-update.md",
       "title": "2026-11-29-1820-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-29-0931-telegram-update.md",
       "title": "2026-11-29-0931-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.807Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.600Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.806Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.599Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-12-20T00:11:09.598Z"
+      "updatedAt": "2026-12-20T07:10:41.805Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-12-20T00:11:09.597Z"
+      "updatedAt": "2026-12-20T07:10:41.804Z"
     }
   ]
 }
