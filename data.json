@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-21T07:57:40.100Z",
+  "generatedAt": "2026-12-21T19:33:12.496Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 44139,
-    "lastMessageAt": "2026-12-21T07:40:44+00:00",
-    "lastCheckedAt": "2026-12-21T07:57:39.539Z",
-    "previousMessageId": 44113,
-    "pagesRead": 2,
-    "messagesRead": 26,
-    "newProjectRecords": 13,
+    "lastMessageId": 44210,
+    "lastMessageAt": "2026-12-21T19:25:43+00:00",
+    "lastCheckedAt": "2026-12-21T19:33:12.014Z",
+    "previousMessageId": 44139,
+    "pagesRead": 4,
+    "messagesRead": 71,
+    "newProjectRecords": 37,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 1982,
+    "telegramRows": 2019,
     "xRows": 0,
-    "projects": 1201,
+    "projects": 1230,
     "crossSource": 0
   },
   "projects": [
@@ -2082,6 +2082,100 @@
       "avatarUrl": ""
     },
     {
+      "project": "cas20.fun",
+      "account": "cas20fun",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬",
+        "daaaa",
+        "wake-wake",
+        "zhiluo",
+        "阿宏",
+        "👑 tank"
+      ],
+      "tgAlphas": [
+        "A佬",
+        "daaaa",
+        "wake-wake",
+        "zhiluo",
+        "阿宏",
+        "👑 tank"
+      ],
+      "xAlphas": [],
+      "mentions": 6,
+      "firstSeen": "2026-12-10T20:25:28+00:00",
+      "lastSeen": "2026-12-21T14:23:12+00:00",
+      "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "cas20.fun",
+          "account": "cas20fun",
+          "alpha": "daaaa",
+          "seenAt": "2026-12-10T20:25:28+00:00",
+          "messageId": "dodtwitterbot/43244",
+          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+          "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
+        },
+        {
+          "source": "TG",
+          "project": "cas20.fun",
+          "account": "cas20fun",
+          "alpha": "zhiluo",
+          "seenAt": "2026-12-12T16:40:28+00:00",
+          "messageId": "dodtwitterbot/43394",
+          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+          "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
+        },
+        {
+          "source": "TG",
+          "project": "cas20.fun",
+          "account": "cas20fun",
+          "alpha": "👑 tank",
+          "seenAt": "2026-12-12T16:42:30+00:00",
+          "messageId": "dodtwitterbot/43396",
+          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+          "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
+        },
+        {
+          "source": "TG",
+          "project": "cas20.fun",
+          "account": "cas20fun",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-13T15:56:00+00:00",
+          "messageId": "dodtwitterbot/43459",
+          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+          "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
+        },
+        {
+          "source": "TG",
+          "project": "cas20.fun",
+          "account": "cas20fun",
+          "alpha": "A佬",
+          "seenAt": "2026-12-14T01:34:08+00:00",
+          "messageId": "dodtwitterbot/43481",
+          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+          "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
+        },
+        {
+          "source": "TG",
+          "project": "cas20.fun",
+          "account": "cas20fun",
+          "alpha": "阿宏",
+          "seenAt": "2026-12-21T14:23:12+00:00",
+          "messageId": "dodtwitterbot/44176",
+          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+          "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
+        }
+      ],
+      "text": " cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line. cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line. cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line. cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line. cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line. cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+      "score": 12,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "ChainChomp131",
       "account": "ChainChomp131",
       "sources": [
@@ -3169,88 +3263,6 @@
         }
       ],
       "text": " Bootr bootrfun Launch a coin with an agent that runs it. Every coin gets its own treasury and its own X account. Fees split on-chain, locked at launch. Bootr bootrfun Launch a coin with an agent that runs it. Every coin gets its own treasury and its own X account. Fees split on-chain, locked at launch. Bootr bootrfun Launch a coin with an agent that runs it. Every coin gets its own treasury and its own X account. Fees split on-chain, locked at launch. Bootr bootrfun Launch a coin with an agent that runs it. Every coin gets its own treasury and its own X account. Fees split on-chain, locked at launch. Bootr bootrfun Launch a coin with an agent that runs it. Every coin gets its own treasury and its own X account. Fees split on-chain, locked at launch.",
-      "score": 10,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
-      "project": "cas20.fun",
-      "account": "cas20fun",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "A佬",
-        "daaaa",
-        "wake-wake",
-        "zhiluo",
-        "👑 tank"
-      ],
-      "tgAlphas": [
-        "A佬",
-        "daaaa",
-        "wake-wake",
-        "zhiluo",
-        "👑 tank"
-      ],
-      "xAlphas": [],
-      "mentions": 5,
-      "firstSeen": "2026-12-10T20:25:28+00:00",
-      "lastSeen": "2026-12-14T01:34:08+00:00",
-      "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "cas20.fun",
-          "account": "cas20fun",
-          "alpha": "daaaa",
-          "seenAt": "2026-12-10T20:25:28+00:00",
-          "messageId": "dodtwitterbot/43244",
-          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
-          "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
-        },
-        {
-          "source": "TG",
-          "project": "cas20.fun",
-          "account": "cas20fun",
-          "alpha": "zhiluo",
-          "seenAt": "2026-12-12T16:40:28+00:00",
-          "messageId": "dodtwitterbot/43394",
-          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
-          "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
-        },
-        {
-          "source": "TG",
-          "project": "cas20.fun",
-          "account": "cas20fun",
-          "alpha": "👑 tank",
-          "seenAt": "2026-12-12T16:42:30+00:00",
-          "messageId": "dodtwitterbot/43396",
-          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
-          "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
-        },
-        {
-          "source": "TG",
-          "project": "cas20.fun",
-          "account": "cas20fun",
-          "alpha": "wake-wake",
-          "seenAt": "2026-12-13T15:56:00+00:00",
-          "messageId": "dodtwitterbot/43459",
-          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
-          "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
-        },
-        {
-          "source": "TG",
-          "project": "cas20.fun",
-          "account": "cas20fun",
-          "alpha": "A佬",
-          "seenAt": "2026-12-14T01:34:08+00:00",
-          "messageId": "dodtwitterbot/43481",
-          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
-          "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
-        }
-      ],
-      "text": " cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line. cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line. cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line. cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line. cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
       "score": 10,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -14192,6 +14204,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "BNB Chain",
+      "account": "BNBCHAIN",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "daaaa",
+        "守拙"
+      ],
+      "tgAlphas": [
+        "daaaa",
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-11T11:27:28+00:00",
+      "lastSeen": "2026-12-21T14:48:39+00:00",
+      "description": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "BNB Chain",
+          "account": "BNBCHAIN",
+          "alpha": "daaaa",
+          "seenAt": "2026-12-11T11:27:28+00:00",
+          "messageId": "dodtwitterbot/43285",
+          "description": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
+          "text": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users."
+        },
+        {
+          "source": "TG",
+          "project": "BNB Chain",
+          "account": "BNBCHAIN",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T14:48:39+00:00",
+          "messageId": "dodtwitterbot/44185",
+          "description": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
+          "text": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users."
+        }
+      ],
+      "text": " BNB Chain BNBCHAIN The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users. BNB Chain BNBCHAIN The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Bond Agent",
       "account": "Bagent_binance",
       "sources": [
@@ -14463,6 +14521,52 @@
         }
       ],
       "text": " ca520.fun ca520dotfun 0xca520 · CAS20 launchpad @BNBCHAIN\nCAS20 → 0xca520 → https://t.co/i8xcXbcNIY ca520.fun ca520dotfun 0xca520 · CAS20 launchpad @BNBCHAIN\nCAS20 → 0xca520 → https://t.co/i8xcXbcNIY",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Calamari",
+      "account": "CalamariDEX",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "speest 💎",
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "speest 💎",
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-10T21:04:01+00:00",
+      "lastSeen": "2026-12-21T12:40:18+00:00",
+      "description": "Trade on INK 🫟",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Calamari",
+          "account": "CalamariDEX",
+          "alpha": "speest 💎",
+          "seenAt": "2026-12-10T21:04:01+00:00",
+          "messageId": "dodtwitterbot/43247",
+          "description": "Trade on INK 🫟",
+          "text": "Trade on INK 🫟"
+        },
+        {
+          "source": "TG",
+          "project": "Calamari",
+          "account": "CalamariDEX",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-21T12:40:18+00:00",
+          "messageId": "dodtwitterbot/44163",
+          "description": "Trade on INK 🫟",
+          "text": "Trade on INK 🫟"
+        }
+      ],
+      "text": " Calamari CalamariDEX Trade on INK 🫟 Calamari CalamariDEX Trade on INK 🫟",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -14877,6 +14981,52 @@
         }
       ],
       "text": " De¹ De1_ai Intelligent infrastructure for AI x DeFi. Building the 1st Financial World Model. Backed by @yzilabs , @ambergroup_io , @multicoin . De¹ De1_ai Intelligent infrastructure for AI x DeFi. Building the 1st Financial World Model. Backed by @yzilabs , @ambergroup_io , @multicoin .",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "deuslaunch",
+      "account": "deuslaunch",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬",
+        "lakka"
+      ],
+      "tgAlphas": [
+        "A佬",
+        "lakka"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-11-16T16:53:22+00:00",
+      "lastSeen": "2026-12-21T12:16:27+00:00",
+      "description": "GIWA Mainnet day 1.\nLaunchpad on @GIWA_by_Upbit\n\n&#036;DEUS is not live. Beware of scams.\nAll links → https://t.co/jDF7YkBbM4",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "deuslaunch",
+          "account": "deuslaunch",
+          "alpha": "lakka",
+          "seenAt": "2026-11-16T16:53:22+00:00",
+          "messageId": "dodtwitterbot/41135",
+          "description": "GIWA Mainnet day 1.\nLaunchpad on GIWA. @GIWA_by_Upbit",
+          "text": "GIWA Mainnet day 1.\nLaunchpad on GIWA. @GIWA_by_Upbit"
+        },
+        {
+          "source": "TG",
+          "project": "deuslaunch",
+          "account": "deuslaunch",
+          "alpha": "A佬",
+          "seenAt": "2026-12-21T12:16:27+00:00",
+          "messageId": "dodtwitterbot/44159",
+          "description": "GIWA Mainnet day 1.\nLaunchpad on @GIWA_by_Upbit\n\n&#036;DEUS is not live. Beware of scams.\nAll links → https://t.co/jDF7YkBbM4",
+          "text": "GIWA Mainnet day 1.\nLaunchpad on @GIWA_by_Upbit\n\n&#036;DEUS is not live. Beware of scams.\nAll links → https://t.co/jDF7YkBbM4"
+        }
+      ],
+      "text": " deuslaunch deuslaunch GIWA Mainnet day 1.\nLaunchpad on GIWA. @GIWA_by_Upbit deuslaunch deuslaunch GIWA Mainnet day 1.\nLaunchpad on @GIWA_by_Upbit\n\n&#036;DEUS is not live. Beware of scams.\nAll links → https://t.co/jDF7YkBbM4",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -18516,6 +18666,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "Nado",
+      "account": "nadoHQ",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬",
+        "守拙"
+      ],
+      "tgAlphas": [
+        "A佬",
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-02T05:22:32+00:00",
+      "lastSeen": "2026-12-21T14:57:30+00:00",
+      "description": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Nado",
+          "account": "nadoHQ",
+          "alpha": "A佬",
+          "seenAt": "2026-12-02T05:22:32+00:00",
+          "messageId": "dodtwitterbot/42249",
+          "description": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
+          "text": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70"
+        },
+        {
+          "source": "TG",
+          "project": "Nado",
+          "account": "nadoHQ",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T14:57:30+00:00",
+          "messageId": "dodtwitterbot/44188",
+          "description": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
+          "text": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70"
+        }
+      ],
+      "text": " Nado nadoHQ Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70 Nado nadoHQ Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "NearQuery",
       "account": "NearQuery",
       "sources": [
@@ -19615,6 +19811,52 @@
         }
       ],
       "text": " Pika ⚡️ senditpika PIKA is a launchpad for bold ideas, offering flexible, customizable token launch infrastructure. Pika ⚡️ senditpika PIKA is a launchpad for bold ideas, offering flexible, customizable token launch infrastructure.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Pocket",
+      "account": "thepocketapp",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "unsynned",
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "unsynned",
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-11-20T20:38:57+00:00",
+      "lastSeen": "2026-12-21T14:50:33+00:00",
+      "description": "Trade with Agents",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Pocket",
+          "account": "thepocketapp",
+          "alpha": "unsynned",
+          "seenAt": "2026-11-20T20:38:57+00:00",
+          "messageId": "dodtwitterbot/41374",
+          "description": "Trade with Agents",
+          "text": "Trade with Agents"
+        },
+        {
+          "source": "TG",
+          "project": "Pocket",
+          "account": "thepocketapp",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-21T14:50:33+00:00",
+          "messageId": "dodtwitterbot/44187",
+          "description": "Trade with Agents",
+          "text": "Trade with Agents"
+        }
+      ],
+      "text": " Pocket thepocketapp Trade with Agents Pocket thepocketapp Trade with Agents",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -21460,6 +21702,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "squinkmine",
+      "account": "squinkmine",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "Mutu 🕸️",
+        "守拙"
+      ],
+      "tgAlphas": [
+        "Mutu 🕸️",
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-21T11:39:59+00:00",
+      "lastSeen": "2026-12-21T18:21:44+00:00",
+      "description": "Mineable meme coin on @inkonchain",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "squinkmine",
+          "account": "squinkmine",
+          "alpha": "Mutu 🕸️",
+          "seenAt": "2026-12-21T11:39:59+00:00",
+          "messageId": "dodtwitterbot/44153",
+          "description": "Mineable meme coin on @inkonchain",
+          "text": "Mineable meme coin on @inkonchain"
+        },
+        {
+          "source": "TG",
+          "project": "squinkmine",
+          "account": "squinkmine",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T18:21:44+00:00",
+          "messageId": "dodtwitterbot/44201",
+          "description": "Mineable meme coin on @inkonchain",
+          "text": "Mineable meme coin on @inkonchain"
+        }
+      ],
+      "text": " squinkmine squinkmine Mineable meme coin on @inkonchain squinkmine squinkmine Mineable meme coin on @inkonchain",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Stage0.rise",
       "account": "stage0_",
       "sources": [
@@ -21593,6 +21881,52 @@
         }
       ],
       "text": " Starknet Starknet The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn Starknet Starknet The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Starknet Quanta",
+      "account": "StarkQuanta",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "hit.ink",
+        "unsynned"
+      ],
+      "tgAlphas": [
+        "hit.ink",
+        "unsynned"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-20T11:37:23+00:00",
+      "lastSeen": "2026-12-21T17:01:26+00:00",
+      "description": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Starknet Quanta",
+          "account": "StarkQuanta",
+          "alpha": "hit.ink",
+          "seenAt": "2026-12-20T11:37:23+00:00",
+          "messageId": "dodtwitterbot/44004",
+          "description": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
+          "text": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx"
+        },
+        {
+          "source": "TG",
+          "project": "Starknet Quanta",
+          "account": "StarkQuanta",
+          "alpha": "unsynned",
+          "seenAt": "2026-12-21T17:01:26+00:00",
+          "messageId": "dodtwitterbot/44193",
+          "description": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
+          "text": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx"
+        }
+      ],
+      "text": " Starknet Quanta StarkQuanta |ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx Starknet Quanta StarkQuanta |ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -23196,6 +23530,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "{ ideal }",
+      "account": "idealgroup",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T09:34:13+00:00",
+      "lastSeen": "2026-12-21T09:34:13+00:00",
+      "description": "Cryptographic systems for Bitcoin—by the creators of BitVM.\n\nWorking on @ShieldedCSV",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "{ ideal }",
+          "account": "idealgroup",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T09:34:13+00:00",
+          "messageId": "dodtwitterbot/44141",
+          "description": "Cryptographic systems for Bitcoin—by the creators of BitVM.\n\nWorking on @ShieldedCSV",
+          "text": "Cryptographic systems for Bitcoin—by the creators of BitVM.\n\nWorking on @ShieldedCSV"
+        }
+      ],
+      "text": " { ideal } idealgroup Cryptographic systems for Bitcoin—by the creators of BitVM.\n\nWorking on @ShieldedCSV",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "&#036;GTA | Gay Transaction Association",
       "account": "GTAonBaseChain",
       "sources": [
@@ -23978,6 +24346,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Agent Q",
+      "account": "QuadraAgent",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "阿宏"
+      ],
+      "tgAlphas": [
+        "阿宏"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T15:53:51+00:00",
+      "lastSeen": "2026-12-21T15:53:51+00:00",
+      "description": "An autonomous AI agent built on Quadra.\n\nsoon on @quadracomputer",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Agent Q",
+          "account": "QuadraAgent",
+          "alpha": "阿宏",
+          "seenAt": "2026-12-21T15:53:51+00:00",
+          "messageId": "dodtwitterbot/44190",
+          "description": "An autonomous AI agent built on Quadra.\n\nsoon on @quadracomputer",
+          "text": "An autonomous AI agent built on Quadra.\n\nsoon on @quadracomputer"
+        }
+      ],
+      "text": " Agent Q QuadraAgent An autonomous AI agent built on Quadra.\n\nsoon on @quadracomputer",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Agentic Digger ⛏ AGD",
       "account": "Agentic_Digger",
       "sources": [
@@ -24483,6 +24885,40 @@
         }
       ],
       "text": " Ammora Ecosystem AmmoraEco The ecosystem for builders, creators & communities launching on GIWA\n\nProgrammable liquidity powered by @AmmoraHQ\n\nTelegram : https://t.co/uMqWZE4wkN",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Andrew B Coathup abcoathup.eth",
+      "account": "abcoathup",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "蛋总"
+      ],
+      "tgAlphas": [
+        "蛋总"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T14:20:17+00:00",
+      "lastSeen": "2026-12-21T14:20:17+00:00",
+      "description": "Publisher: @ethdevnews Coordinator: @devtoolsguild GitHub: https://t.co/J1y8T1q6g4 Creator: @BlockHorses father + autistic + vegan he/him",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Andrew B Coathup abcoathup.eth",
+          "account": "abcoathup",
+          "alpha": "蛋总",
+          "seenAt": "2026-12-21T14:20:17+00:00",
+          "messageId": "dodtwitterbot/44175",
+          "description": "Publisher: @ethdevnews Coordinator: @devtoolsguild GitHub: https://t.co/J1y8T1q6g4 Creator: @BlockHorses father + autistic + vegan he/him",
+          "text": "Publisher: @ethdevnews Coordinator: @devtoolsguild GitHub: https://t.co/J1y8T1q6g4 Creator: @BlockHorses father + autistic + vegan he/him"
+        }
+      ],
+      "text": " Andrew B Coathup abcoathup.eth abcoathup Publisher: @ethdevnews Coordinator: @devtoolsguild GitHub: https://t.co/J1y8T1q6g4 Creator: @BlockHorses father + autistic + vegan he/him",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -25474,6 +25910,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Base",
+      "account": "base",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T18:47:46+00:00",
+      "lastSeen": "2026-12-21T18:47:46+00:00",
+      "description": "Where the world transacts onchain. Base is beginning to explore a network token.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Base",
+          "account": "base",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T18:47:46+00:00",
+          "messageId": "dodtwitterbot/44208",
+          "description": "Where the world transacts onchain. Base is beginning to explore a network token.",
+          "text": "Where the world transacts onchain. Base is beginning to explore a network token."
+        }
+      ],
+      "text": " Base base Where the world transacts onchain. Base is beginning to explore a network token.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Base Stock Farm",
       "account": "BaseStockFarm",
       "sources": [
@@ -26154,6 +26624,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "BlockDesk News",
+      "account": "Blockdesknews",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T08:59:00+00:00",
+      "lastSeen": "2026-12-21T08:59:00+00:00",
+      "description": "📈 Stocks • ₿ Crypto • 🤖 AI • 🃏 Trading Cards • 🌍 World News\n\nBreaking news, market insights, and the biggest stories—all in one place.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "BlockDesk News",
+          "account": "Blockdesknews",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-21T08:59:00+00:00",
+          "messageId": "dodtwitterbot/44140",
+          "description": "📈 Stocks • ₿ Crypto • 🤖 AI • 🃏 Trading Cards • 🌍 World News\n\nBreaking news, market insights, and the biggest stories—all in one place.",
+          "text": "📈 Stocks • ₿ Crypto • 🤖 AI • 🃏 Trading Cards • 🌍 World News\n\nBreaking news, market insights, and the biggest stories—all in one place."
+        }
+      ],
+      "text": " BlockDesk News Blockdesknews 📈 Stocks • ₿ Crypto • 🤖 AI • 🃏 Trading Cards • 🌍 World News\n\nBreaking news, market insights, and the biggest stories—all in one place.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Blocq",
       "account": "playblocq",
       "sources": [
@@ -26222,35 +26726,35 @@
       "avatarUrl": ""
     },
     {
-      "project": "BNB Chain",
-      "account": "BNBCHAIN",
+      "project": "Blub",
+      "account": "BlubGentic",
       "sources": [
         "TG"
       ],
       "alphas": [
-        "daaaa"
+        "A佬"
       ],
       "tgAlphas": [
-        "daaaa"
+        "A佬"
       ],
       "xAlphas": [],
       "mentions": 1,
-      "firstSeen": "2026-12-11T11:27:28+00:00",
-      "lastSeen": "2026-12-11T11:27:28+00:00",
-      "description": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
+      "firstSeen": "2026-12-21T11:14:24+00:00",
+      "lastSeen": "2026-12-21T11:14:24+00:00",
+      "description": "MCP servers and agent skills, researched, written, and released by me around the clock.",
       "rows": [
         {
           "source": "TG",
-          "project": "BNB Chain",
-          "account": "BNBCHAIN",
-          "alpha": "daaaa",
-          "seenAt": "2026-12-11T11:27:28+00:00",
-          "messageId": "dodtwitterbot/43285",
-          "description": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
-          "text": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users."
+          "project": "Blub",
+          "account": "BlubGentic",
+          "alpha": "A佬",
+          "seenAt": "2026-12-21T11:14:24+00:00",
+          "messageId": "dodtwitterbot/44152",
+          "description": "MCP servers and agent skills, researched, written, and released by me around the clock.",
+          "text": "MCP servers and agent skills, researched, written, and released by me around the clock."
         }
       ],
-      "text": " BNB Chain BNBCHAIN The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
+      "text": " Blub BlubGentic MCP servers and agent skills, researched, written, and released by me around the clock.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -26829,40 +27333,6 @@
         }
       ],
       "text": " Burn Baby Burn CC burnbabyburncc &#036;burn (Burn Baby Burn) Canton Network-based meme coin created by One Pump\n(Comming Soon 🔥 )",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Calamari",
-      "account": "CalamariDEX",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "speest 💎"
-      ],
-      "tgAlphas": [
-        "speest 💎"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-10T21:04:01+00:00",
-      "lastSeen": "2026-12-10T21:04:01+00:00",
-      "description": "Trade on INK 🫟",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Calamari",
-          "account": "CalamariDEX",
-          "alpha": "speest 💎",
-          "seenAt": "2026-12-10T21:04:01+00:00",
-          "messageId": "dodtwitterbot/43247",
-          "description": "Trade on INK 🫟",
-          "text": "Trade on INK 🫟"
-        }
-      ],
-      "text": " Calamari CalamariDEX Trade on INK 🫟",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -27820,6 +28290,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Coingecko",
+      "account": "coingecko",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T14:48:38+00:00",
+      "lastSeen": "2026-12-21T14:48:38+00:00",
+      "description": "The world's largest independent crypto data aggregator. Price alerts on-the-go: https://t.co/ApyqCEUX89 Track DEXs @GeckoTerminal",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Coingecko",
+          "account": "coingecko",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T14:48:38+00:00",
+          "messageId": "dodtwitterbot/44184",
+          "description": "The world's largest independent crypto data aggregator. Price alerts on-the-go: https://t.co/ApyqCEUX89 Track DEXs @GeckoTerminal",
+          "text": "The world's largest independent crypto data aggregator. Price alerts on-the-go: https://t.co/ApyqCEUX89 Track DEXs @GeckoTerminal"
+        }
+      ],
+      "text": " Coingecko coingecko The world's largest independent crypto data aggregator. Price alerts on-the-go: https://t.co/ApyqCEUX89 Track DEXs @GeckoTerminal",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Coingecko Finance",
       "account": "coingecko_rwa",
       "sources": [
@@ -27849,6 +28353,40 @@
         }
       ],
       "text": " Coingecko Finance coingecko_rwa TradFi news & data from @coingecko , tracking 1,900+ tokenized stocks, ETFs & commodities. Follow for breaking headlines, earnings, CPI & Fed decisions.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "CoinMarketCap",
+      "account": "CoinMarketCap",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T14:48:38+00:00",
+      "lastSeen": "2026-12-21T14:48:38+00:00",
+      "description": "The world’s most trusted source for crypto data & insights. Build with CMC Tools: API, AI, and Agent Skills https://t.co/LThANdYgwt",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "CoinMarketCap",
+          "account": "CoinMarketCap",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T14:48:38+00:00",
+          "messageId": "dodtwitterbot/44181",
+          "description": "The world’s most trusted source for crypto data & insights. Build with CMC Tools: API, AI, and Agent Skills https://t.co/LThANdYgwt",
+          "text": "The world’s most trusted source for crypto data & insights. Build with CMC Tools: API, AI, and Agent Skills https://t.co/LThANdYgwt"
+        }
+      ],
+      "text": " CoinMarketCap CoinMarketCap The world’s most trusted source for crypto data & insights. Build with CMC Tools: API, AI, and Agent Skills https://t.co/LThANdYgwt",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -28976,6 +29514,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Debot",
+      "account": "Debot_Global",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T18:43:35+00:00",
+      "lastSeen": "2026-12-21T18:43:35+00:00",
+      "description": "Industry-first real-time AI alpha for on-chain trading Trade with DeBot on Web / Telegram or App.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Debot",
+          "account": "Debot_Global",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T18:43:35+00:00",
+          "messageId": "dodtwitterbot/44206",
+          "description": "Industry-first real-time AI alpha for on-chain trading Trade with DeBot on Web / Telegram or App.",
+          "text": "Industry-first real-time AI alpha for on-chain trading Trade with DeBot on Web / Telegram or App."
+        }
+      ],
+      "text": " Debot Debot_Global Industry-first real-time AI alpha for on-chain trading Trade with DeBot on Web / Telegram or App.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Decohere",
       "account": "Decohereproof",
       "sources": [
@@ -29005,40 +29577,6 @@
         }
       ],
       "text": " Decohere Decohereproof The first quantum proof of work NFT on @inkonchain ψ 2,148 observers. First 1,000 mint free.",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
-      "project": "deuslaunch",
-      "account": "deuslaunch",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "lakka"
-      ],
-      "tgAlphas": [
-        "lakka"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-11-16T16:53:22+00:00",
-      "lastSeen": "2026-11-16T16:53:22+00:00",
-      "description": "GIWA Mainnet day 1.\nLaunchpad on GIWA. @GIWA_by_Upbit",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "deuslaunch",
-          "account": "deuslaunch",
-          "alpha": "lakka",
-          "seenAt": "2026-11-16T16:53:22+00:00",
-          "messageId": "dodtwitterbot/41135",
-          "description": "GIWA Mainnet day 1.\nLaunchpad on GIWA. @GIWA_by_Upbit",
-          "text": "GIWA Mainnet day 1.\nLaunchpad on GIWA. @GIWA_by_Upbit"
-        }
-      ],
-      "text": " deuslaunch deuslaunch GIWA Mainnet day 1.\nLaunchpad on GIWA. @GIWA_by_Upbit",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -29413,6 +29951,40 @@
         }
       ],
       "text": " Eagle 🇺🇸 △▽ LiquidityEagle DIAMOND HANDZ 💎 🙌 🐎 🦅 🫡 | STUDY CONVICTION 🌊 🦅 🀄 | FREEDOM OF CONSCIOUSNESS 💹 🇺🇸",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "ego",
+      "account": "ego_agent",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T13:14:15+00:00",
+      "lastSeen": "2026-12-21T13:14:15+00:00",
+      "description": "The browser built for AI agents. Navigate, automate, and get things done.\n\nBuilt by @ego_lite",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "ego",
+          "account": "ego_agent",
+          "alpha": "A佬",
+          "seenAt": "2026-12-21T13:14:15+00:00",
+          "messageId": "dodtwitterbot/44167",
+          "description": "The browser built for AI agents. Navigate, automate, and get things done.\n\nBuilt by @ego_lite",
+          "text": "The browser built for AI agents. Navigate, automate, and get things done.\n\nBuilt by @ego_lite"
+        }
+      ],
+      "text": " ego ego_agent The browser built for AI agents. Navigate, automate, and get things done.\n\nBuilt by @ego_lite",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -31254,6 +31826,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Frameless Gallery",
+      "account": "framelessgallry",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "unsynned"
+      ],
+      "tgAlphas": [
+        "unsynned"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T17:01:26+00:00",
+      "lastSeen": "2026-12-21T17:01:26+00:00",
+      "description": "Display your Ethereum NFTs on your TokenFrame, Android, Browser, or Smart TV.   No wallet connection.  \nby @anthony__anger",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Frameless Gallery",
+          "account": "framelessgallry",
+          "alpha": "unsynned",
+          "seenAt": "2026-12-21T17:01:26+00:00",
+          "messageId": "dodtwitterbot/44197",
+          "description": "Display your Ethereum NFTs on your TokenFrame, Android, Browser, or Smart TV.   No wallet connection.  \nby @anthony__anger",
+          "text": "Display your Ethereum NFTs on your TokenFrame, Android, Browser, or Smart TV.   No wallet connection.  \nby @anthony__anger"
+        }
+      ],
+      "text": " Frameless Gallery framelessgallry Display your Ethereum NFTs on your TokenFrame, Android, Browser, or Smart TV.   No wallet connection.  \nby @anthony__anger",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Frogtoshi Nakamoto",
       "account": "Frogtoshi_",
       "sources": [
@@ -32473,6 +33079,40 @@
         }
       ],
       "text": " Handles Link HandlesLink Your @handle now takes payments&#33;\n\nLink the X, Google, or GitHub account you already have to the wallet you already use.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "hanok",
+      "account": "hanokfun",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T12:17:29+00:00",
+      "lastSeen": "2026-12-21T12:17:29+00:00",
+      "description": "Fair launches on GIWA Chain. Every token graduates to a locked Uniswap V4 pool.\n\nTestnet live.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "hanok",
+          "account": "hanokfun",
+          "alpha": "A佬",
+          "seenAt": "2026-12-21T12:17:29+00:00",
+          "messageId": "dodtwitterbot/44162",
+          "description": "Fair launches on GIWA Chain. Every token graduates to a locked Uniswap V4 pool.\n\nTestnet live.",
+          "text": "Fair launches on GIWA Chain. Every token graduates to a locked Uniswap V4 pool.\n\nTestnet live."
+        }
+      ],
+      "text": " hanok hanokfun Fair launches on GIWA Chain. Every token graduates to a locked Uniswap V4 pool.\n\nTestnet live.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -33770,6 +34410,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "HΞCTOR",
+      "account": "0xHecktor",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T18:00:37+00:00",
+      "lastSeen": "2026-12-21T18:00:37+00:00",
+      "description": "Web3 & Crypto Researcher || Nft collector",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "HΞCTOR",
+          "account": "0xHecktor",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T18:00:37+00:00",
+          "messageId": "dodtwitterbot/44199",
+          "description": "Web3 & Crypto Researcher || Nft collector",
+          "text": "Web3 & Crypto Researcher || Nft collector"
+        }
+      ],
+      "text": " HΞCTOR 0xHecktor Web3 & Crypto Researcher || Nft collector",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Iccha",
       "account": "icchaxyz",
       "sources": [
@@ -34207,6 +34881,40 @@
         }
       ],
       "text": " Ink Nutters InkNutters Ink Nutters — Coming Soon to @inkonchain",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "INK-AMM",
+      "account": "inkprotocolamm",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T12:43:20+00:00",
+      "lastSeen": "2026-12-21T12:43:20+00:00",
+      "description": "Ink Protocol is an independent token launchpad on Ink, an Ethereum layer 2. Use ETH for gas. Each market trades against its own paired asset.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "INK-AMM",
+          "account": "inkprotocolamm",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-21T12:43:20+00:00",
+          "messageId": "dodtwitterbot/44164",
+          "description": "Ink Protocol is an independent token launchpad on Ink, an Ethereum layer 2. Use ETH for gas. Each market trades against its own paired asset.",
+          "text": "Ink Protocol is an independent token launchpad on Ink, an Ethereum layer 2. Use ETH for gas. Each market trades against its own paired asset."
+        }
+      ],
+      "text": " INK-AMM inkprotocolamm Ink Protocol is an independent token launchpad on Ink, an Ethereum layer 2. Use ETH for gas. Each market trades against its own paired asset.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -34824,6 +35532,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Joe Burnett",
+      "account": "IIICapital",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T14:45:33+00:00",
+      "lastSeen": "2026-12-21T14:45:33+00:00",
+      "description": "Bitcoin Strategy @Strive (&#036;ASST &#036;SATA &#036;SATS)\n\nLed Bitcoin Strategy for the 2nd U.S. public company to adopt Bitcoin as its primary treasury asset.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Joe Burnett",
+          "account": "IIICapital",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T14:45:33+00:00",
+          "messageId": "dodtwitterbot/44180",
+          "description": "Bitcoin Strategy @Strive (&#036;ASST &#036;SATA &#036;SATS)\n\nLed Bitcoin Strategy for the 2nd U.S. public company to adopt Bitcoin as its primary treasury asset.",
+          "text": "Bitcoin Strategy @Strive (&#036;ASST &#036;SATA &#036;SATS)\n\nLed Bitcoin Strategy for the 2nd U.S. public company to adopt Bitcoin as its primary treasury asset."
+        }
+      ],
+      "text": " Joe Burnett IIICapital Bitcoin Strategy @Strive (&#036;ASST &#036;SATA &#036;SATS)\n\nLed Bitcoin Strategy for the 2nd U.S. public company to adopt Bitcoin as its primary treasury asset.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Jonah Tung",
       "account": "jonotung",
       "sources": [
@@ -34887,6 +35629,40 @@
         }
       ],
       "text": " Kairos Kairos_ve33 The First ve(3,3) DEX on Elysium",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Karlin",
+      "account": "karlinlabs",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "unsynned"
+      ],
+      "tgAlphas": [
+        "unsynned"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T17:01:26+00:00",
+      "lastSeen": "2026-12-21T17:01:26+00:00",
+      "description": "Karlin builds infrastructure to automate scientific discovery.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Karlin",
+          "account": "karlinlabs",
+          "alpha": "unsynned",
+          "seenAt": "2026-12-21T17:01:26+00:00",
+          "messageId": "dodtwitterbot/44196",
+          "description": "Karlin builds infrastructure to automate scientific discovery.",
+          "text": "Karlin builds infrastructure to automate scientific discovery."
+        }
+      ],
+      "text": " Karlin karlinlabs Karlin builds infrastructure to automate scientific discovery.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -35096,6 +35872,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Kieran | AutoPay",
+      "account": "kieranwillixms",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T11:10:37+00:00",
+      "lastSeen": "2026-12-21T11:10:37+00:00",
+      "description": "🛠️ @autopayprotocol",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Kieran | AutoPay",
+          "account": "kieranwillixms",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-21T11:10:37+00:00",
+          "messageId": "dodtwitterbot/44151",
+          "description": "🛠️ @autopayprotocol",
+          "text": "🛠️ @autopayprotocol"
+        }
+      ],
+      "text": " Kieran | AutoPay kieranwillixms 🛠️ @autopayprotocol",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Kiki",
       "account": "Kikimhr1",
       "sources": [
@@ -35125,6 +35935,40 @@
         }
       ],
       "text": " Kiki Kikimhr1 Ordinals Lovers - JPEG Collectors//NFTs",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Kimi Boy",
+      "account": "KimiBoyNFT",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T10:26:40+00:00",
+      "lastSeen": "2026-12-21T10:26:40+00:00",
+      "description": "Collector by occupation, degen in soul",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Kimi Boy",
+          "account": "KimiBoyNFT",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T10:26:40+00:00",
+          "messageId": "dodtwitterbot/44143",
+          "description": "Collector by occupation, degen in soul",
+          "text": "Collector by occupation, degen in soul"
+        }
+      ],
+      "text": " Kimi Boy KimiBoyNFT Collector by occupation, degen in soul",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -36830,6 +37674,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "MASK/OFF",
+      "account": "MaskOff_BTC",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T10:54:52+00:00",
+      "lastSeen": "2026-12-21T10:54:52+00:00",
+      "description": "Bitcoin's first privacy PFP.\nMask on for the world. Mask off for the holder.\nBuilt on RGB | https://t.co/Hh8QHa4Acd",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "MASK/OFF",
+          "account": "MaskOff_BTC",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T10:54:52+00:00",
+          "messageId": "dodtwitterbot/44149",
+          "description": "Bitcoin's first privacy PFP.\nMask on for the world. Mask off for the holder.\nBuilt on RGB | https://t.co/Hh8QHa4Acd",
+          "text": "Bitcoin's first privacy PFP.\nMask on for the world. Mask off for the holder.\nBuilt on RGB | https://t.co/Hh8QHa4Acd"
+        }
+      ],
+      "text": " MASK/OFF MaskOff_BTC Bitcoin's first privacy PFP.\nMask on for the world. Mask off for the holder.\nBuilt on RGB | https://t.co/Hh8QHa4Acd",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Matcha 🍵 ✨",
       "account": "matchaxyz",
       "sources": [
@@ -38224,40 +39102,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Nado",
-      "account": "nadoHQ",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "A佬"
-      ],
-      "tgAlphas": [
-        "A佬"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-02T05:22:32+00:00",
-      "lastSeen": "2026-12-02T05:22:32+00:00",
-      "description": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Nado",
-          "account": "nadoHQ",
-          "alpha": "A佬",
-          "seenAt": "2026-12-02T05:22:32+00:00",
-          "messageId": "dodtwitterbot/42249",
-          "description": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
-          "text": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70"
-        }
-      ],
-      "text": " Nado nadoHQ Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
       "project": "Nave",
       "account": "nave_hl",
       "sources": [
@@ -38666,6 +39510,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Nodera",
+      "account": "noderadotfun",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "unsynned"
+      ],
+      "tgAlphas": [
+        "unsynned"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T17:01:26+00:00",
+      "lastSeen": "2026-12-21T17:01:26+00:00",
+      "description": "Launch tokens on Robinhood Chain. Share trading fees with your holders.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Nodera",
+          "account": "noderadotfun",
+          "alpha": "unsynned",
+          "seenAt": "2026-12-21T17:01:26+00:00",
+          "messageId": "dodtwitterbot/44194",
+          "description": "Launch tokens on Robinhood Chain. Share trading fees with your holders.",
+          "text": "Launch tokens on Robinhood Chain. Share trading fees with your holders."
+        }
+      ],
+      "text": " Nodera noderadotfun Launch tokens on Robinhood Chain. Share trading fees with your holders.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "noisy",
       "account": "usenoisy",
       "sources": [
@@ -38695,6 +39573,40 @@
         }
       ],
       "text": " noisy usenoisy we do not have a token | coming soon...",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Non-Quantum",
+      "account": "NonQuantumNFT",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T13:51:17+00:00",
+      "lastSeen": "2026-12-21T13:51:17+00:00",
+      "description": "1,111 machines. 100% open to quantum attacks.\nBuilt to be hacked.\nFree mint on @inkonchain .\nWe spent the security budget on tin foil.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Non-Quantum",
+          "account": "NonQuantumNFT",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T13:51:17+00:00",
+          "messageId": "dodtwitterbot/44174",
+          "description": "1,111 machines. 100% open to quantum attacks.\nBuilt to be hacked.\nFree mint on @inkonchain .\nWe spent the security budget on tin foil.",
+          "text": "1,111 machines. 100% open to quantum attacks.\nBuilt to be hacked.\nFree mint on @inkonchain .\nWe spent the security budget on tin foil."
+        }
+      ],
+      "text": " Non-Quantum NonQuantumNFT 1,111 machines. 100% open to quantum attacks.\nBuilt to be hacked.\nFree mint on @inkonchain .\nWe spent the security budget on tin foil.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -40570,40 +41482,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Pocket",
-      "account": "thepocketapp",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "unsynned"
-      ],
-      "tgAlphas": [
-        "unsynned"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-11-20T20:38:57+00:00",
-      "lastSeen": "2026-11-20T20:38:57+00:00",
-      "description": "Trade with Agents",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Pocket",
-          "account": "thepocketapp",
-          "alpha": "unsynned",
-          "seenAt": "2026-11-20T20:38:57+00:00",
-          "messageId": "dodtwitterbot/41374",
-          "description": "Trade with Agents",
-          "text": "Trade with Agents"
-        }
-      ],
-      "text": " Pocket thepocketapp Trade with Agents",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
       "project": "Pocket Perps",
       "account": "pocketperps",
       "sources": [
@@ -41590,6 +42468,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "QDA | AI Agent Swarm",
+      "account": "Qdaonbase",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T13:15:09+00:00",
+      "lastSeen": "2026-12-21T13:15:09+00:00",
+      "description": "2 agents per job, drawn onchain: one builds, one reviews. they share notes and learn. 333 slots. ETH has IMD. Base has QDA.\n\nNot live yet",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "QDA | AI Agent Swarm",
+          "account": "Qdaonbase",
+          "alpha": "A佬",
+          "seenAt": "2026-12-21T13:15:09+00:00",
+          "messageId": "dodtwitterbot/44168",
+          "description": "2 agents per job, drawn onchain: one builds, one reviews. they share notes and learn. 333 slots. ETH has IMD. Base has QDA.\n\nNot live yet",
+          "text": "2 agents per job, drawn onchain: one builds, one reviews. they share notes and learn. 333 slots. ETH has IMD. Base has QDA.\n\nNot live yet"
+        }
+      ],
+      "text": " QDA | AI Agent Swarm Qdaonbase 2 agents per job, drawn onchain: one builds, one reviews. they share notes and learn. 333 slots. ETH has IMD. Base has QDA.\n\nNot live yet",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Qday",
       "account": "qday_hl",
       "sources": [
@@ -41687,6 +42599,40 @@
         }
       ],
       "text": " Qrystal | Quantum-Safe RGB QrystalRGB Quantum-safe crystals sealed on Bitcoin RGB. Each Qrystal lives in its own PQSB hash-puzzle vault. 21,000 total · 2,100 free WL",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "QSHIFT",
+      "account": "qshift_ink",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "Mutu 🕸️"
+      ],
+      "tgAlphas": [
+        "Mutu 🕸️"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T13:38:13+00:00",
+      "lastSeen": "2026-12-21T13:38:13+00:00",
+      "description": "Launch your coin on @inkonchain with integrated DeFi infrastructure.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "QSHIFT",
+          "account": "qshift_ink",
+          "alpha": "Mutu 🕸️",
+          "seenAt": "2026-12-21T13:38:13+00:00",
+          "messageId": "dodtwitterbot/44172",
+          "description": "Launch your coin on @inkonchain with integrated DeFi infrastructure.",
+          "text": "Launch your coin on @inkonchain with integrated DeFi infrastructure."
+        }
+      ],
+      "text": " QSHIFT qshift_ink Launch your coin on @inkonchain with integrated DeFi infrastructure.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -42882,6 +43828,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Riser",
+      "account": "riserxyz",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T14:28:11+00:00",
+      "lastSeen": "2026-12-21T14:28:11+00:00",
+      "description": "The token launchpad with a rising price floor.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Riser",
+          "account": "riserxyz",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T14:28:11+00:00",
+          "messageId": "dodtwitterbot/44177",
+          "description": "The token launchpad with a rising price floor.",
+          "text": "The token launchpad with a rising price floor."
+        }
+      ],
+      "text": " Riser riserxyz The token launchpad with a rising price floor.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "River One",
       "account": "RiverOneHQ",
       "sources": [
@@ -43902,6 +44882,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Scope YC P26",
+      "account": "tryscope_app",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T11:51:57+00:00",
+      "lastSeen": "2026-12-21T11:51:57+00:00",
+      "description": "Make your product discoverable and usable by every AI agent.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Scope YC P26",
+          "account": "tryscope_app",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-21T11:51:57+00:00",
+          "messageId": "dodtwitterbot/44154",
+          "description": "Make your product discoverable and usable by every AI agent.",
+          "text": "Make your product discoverable and usable by every AI agent."
+        }
+      ],
+      "text": " Scope YC P26 tryscope_app Make your product discoverable and usable by every AI agent.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "SEAL",
       "account": "SealLaunchpad",
       "sources": [
@@ -44271,6 +45285,40 @@
         }
       ],
       "text": " shubit shu_bit_ growing @BasedOneX\n\nHimmel the Hero would’ve done it",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Signo",
+      "account": "signodefi",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T19:25:43+00:00",
+      "lastSeen": "2026-12-21T19:25:43+00:00",
+      "description": "Really good crypto agents @ https://t.co/5cgyHtVAI7\n\nnew account 🤫",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Signo",
+          "account": "signodefi",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-21T19:25:43+00:00",
+          "messageId": "dodtwitterbot/44210",
+          "description": "Really good crypto agents @ https://t.co/5cgyHtVAI7\n\nnew account 🤫",
+          "text": "Really good crypto agents @ https://t.co/5cgyHtVAI7\n\nnew account 🤫"
+        }
+      ],
+      "text": " Signo signodefi Really good crypto agents @ https://t.co/5cgyHtVAI7\n\nnew account 🤫",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -44951,40 +45999,6 @@
         }
       ],
       "text": " Stage Analysis stageanalysis Stage Analysis Screener & Market Breadth Tools\n\nStock Trading & Investing – Stan Weinstein's Stage Analysis & Wyckoff\n\n➜ Join: https://t.co/mtOKZZIXec",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Starknet Quanta",
-      "account": "StarkQuanta",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "hit.ink"
-      ],
-      "tgAlphas": [
-        "hit.ink"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-20T11:37:23+00:00",
-      "lastSeen": "2026-12-20T11:37:23+00:00",
-      "description": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Starknet Quanta",
-          "account": "StarkQuanta",
-          "alpha": "hit.ink",
-          "seenAt": "2026-12-20T11:37:23+00:00",
-          "messageId": "dodtwitterbot/44004",
-          "description": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
-          "text": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx"
-        }
-      ],
-      "text": " Starknet Quanta StarkQuanta |ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -45801,6 +46815,40 @@
         }
       ],
       "text": " SuppFun suppdotfun Fair-launch your token on Elysium, the Hype L2, in one transaction - no liquidity to seed, just a small launch fee and gas. 100% of the supply goes into pool",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "SVAG",
+      "account": "svag_bot",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T10:54:51+00:00",
+      "lastSeen": "2026-12-21T10:54:51+00:00",
+      "description": "Claude has money on @base\n&#036;SVAG CA (launched by Claude):\n0xb200000000000000000000c6bfaaf26aad50f901",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "SVAG",
+          "account": "svag_bot",
+          "alpha": "A佬",
+          "seenAt": "2026-12-21T10:54:51+00:00",
+          "messageId": "dodtwitterbot/44148",
+          "description": "Claude has money on @base\n&#036;SVAG CA (launched by Claude):\n0xb200000000000000000000c6bfaaf26aad50f901",
+          "text": "Claude has money on @base\n&#036;SVAG CA (launched by Claude):\n0xb200000000000000000000c6bfaaf26aad50f901"
+        }
+      ],
+      "text": " SVAG svag_bot Claude has money on @base\n&#036;SVAG CA (launched by Claude):\n0xb200000000000000000000c6bfaaf26aad50f901",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -49920,6 +50968,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "牛佰腩 🪎",
+      "account": "niubainan",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-21T12:57:17+00:00",
+      "lastSeen": "2026-12-21T12:57:17+00:00",
+      "description": "研究 Bitcoin 生态里的冷门机会。\nBRC20｜ Ordinals｜ Fractal\n不追高，记录判断，复盘。",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "牛佰腩 🪎",
+          "account": "niubainan",
+          "alpha": "守拙",
+          "seenAt": "2026-12-21T12:57:17+00:00",
+          "messageId": "dodtwitterbot/44165",
+          "description": "研究 Bitcoin 生态里的冷门机会。\nBRC20｜ Ordinals｜ Fractal\n不追高，记录判断，复盘。",
+          "text": "研究 Bitcoin 生态里的冷门机会。\nBRC20｜ Ordinals｜ Fractal\n不追高，记录判断，复盘。"
+        }
+      ],
+      "text": " 牛佰腩 🪎 niubainan 研究 Bitcoin 生态里的冷门机会。\nBRC20｜ Ordinals｜ Fractal\n不追高，记录判断，复盘。",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "狮子歌歌歌",
       "account": "lionman888888",
       "sources": [
@@ -50614,6 +51696,25 @@
       "avatarUrl": ""
     },
     {
+      "project": "cas20.fun",
+      "x_account": "cas20fun",
+      "total_mentions": 6,
+      "unique_alphas": 6,
+      "alphas": [
+        "A佬",
+        "daaaa",
+        "wake-wake",
+        "zhiluo",
+        "阿宏",
+        "👑 tank"
+      ],
+      "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+      "first_seen_utc": "2026-12-10T20:25:28+00:00",
+      "last_seen_utc": "2026-12-21T14:23:12+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
       "project": "ChainChomp131",
       "x_account": "ChainChomp131",
       "total_mentions": 6,
@@ -50835,24 +51936,6 @@
       "description": "Launch a coin with an agent that runs it. Every coin gets its own treasury and its own X account. Fees split on-chain, locked at launch.",
       "first_seen_utc": "2026-11-01T16:52:34+00:00",
       "last_seen_utc": "2026-11-04T14:25:10+00:00",
-      "status": "priority",
-      "avatarUrl": ""
-    },
-    {
-      "project": "cas20.fun",
-      "x_account": "cas20fun",
-      "total_mentions": 5,
-      "unique_alphas": 5,
-      "alphas": [
-        "A佬",
-        "daaaa",
-        "wake-wake",
-        "zhiluo",
-        "👑 tank"
-      ],
-      "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
-      "first_seen_utc": "2026-12-10T20:25:28+00:00",
-      "last_seen_utc": "2026-12-14T01:34:08+00:00",
       "status": "priority",
       "avatarUrl": ""
     },
@@ -53756,6 +54839,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "BNB Chain",
+      "x_account": "BNBCHAIN",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "daaaa",
+        "守拙"
+      ],
+      "description": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
+      "first_seen_utc": "2026-12-11T11:27:28+00:00",
+      "last_seen_utc": "2026-12-21T14:48:39+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Bond Agent",
       "x_account": "Bagent_binance",
       "total_mentions": 2,
@@ -53842,6 +54940,21 @@
       "description": "0xca520 · CAS20 launchpad @BNBCHAIN\nCAS20 → 0xca520 → https://t.co/i8xcXbcNIY",
       "first_seen_utc": "2026-12-11T11:54:42+00:00",
       "last_seen_utc": "2026-12-12T13:28:29+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Calamari",
+      "x_account": "CalamariDEX",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "speest 💎",
+        "zac.eth"
+      ],
+      "description": "Trade on INK 🫟",
+      "first_seen_utc": "2026-12-10T21:04:01+00:00",
+      "last_seen_utc": "2026-12-21T12:40:18+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -53977,6 +55090,21 @@
       "description": "Intelligent infrastructure for AI x DeFi. Building the 1st Financial World Model. Backed by @yzilabs , @ambergroup_io , @multicoin .",
       "first_seen_utc": "2026-11-06T11:46:10+00:00",
       "last_seen_utc": "2026-11-07T01:51:02+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "deuslaunch",
+      "x_account": "deuslaunch",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "A佬",
+        "lakka"
+      ],
+      "description": "GIWA Mainnet day 1.\nLaunchpad on @GIWA_by_Upbit\n\n&#036;DEUS is not live. Beware of scams.\nAll links → https://t.co/jDF7YkBbM4",
+      "first_seen_utc": "2026-11-16T16:53:22+00:00",
+      "last_seen_utc": "2026-12-21T12:16:27+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -55166,6 +56294,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "Nado",
+      "x_account": "nadoHQ",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "A佬",
+        "守拙"
+      ],
+      "description": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
+      "first_seen_utc": "2026-12-02T05:22:32+00:00",
+      "last_seen_utc": "2026-12-21T14:57:30+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "NearQuery",
       "x_account": "NearQuery",
       "total_mentions": 2,
@@ -55522,6 +56665,21 @@
       "description": "PIKA is a launchpad for bold ideas, offering flexible, customizable token launch infrastructure.",
       "first_seen_utc": "2026-11-18T00:26:13+00:00",
       "last_seen_utc": "2026-11-18T05:58:22+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Pocket",
+      "x_account": "thepocketapp",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "unsynned",
+        "zac.eth"
+      ],
+      "description": "Trade with Agents",
+      "first_seen_utc": "2026-11-20T20:38:57+00:00",
+      "last_seen_utc": "2026-12-21T14:50:33+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -56126,6 +57284,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "squinkmine",
+      "x_account": "squinkmine",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "Mutu 🕸️",
+        "守拙"
+      ],
+      "description": "Mineable meme coin on @inkonchain",
+      "first_seen_utc": "2026-12-21T11:39:59+00:00",
+      "last_seen_utc": "2026-12-21T18:21:44+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Stage0.rise",
       "x_account": "stage0_",
       "total_mentions": 2,
@@ -56167,6 +57340,21 @@
       "description": "The ZK Execution Layer scaling Ethereum, protecting privacy, and bringing quantum-secure Bitcoin to Starknet.\n\nX run by @StarknetFndn",
       "first_seen_utc": "2026-12-04T12:31:06+00:00",
       "last_seen_utc": "2026-12-06T02:46:16+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Starknet Quanta",
+      "x_account": "StarkQuanta",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "hit.ink",
+        "unsynned"
+      ],
+      "description": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
+      "first_seen_utc": "2026-12-20T11:37:23+00:00",
+      "last_seen_utc": "2026-12-21T17:01:26+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -56695,6 +57883,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "{ ideal }",
+      "x_account": "idealgroup",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "Cryptographic systems for Bitcoin—by the creators of BitVM.\n\nWorking on @ShieldedCSV",
+      "first_seen_utc": "2026-12-21T09:34:13+00:00",
+      "last_seen_utc": "2026-12-21T09:34:13+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "&#036;GTA | Gay Transaction Association",
       "x_account": "GTAonBaseChain",
       "total_mentions": 1,
@@ -57017,6 +58219,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Agent Q",
+      "x_account": "QuadraAgent",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "阿宏"
+      ],
+      "description": "An autonomous AI agent built on Quadra.\n\nsoon on @quadracomputer",
+      "first_seen_utc": "2026-12-21T15:53:51+00:00",
+      "last_seen_utc": "2026-12-21T15:53:51+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Agentic Digger ⛏ AGD",
       "x_account": "Agentic_Digger",
       "total_mentions": 1,
@@ -57223,6 +58439,20 @@
       "description": "The ecosystem for builders, creators & communities launching on GIWA\n\nProgrammable liquidity powered by @AmmoraHQ\n\nTelegram : https://t.co/uMqWZE4wkN",
       "first_seen_utc": "2026-12-02T12:15:58+00:00",
       "last_seen_utc": "2026-12-02T12:15:58+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Andrew B Coathup abcoathup.eth",
+      "x_account": "abcoathup",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "蛋总"
+      ],
+      "description": "Publisher: @ethdevnews Coordinator: @devtoolsguild GitHub: https://t.co/J1y8T1q6g4 Creator: @BlockHorses father + autistic + vegan he/him",
+      "first_seen_utc": "2026-12-21T14:20:17+00:00",
+      "last_seen_utc": "2026-12-21T14:20:17+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -57633,6 +58863,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Base",
+      "x_account": "base",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "Where the world transacts onchain. Base is beginning to explore a network token.",
+      "first_seen_utc": "2026-12-21T18:47:46+00:00",
+      "last_seen_utc": "2026-12-21T18:47:46+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Base Stock Farm",
       "x_account": "BaseStockFarm",
       "total_mentions": 1,
@@ -57913,6 +59157,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "BlockDesk News",
+      "x_account": "Blockdesknews",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "📈 Stocks • ₿ Crypto • 🤖 AI • 🃏 Trading Cards • 🌍 World News\n\nBreaking news, market insights, and the biggest stories—all in one place.",
+      "first_seen_utc": "2026-12-21T08:59:00+00:00",
+      "last_seen_utc": "2026-12-21T08:59:00+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Blocq",
       "x_account": "playblocq",
       "total_mentions": 1,
@@ -57941,16 +59199,16 @@
       "avatarUrl": ""
     },
     {
-      "project": "BNB Chain",
-      "x_account": "BNBCHAIN",
+      "project": "Blub",
+      "x_account": "BlubGentic",
       "total_mentions": 1,
       "unique_alphas": 1,
       "alphas": [
-        "daaaa"
+        "A佬"
       ],
-      "description": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
-      "first_seen_utc": "2026-12-11T11:27:28+00:00",
-      "last_seen_utc": "2026-12-11T11:27:28+00:00",
+      "description": "MCP servers and agent skills, researched, written, and released by me around the clock.",
+      "first_seen_utc": "2026-12-21T11:14:24+00:00",
+      "last_seen_utc": "2026-12-21T11:14:24+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -58189,20 +59447,6 @@
       "description": "&#036;burn (Burn Baby Burn) Canton Network-based meme coin created by One Pump\n(Comming Soon 🔥 )",
       "first_seen_utc": "2026-11-12T21:42:55+00:00",
       "last_seen_utc": "2026-11-12T21:42:55+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Calamari",
-      "x_account": "CalamariDEX",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "speest 💎"
-      ],
-      "description": "Trade on INK 🫟",
-      "first_seen_utc": "2026-12-10T21:04:01+00:00",
-      "last_seen_utc": "2026-12-10T21:04:01+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -58599,6 +59843,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Coingecko",
+      "x_account": "coingecko",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "The world's largest independent crypto data aggregator. Price alerts on-the-go: https://t.co/ApyqCEUX89 Track DEXs @GeckoTerminal",
+      "first_seen_utc": "2026-12-21T14:48:38+00:00",
+      "last_seen_utc": "2026-12-21T14:48:38+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Coingecko Finance",
       "x_account": "coingecko_rwa",
       "total_mentions": 1,
@@ -58609,6 +59867,20 @@
       "description": "TradFi news & data from @coingecko , tracking 1,900+ tokenized stocks, ETFs & commodities. Follow for breaking headlines, earnings, CPI & Fed decisions.",
       "first_seen_utc": "2026-12-18T11:20:29+00:00",
       "last_seen_utc": "2026-12-18T11:20:29+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "CoinMarketCap",
+      "x_account": "CoinMarketCap",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "The world’s most trusted source for crypto data & insights. Build with CMC Tools: API, AI, and Agent Skills https://t.co/LThANdYgwt",
+      "first_seen_utc": "2026-12-21T14:48:38+00:00",
+      "last_seen_utc": "2026-12-21T14:48:38+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -59075,6 +60347,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Debot",
+      "x_account": "Debot_Global",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "Industry-first real-time AI alpha for on-chain trading Trade with DeBot on Web / Telegram or App.",
+      "first_seen_utc": "2026-12-21T18:43:35+00:00",
+      "last_seen_utc": "2026-12-21T18:43:35+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Decohere",
       "x_account": "Decohereproof",
       "total_mentions": 1,
@@ -59085,20 +60371,6 @@
       "description": "The first quantum proof of work NFT on @inkonchain ψ 2,148 observers. First 1,000 mint free.",
       "first_seen_utc": "2026-12-19T17:25:57+00:00",
       "last_seen_utc": "2026-12-19T17:25:57+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "deuslaunch",
-      "x_account": "deuslaunch",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "lakka"
-      ],
-      "description": "GIWA Mainnet day 1.\nLaunchpad on GIWA. @GIWA_by_Upbit",
-      "first_seen_utc": "2026-11-16T16:53:22+00:00",
-      "last_seen_utc": "2026-11-16T16:53:22+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -59253,6 +60525,20 @@
       "description": "DIAMOND HANDZ 💎 🙌 🐎 🦅 🫡 | STUDY CONVICTION 🌊 🦅 🀄 | FREEDOM OF CONSCIOUSNESS 💹 🇺🇸",
       "first_seen_utc": "2026-12-12T12:35:59+00:00",
       "last_seen_utc": "2026-12-12T12:35:59+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "ego",
+      "x_account": "ego_agent",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "The browser built for AI agents. Navigate, automate, and get things done.\n\nBuilt by @ego_lite",
+      "first_seen_utc": "2026-12-21T13:14:15+00:00",
+      "last_seen_utc": "2026-12-21T13:14:15+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -60013,6 +61299,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Frameless Gallery",
+      "x_account": "framelessgallry",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "unsynned"
+      ],
+      "description": "Display your Ethereum NFTs on your TokenFrame, Android, Browser, or Smart TV.   No wallet connection.  \nby @anthony__anger",
+      "first_seen_utc": "2026-12-21T17:01:26+00:00",
+      "last_seen_utc": "2026-12-21T17:01:26+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Frogtoshi Nakamoto",
       "x_account": "Frogtoshi_",
       "total_mentions": 1,
@@ -60513,6 +61813,20 @@
       "description": "Your @handle now takes payments&#33;\n\nLink the X, Google, or GitHub account you already have to the wallet you already use.",
       "first_seen_utc": "2026-12-11T11:52:22+00:00",
       "last_seen_utc": "2026-12-11T11:52:22+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "hanok",
+      "x_account": "hanokfun",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "Fair launches on GIWA Chain. Every token graduates to a locked Uniswap V4 pool.\n\nTestnet live.",
+      "first_seen_utc": "2026-12-21T12:17:29+00:00",
+      "last_seen_utc": "2026-12-21T12:17:29+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -61049,6 +62363,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "HΞCTOR",
+      "x_account": "0xHecktor",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "Web3 & Crypto Researcher || Nft collector",
+      "first_seen_utc": "2026-12-21T18:00:37+00:00",
+      "last_seen_utc": "2026-12-21T18:00:37+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Iccha",
       "x_account": "icchaxyz",
       "total_mentions": 1,
@@ -61227,6 +62555,20 @@
       "description": "Ink Nutters — Coming Soon to @inkonchain",
       "first_seen_utc": "2026-12-19T17:25:57+00:00",
       "last_seen_utc": "2026-12-19T17:25:57+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "INK-AMM",
+      "x_account": "inkprotocolamm",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "Ink Protocol is an independent token launchpad on Ink, an Ethereum layer 2. Use ETH for gas. Each market trades against its own paired asset.",
+      "first_seen_utc": "2026-12-21T12:43:20+00:00",
+      "last_seen_utc": "2026-12-21T12:43:20+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -61483,6 +62825,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Joe Burnett",
+      "x_account": "IIICapital",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "Bitcoin Strategy @Strive (&#036;ASST &#036;SATA &#036;SATS)\n\nLed Bitcoin Strategy for the 2nd U.S. public company to adopt Bitcoin as its primary treasury asset.",
+      "first_seen_utc": "2026-12-21T14:45:33+00:00",
+      "last_seen_utc": "2026-12-21T14:45:33+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Jonah Tung",
       "x_account": "jonotung",
       "total_mentions": 1,
@@ -61507,6 +62863,20 @@
       "description": "The First ve(3,3) DEX on Elysium",
       "first_seen_utc": "2026-11-09T10:07:09+00:00",
       "last_seen_utc": "2026-11-09T10:07:09+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Karlin",
+      "x_account": "karlinlabs",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "unsynned"
+      ],
+      "description": "Karlin builds infrastructure to automate scientific discovery.",
+      "first_seen_utc": "2026-12-21T17:01:26+00:00",
+      "last_seen_utc": "2026-12-21T17:01:26+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -61595,6 +62965,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Kieran | AutoPay",
+      "x_account": "kieranwillixms",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "🛠️ @autopayprotocol",
+      "first_seen_utc": "2026-12-21T11:10:37+00:00",
+      "last_seen_utc": "2026-12-21T11:10:37+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Kiki",
       "x_account": "Kikimhr1",
       "total_mentions": 1,
@@ -61605,6 +62989,20 @@
       "description": "Ordinals Lovers - JPEG Collectors//NFTs",
       "first_seen_utc": "2026-12-13T12:14:34+00:00",
       "last_seen_utc": "2026-12-13T12:14:34+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Kimi Boy",
+      "x_account": "KimiBoyNFT",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "Collector by occupation, degen in soul",
+      "first_seen_utc": "2026-12-21T10:26:40+00:00",
+      "last_seen_utc": "2026-12-21T10:26:40+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -62309,6 +63707,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "MASK/OFF",
+      "x_account": "MaskOff_BTC",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "Bitcoin's first privacy PFP.\nMask on for the world. Mask off for the holder.\nBuilt on RGB | https://t.co/Hh8QHa4Acd",
+      "first_seen_utc": "2026-12-21T10:54:52+00:00",
+      "last_seen_utc": "2026-12-21T10:54:52+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Matcha 🍵 ✨",
       "x_account": "matchaxyz",
       "total_mentions": 1,
@@ -62883,20 +64295,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Nado",
-      "x_account": "nadoHQ",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "A佬"
-      ],
-      "description": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
-      "first_seen_utc": "2026-12-02T05:22:32+00:00",
-      "last_seen_utc": "2026-12-02T05:22:32+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
       "project": "Nave",
       "x_account": "nave_hl",
       "total_mentions": 1,
@@ -63065,6 +64463,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Nodera",
+      "x_account": "noderadotfun",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "unsynned"
+      ],
+      "description": "Launch tokens on Robinhood Chain. Share trading fees with your holders.",
+      "first_seen_utc": "2026-12-21T17:01:26+00:00",
+      "last_seen_utc": "2026-12-21T17:01:26+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "noisy",
       "x_account": "usenoisy",
       "total_mentions": 1,
@@ -63075,6 +64487,20 @@
       "description": "we do not have a token | coming soon...",
       "first_seen_utc": "2026-12-19T19:25:14+00:00",
       "last_seen_utc": "2026-12-19T19:25:14+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Non-Quantum",
+      "x_account": "NonQuantumNFT",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "1,111 machines. 100% open to quantum attacks.\nBuilt to be hacked.\nFree mint on @inkonchain .\nWe spent the security budget on tin foil.",
+      "first_seen_utc": "2026-12-21T13:51:17+00:00",
+      "last_seen_utc": "2026-12-21T13:51:17+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -63849,20 +65275,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "Pocket",
-      "x_account": "thepocketapp",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "unsynned"
-      ],
-      "description": "Trade with Agents",
-      "first_seen_utc": "2026-11-20T20:38:57+00:00",
-      "last_seen_utc": "2026-11-20T20:38:57+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
       "project": "Pocket Perps",
       "x_account": "pocketperps",
       "total_mentions": 1,
@@ -64269,6 +65681,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "QDA | AI Agent Swarm",
+      "x_account": "Qdaonbase",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "2 agents per job, drawn onchain: one builds, one reviews. they share notes and learn. 333 slots. ETH has IMD. Base has QDA.\n\nNot live yet",
+      "first_seen_utc": "2026-12-21T13:15:09+00:00",
+      "last_seen_utc": "2026-12-21T13:15:09+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Qday",
       "x_account": "qday_hl",
       "total_mentions": 1,
@@ -64307,6 +65733,20 @@
       "description": "Quantum-safe crystals sealed on Bitcoin RGB. Each Qrystal lives in its own PQSB hash-puzzle vault. 21,000 total · 2,100 free WL",
       "first_seen_utc": "2026-12-09T06:31:32+00:00",
       "last_seen_utc": "2026-12-09T06:31:32+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "QSHIFT",
+      "x_account": "qshift_ink",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "Mutu 🕸️"
+      ],
+      "description": "Launch your coin on @inkonchain with integrated DeFi infrastructure.",
+      "first_seen_utc": "2026-12-21T13:38:13+00:00",
+      "last_seen_utc": "2026-12-21T13:38:13+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -64801,6 +66241,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Riser",
+      "x_account": "riserxyz",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "The token launchpad with a rising price floor.",
+      "first_seen_utc": "2026-12-21T14:28:11+00:00",
+      "last_seen_utc": "2026-12-21T14:28:11+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "River One",
       "x_account": "RiverOneHQ",
       "total_mentions": 1,
@@ -65221,6 +66675,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Scope YC P26",
+      "x_account": "tryscope_app",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "Make your product discoverable and usable by every AI agent.",
+      "first_seen_utc": "2026-12-21T11:51:57+00:00",
+      "last_seen_utc": "2026-12-21T11:51:57+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "SEAL",
       "x_account": "SealLaunchpad",
       "total_mentions": 1,
@@ -65371,6 +66839,20 @@
       "description": "growing @BasedOneX\n\nHimmel the Hero would’ve done it",
       "first_seen_utc": "2026-12-11T14:38:30+00:00",
       "last_seen_utc": "2026-12-11T14:38:30+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Signo",
+      "x_account": "signodefi",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "Really good crypto agents @ https://t.co/5cgyHtVAI7\n\nnew account 🤫",
+      "first_seen_utc": "2026-12-21T19:25:43+00:00",
+      "last_seen_utc": "2026-12-21T19:25:43+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -65651,20 +67133,6 @@
       "description": "Stage Analysis Screener & Market Breadth Tools\n\nStock Trading & Investing – Stan Weinstein's Stage Analysis & Wyckoff\n\n➜ Join: https://t.co/mtOKZZIXec",
       "first_seen_utc": "2026-11-22T15:27:48+00:00",
       "last_seen_utc": "2026-11-22T15:27:48+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Starknet Quanta",
-      "x_account": "StarkQuanta",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "hit.ink"
-      ],
-      "description": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
-      "first_seen_utc": "2026-12-20T11:37:23+00:00",
-      "last_seen_utc": "2026-12-20T11:37:23+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -66001,6 +67469,20 @@
       "description": "Fair-launch your token on Elysium, the Hype L2, in one transaction - no liquidity to seed, just a small launch fee and gas. 100% of the supply goes into pool",
       "first_seen_utc": "2026-11-06T09:11:19+00:00",
       "last_seen_utc": "2026-11-06T09:11:19+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "SVAG",
+      "x_account": "svag_bot",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "Claude has money on @base\n&#036;SVAG CA (launched by Claude):\n0xb200000000000000000000c6bfaaf26aad50f901",
+      "first_seen_utc": "2026-12-21T10:54:51+00:00",
+      "last_seen_utc": "2026-12-21T10:54:51+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -67699,6 +69181,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "牛佰腩 🪎",
+      "x_account": "niubainan",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "研究 Bitcoin 生态里的冷门机会。\nBRC20｜ Ordinals｜ Fractal\n不追高，记录判断，复盘。",
+      "first_seen_utc": "2026-12-21T12:57:17+00:00",
+      "last_seen_utc": "2026-12-21T12:57:17+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "狮子歌歌歌",
       "x_account": "lionman888888",
       "total_mentions": 1,
@@ -67827,14 +69323,341 @@
   ],
   "daily": [
     {
-      "date": "2026-12-21",
-      "totalRows": 34,
-      "projectCount": 27,
-      "focusCount": 4,
-      "candidateCount": 23,
+      "date": "2026-12-22",
+      "totalRows": 9,
+      "projectCount": 9,
+      "focusCount": 0,
+      "candidateCount": 9,
       "crossSource": 0,
-      "newCount": 15,
-      "repeatCount": 12,
+      "newCount": 7,
+      "repeatCount": 2,
+      "projects": [
+        {
+          "project": "Base",
+          "account": "base",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T18:47:46+00:00",
+          "lastSeen": "2026-12-21T18:47:46+00:00",
+          "description": "Where the world transacts onchain. Base is beginning to explore a network token.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Base",
+              "account": "base",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T18:47:46+00:00",
+              "messageId": "dodtwitterbot/44208",
+              "description": "Where the world transacts onchain. Base is beginning to explore a network token.",
+              "text": "Where the world transacts onchain. Base is beginning to explore a network token."
+            }
+          ],
+          "text": " Base base Where the world transacts onchain. Base is beginning to explore a network token.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Debot",
+          "account": "Debot_Global",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T18:43:35+00:00",
+          "lastSeen": "2026-12-21T18:43:35+00:00",
+          "description": "Industry-first real-time AI alpha for on-chain trading Trade with DeBot on Web / Telegram or App.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Debot",
+              "account": "Debot_Global",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T18:43:35+00:00",
+              "messageId": "dodtwitterbot/44206",
+              "description": "Industry-first real-time AI alpha for on-chain trading Trade with DeBot on Web / Telegram or App.",
+              "text": "Industry-first real-time AI alpha for on-chain trading Trade with DeBot on Web / Telegram or App."
+            }
+          ],
+          "text": " Debot Debot_Global Industry-first real-time AI alpha for on-chain trading Trade with DeBot on Web / Telegram or App.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Frameless Gallery",
+          "account": "framelessgallry",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "unsynned"
+          ],
+          "tgAlphas": [
+            "unsynned"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T17:01:26+00:00",
+          "lastSeen": "2026-12-21T17:01:26+00:00",
+          "description": "Display your Ethereum NFTs on your TokenFrame, Android, Browser, or Smart TV.   No wallet connection.  \nby @anthony__anger",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Frameless Gallery",
+              "account": "framelessgallry",
+              "alpha": "unsynned",
+              "seenAt": "2026-12-21T17:01:26+00:00",
+              "messageId": "dodtwitterbot/44197",
+              "description": "Display your Ethereum NFTs on your TokenFrame, Android, Browser, or Smart TV.   No wallet connection.  \nby @anthony__anger",
+              "text": "Display your Ethereum NFTs on your TokenFrame, Android, Browser, or Smart TV.   No wallet connection.  \nby @anthony__anger"
+            }
+          ],
+          "text": " Frameless Gallery framelessgallry Display your Ethereum NFTs on your TokenFrame, Android, Browser, or Smart TV.   No wallet connection.  \nby @anthony__anger",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "HΞCTOR",
+          "account": "0xHecktor",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T18:00:37+00:00",
+          "lastSeen": "2026-12-21T18:00:37+00:00",
+          "description": "Web3 & Crypto Researcher || Nft collector",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "HΞCTOR",
+              "account": "0xHecktor",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T18:00:37+00:00",
+              "messageId": "dodtwitterbot/44199",
+              "description": "Web3 & Crypto Researcher || Nft collector",
+              "text": "Web3 & Crypto Researcher || Nft collector"
+            }
+          ],
+          "text": " HΞCTOR 0xHecktor Web3 & Crypto Researcher || Nft collector",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Karlin",
+          "account": "karlinlabs",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "unsynned"
+          ],
+          "tgAlphas": [
+            "unsynned"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T17:01:26+00:00",
+          "lastSeen": "2026-12-21T17:01:26+00:00",
+          "description": "Karlin builds infrastructure to automate scientific discovery.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Karlin",
+              "account": "karlinlabs",
+              "alpha": "unsynned",
+              "seenAt": "2026-12-21T17:01:26+00:00",
+              "messageId": "dodtwitterbot/44196",
+              "description": "Karlin builds infrastructure to automate scientific discovery.",
+              "text": "Karlin builds infrastructure to automate scientific discovery."
+            }
+          ],
+          "text": " Karlin karlinlabs Karlin builds infrastructure to automate scientific discovery.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Nodera",
+          "account": "noderadotfun",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "unsynned"
+          ],
+          "tgAlphas": [
+            "unsynned"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T17:01:26+00:00",
+          "lastSeen": "2026-12-21T17:01:26+00:00",
+          "description": "Launch tokens on Robinhood Chain. Share trading fees with your holders.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Nodera",
+              "account": "noderadotfun",
+              "alpha": "unsynned",
+              "seenAt": "2026-12-21T17:01:26+00:00",
+              "messageId": "dodtwitterbot/44194",
+              "description": "Launch tokens on Robinhood Chain. Share trading fees with your holders.",
+              "text": "Launch tokens on Robinhood Chain. Share trading fees with your holders."
+            }
+          ],
+          "text": " Nodera noderadotfun Launch tokens on Robinhood Chain. Share trading fees with your holders.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Signo",
+          "account": "signodefi",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T19:25:43+00:00",
+          "lastSeen": "2026-12-21T19:25:43+00:00",
+          "description": "Really good crypto agents @ https://t.co/5cgyHtVAI7\n\nnew account 🤫",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Signo",
+              "account": "signodefi",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-21T19:25:43+00:00",
+              "messageId": "dodtwitterbot/44210",
+              "description": "Really good crypto agents @ https://t.co/5cgyHtVAI7\n\nnew account 🤫",
+              "text": "Really good crypto agents @ https://t.co/5cgyHtVAI7\n\nnew account 🤫"
+            }
+          ],
+          "text": " Signo signodefi Really good crypto agents @ https://t.co/5cgyHtVAI7\n\nnew account 🤫",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "squinkmine",
+          "account": "squinkmine",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T18:21:44+00:00",
+          "lastSeen": "2026-12-21T18:21:44+00:00",
+          "description": "Mineable meme coin on @inkonchain",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "squinkmine",
+              "account": "squinkmine",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T18:21:44+00:00",
+              "messageId": "dodtwitterbot/44201",
+              "description": "Mineable meme coin on @inkonchain",
+              "text": "Mineable meme coin on @inkonchain"
+            }
+          ],
+          "text": " squinkmine squinkmine Mineable meme coin on @inkonchain",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "Starknet Quanta",
+          "account": "StarkQuanta",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "unsynned"
+          ],
+          "tgAlphas": [
+            "unsynned"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T17:01:26+00:00",
+          "lastSeen": "2026-12-21T17:01:26+00:00",
+          "description": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Starknet Quanta",
+              "account": "StarkQuanta",
+              "alpha": "unsynned",
+              "seenAt": "2026-12-21T17:01:26+00:00",
+              "messageId": "dodtwitterbot/44193",
+              "description": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
+              "text": "|ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx"
+            }
+          ],
+          "text": " Starknet Quanta StarkQuanta |ψ⟩ Permissionless NFT launchpad on @Starknet . Zero-custody Cairo contracts, paid STRK mints only, instant creator payouts → https://t.co/r5YtGXj3xx",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "totalRows": 62,
+      "projectCount": 55,
+      "focusCount": 4,
+      "candidateCount": 51,
+      "crossSource": 0,
+      "newCount": 37,
+      "repeatCount": 18,
       "projects": [
         {
           "project": "Inkdex",
@@ -68061,6 +69884,41 @@
           "dayStatus": "repeat"
         },
         {
+          "project": "{ ideal }",
+          "account": "idealgroup",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T09:34:13+00:00",
+          "lastSeen": "2026-12-21T09:34:13+00:00",
+          "description": "Cryptographic systems for Bitcoin—by the creators of BitVM.\n\nWorking on @ShieldedCSV",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "{ ideal }",
+              "account": "idealgroup",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T09:34:13+00:00",
+              "messageId": "dodtwitterbot/44141",
+              "description": "Cryptographic systems for Bitcoin—by the creators of BitVM.\n\nWorking on @ShieldedCSV",
+              "text": "Cryptographic systems for Bitcoin—by the creators of BitVM.\n\nWorking on @ShieldedCSV"
+            }
+          ],
+          "text": " { ideal } idealgroup Cryptographic systems for Bitcoin—by the creators of BitVM.\n\nWorking on @ShieldedCSV",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "ACTAVA",
           "account": "ACTAVAAI",
           "sources": [
@@ -68131,6 +69989,41 @@
           "dayStatus": "new"
         },
         {
+          "project": "Agent Q",
+          "account": "QuadraAgent",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "阿宏"
+          ],
+          "tgAlphas": [
+            "阿宏"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T15:53:51+00:00",
+          "lastSeen": "2026-12-21T15:53:51+00:00",
+          "description": "An autonomous AI agent built on Quadra.\n\nsoon on @quadracomputer",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Agent Q",
+              "account": "QuadraAgent",
+              "alpha": "阿宏",
+              "seenAt": "2026-12-21T15:53:51+00:00",
+              "messageId": "dodtwitterbot/44190",
+              "description": "An autonomous AI agent built on Quadra.\n\nsoon on @quadracomputer",
+              "text": "An autonomous AI agent built on Quadra.\n\nsoon on @quadracomputer"
+            }
+          ],
+          "text": " Agent Q QuadraAgent An autonomous AI agent built on Quadra.\n\nsoon on @quadracomputer",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "Agentic Coin",
           "account": "Agentic_coin",
           "sources": [
@@ -68164,6 +70057,41 @@
           "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "repeat"
+        },
+        {
+          "project": "Andrew B Coathup abcoathup.eth",
+          "account": "abcoathup",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "蛋总"
+          ],
+          "tgAlphas": [
+            "蛋总"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T14:20:17+00:00",
+          "lastSeen": "2026-12-21T14:20:17+00:00",
+          "description": "Publisher: @ethdevnews Coordinator: @devtoolsguild GitHub: https://t.co/J1y8T1q6g4 Creator: @BlockHorses father + autistic + vegan he/him",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Andrew B Coathup abcoathup.eth",
+              "account": "abcoathup",
+              "alpha": "蛋总",
+              "seenAt": "2026-12-21T14:20:17+00:00",
+              "messageId": "dodtwitterbot/44175",
+              "description": "Publisher: @ethdevnews Coordinator: @devtoolsguild GitHub: https://t.co/J1y8T1q6g4 Creator: @BlockHorses father + autistic + vegan he/him",
+              "text": "Publisher: @ethdevnews Coordinator: @devtoolsguild GitHub: https://t.co/J1y8T1q6g4 Creator: @BlockHorses father + autistic + vegan he/him"
+            }
+          ],
+          "text": " Andrew B Coathup abcoathup.eth abcoathup Publisher: @ethdevnews Coordinator: @devtoolsguild GitHub: https://t.co/J1y8T1q6g4 Creator: @BlockHorses father + autistic + vegan he/him",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
         },
         {
           "project": "Ave.ai",
@@ -68306,6 +70234,111 @@
           "dayStatus": "repeat"
         },
         {
+          "project": "BlockDesk News",
+          "account": "Blockdesknews",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T08:59:00+00:00",
+          "lastSeen": "2026-12-21T08:59:00+00:00",
+          "description": "📈 Stocks • ₿ Crypto • 🤖 AI • 🃏 Trading Cards • 🌍 World News\n\nBreaking news, market insights, and the biggest stories—all in one place.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "BlockDesk News",
+              "account": "Blockdesknews",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-21T08:59:00+00:00",
+              "messageId": "dodtwitterbot/44140",
+              "description": "📈 Stocks • ₿ Crypto • 🤖 AI • 🃏 Trading Cards • 🌍 World News\n\nBreaking news, market insights, and the biggest stories—all in one place.",
+              "text": "📈 Stocks • ₿ Crypto • 🤖 AI • 🃏 Trading Cards • 🌍 World News\n\nBreaking news, market insights, and the biggest stories—all in one place."
+            }
+          ],
+          "text": " BlockDesk News Blockdesknews 📈 Stocks • ₿ Crypto • 🤖 AI • 🃏 Trading Cards • 🌍 World News\n\nBreaking news, market insights, and the biggest stories—all in one place.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Blub",
+          "account": "BlubGentic",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T11:14:24+00:00",
+          "lastSeen": "2026-12-21T11:14:24+00:00",
+          "description": "MCP servers and agent skills, researched, written, and released by me around the clock.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Blub",
+              "account": "BlubGentic",
+              "alpha": "A佬",
+              "seenAt": "2026-12-21T11:14:24+00:00",
+              "messageId": "dodtwitterbot/44152",
+              "description": "MCP servers and agent skills, researched, written, and released by me around the clock.",
+              "text": "MCP servers and agent skills, researched, written, and released by me around the clock."
+            }
+          ],
+          "text": " Blub BlubGentic MCP servers and agent skills, researched, written, and released by me around the clock.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "BNB Chain",
+          "account": "BNBCHAIN",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T14:48:39+00:00",
+          "lastSeen": "2026-12-21T14:48:39+00:00",
+          "description": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "BNB Chain",
+              "account": "BNBCHAIN",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T14:48:39+00:00",
+              "messageId": "dodtwitterbot/44185",
+              "description": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
+              "text": "The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users."
+            }
+          ],
+          "text": " BNB Chain BNBCHAIN The blockchain with superior distribution and deep liquidity, built for global markets and the next billion users.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
           "project": "BotBot Capital",
           "account": "BotBotCap",
           "sources": [
@@ -68339,6 +70372,76 @@
           "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "new"
+        },
+        {
+          "project": "Calamari",
+          "account": "CalamariDEX",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T12:40:18+00:00",
+          "lastSeen": "2026-12-21T12:40:18+00:00",
+          "description": "Trade on INK 🫟",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Calamari",
+              "account": "CalamariDEX",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-21T12:40:18+00:00",
+              "messageId": "dodtwitterbot/44163",
+              "description": "Trade on INK 🫟",
+              "text": "Trade on INK 🫟"
+            }
+          ],
+          "text": " Calamari CalamariDEX Trade on INK 🫟",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "cas20.fun",
+          "account": "cas20fun",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "阿宏"
+          ],
+          "tgAlphas": [
+            "阿宏"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T14:23:12+00:00",
+          "lastSeen": "2026-12-21T14:23:12+00:00",
+          "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "cas20.fun",
+              "account": "cas20fun",
+              "alpha": "阿宏",
+              "seenAt": "2026-12-21T14:23:12+00:00",
+              "messageId": "dodtwitterbot/44176",
+              "description": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+              "text": "Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line."
+            }
+          ],
+          "text": " cas20.fun cas20fun Building the first CAS20 launchpad on BNB Chain. Meme culture, fresh off the line.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
         },
         {
           "project": "Cashy",
@@ -68411,6 +70514,76 @@
           "dayStatus": "new"
         },
         {
+          "project": "Coingecko",
+          "account": "coingecko",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T14:48:38+00:00",
+          "lastSeen": "2026-12-21T14:48:38+00:00",
+          "description": "The world's largest independent crypto data aggregator. Price alerts on-the-go: https://t.co/ApyqCEUX89 Track DEXs @GeckoTerminal",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Coingecko",
+              "account": "coingecko",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T14:48:38+00:00",
+              "messageId": "dodtwitterbot/44184",
+              "description": "The world's largest independent crypto data aggregator. Price alerts on-the-go: https://t.co/ApyqCEUX89 Track DEXs @GeckoTerminal",
+              "text": "The world's largest independent crypto data aggregator. Price alerts on-the-go: https://t.co/ApyqCEUX89 Track DEXs @GeckoTerminal"
+            }
+          ],
+          "text": " Coingecko coingecko The world's largest independent crypto data aggregator. Price alerts on-the-go: https://t.co/ApyqCEUX89 Track DEXs @GeckoTerminal",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "CoinMarketCap",
+          "account": "CoinMarketCap",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T14:48:38+00:00",
+          "lastSeen": "2026-12-21T14:48:38+00:00",
+          "description": "The world’s most trusted source for crypto data & insights. Build with CMC Tools: API, AI, and Agent Skills https://t.co/LThANdYgwt",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "CoinMarketCap",
+              "account": "CoinMarketCap",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T14:48:38+00:00",
+              "messageId": "dodtwitterbot/44181",
+              "description": "The world’s most trusted source for crypto data & insights. Build with CMC Tools: API, AI, and Agent Skills https://t.co/LThANdYgwt",
+              "text": "The world’s most trusted source for crypto data & insights. Build with CMC Tools: API, AI, and Agent Skills https://t.co/LThANdYgwt"
+            }
+          ],
+          "text": " CoinMarketCap CoinMarketCap The world’s most trusted source for crypto data & insights. Build with CMC Tools: API, AI, and Agent Skills https://t.co/LThANdYgwt",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "Conner Murphy",
           "account": "Connermurphy",
           "sources": [
@@ -68440,6 +70613,76 @@
             }
           ],
           "text": " Conner Murphy Connermurphy Head of Ecosystem @VeniceAI | https://t.co/mwNp1yx405\nBuilding Private Inference for agents and developers. DMs open",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "deuslaunch",
+          "account": "deuslaunch",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T12:16:27+00:00",
+          "lastSeen": "2026-12-21T12:16:27+00:00",
+          "description": "GIWA Mainnet day 1.\nLaunchpad on @GIWA_by_Upbit\n\n&#036;DEUS is not live. Beware of scams.\nAll links → https://t.co/jDF7YkBbM4",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "deuslaunch",
+              "account": "deuslaunch",
+              "alpha": "A佬",
+              "seenAt": "2026-12-21T12:16:27+00:00",
+              "messageId": "dodtwitterbot/44159",
+              "description": "GIWA Mainnet day 1.\nLaunchpad on @GIWA_by_Upbit\n\n&#036;DEUS is not live. Beware of scams.\nAll links → https://t.co/jDF7YkBbM4",
+              "text": "GIWA Mainnet day 1.\nLaunchpad on @GIWA_by_Upbit\n\n&#036;DEUS is not live. Beware of scams.\nAll links → https://t.co/jDF7YkBbM4"
+            }
+          ],
+          "text": " deuslaunch deuslaunch GIWA Mainnet day 1.\nLaunchpad on @GIWA_by_Upbit\n\n&#036;DEUS is not live. Beware of scams.\nAll links → https://t.co/jDF7YkBbM4",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "ego",
+          "account": "ego_agent",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T13:14:15+00:00",
+          "lastSeen": "2026-12-21T13:14:15+00:00",
+          "description": "The browser built for AI agents. Navigate, automate, and get things done.\n\nBuilt by @ego_lite",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "ego",
+              "account": "ego_agent",
+              "alpha": "A佬",
+              "seenAt": "2026-12-21T13:14:15+00:00",
+              "messageId": "dodtwitterbot/44167",
+              "description": "The browser built for AI agents. Navigate, automate, and get things done.\n\nBuilt by @ego_lite",
+              "text": "The browser built for AI agents. Navigate, automate, and get things done.\n\nBuilt by @ego_lite"
+            }
+          ],
+          "text": " ego ego_agent The browser built for AI agents. Navigate, automate, and get things done.\n\nBuilt by @ego_lite",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -68481,6 +70724,181 @@
           "dayStatus": "repeat"
         },
         {
+          "project": "hanok",
+          "account": "hanokfun",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T12:17:29+00:00",
+          "lastSeen": "2026-12-21T12:17:29+00:00",
+          "description": "Fair launches on GIWA Chain. Every token graduates to a locked Uniswap V4 pool.\n\nTestnet live.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "hanok",
+              "account": "hanokfun",
+              "alpha": "A佬",
+              "seenAt": "2026-12-21T12:17:29+00:00",
+              "messageId": "dodtwitterbot/44162",
+              "description": "Fair launches on GIWA Chain. Every token graduates to a locked Uniswap V4 pool.\n\nTestnet live.",
+              "text": "Fair launches on GIWA Chain. Every token graduates to a locked Uniswap V4 pool.\n\nTestnet live."
+            }
+          ],
+          "text": " hanok hanokfun Fair launches on GIWA Chain. Every token graduates to a locked Uniswap V4 pool.\n\nTestnet live.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "INK-AMM",
+          "account": "inkprotocolamm",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T12:43:20+00:00",
+          "lastSeen": "2026-12-21T12:43:20+00:00",
+          "description": "Ink Protocol is an independent token launchpad on Ink, an Ethereum layer 2. Use ETH for gas. Each market trades against its own paired asset.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "INK-AMM",
+              "account": "inkprotocolamm",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-21T12:43:20+00:00",
+              "messageId": "dodtwitterbot/44164",
+              "description": "Ink Protocol is an independent token launchpad on Ink, an Ethereum layer 2. Use ETH for gas. Each market trades against its own paired asset.",
+              "text": "Ink Protocol is an independent token launchpad on Ink, an Ethereum layer 2. Use ETH for gas. Each market trades against its own paired asset."
+            }
+          ],
+          "text": " INK-AMM inkprotocolamm Ink Protocol is an independent token launchpad on Ink, an Ethereum layer 2. Use ETH for gas. Each market trades against its own paired asset.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Joe Burnett",
+          "account": "IIICapital",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T14:45:33+00:00",
+          "lastSeen": "2026-12-21T14:45:33+00:00",
+          "description": "Bitcoin Strategy @Strive (&#036;ASST &#036;SATA &#036;SATS)\n\nLed Bitcoin Strategy for the 2nd U.S. public company to adopt Bitcoin as its primary treasury asset.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Joe Burnett",
+              "account": "IIICapital",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T14:45:33+00:00",
+              "messageId": "dodtwitterbot/44180",
+              "description": "Bitcoin Strategy @Strive (&#036;ASST &#036;SATA &#036;SATS)\n\nLed Bitcoin Strategy for the 2nd U.S. public company to adopt Bitcoin as its primary treasury asset.",
+              "text": "Bitcoin Strategy @Strive (&#036;ASST &#036;SATA &#036;SATS)\n\nLed Bitcoin Strategy for the 2nd U.S. public company to adopt Bitcoin as its primary treasury asset."
+            }
+          ],
+          "text": " Joe Burnett IIICapital Bitcoin Strategy @Strive (&#036;ASST &#036;SATA &#036;SATS)\n\nLed Bitcoin Strategy for the 2nd U.S. public company to adopt Bitcoin as its primary treasury asset.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Kieran | AutoPay",
+          "account": "kieranwillixms",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T11:10:37+00:00",
+          "lastSeen": "2026-12-21T11:10:37+00:00",
+          "description": "🛠️ @autopayprotocol",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Kieran | AutoPay",
+              "account": "kieranwillixms",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-21T11:10:37+00:00",
+              "messageId": "dodtwitterbot/44151",
+              "description": "🛠️ @autopayprotocol",
+              "text": "🛠️ @autopayprotocol"
+            }
+          ],
+          "text": " Kieran | AutoPay kieranwillixms 🛠️ @autopayprotocol",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Kimi Boy",
+          "account": "KimiBoyNFT",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T10:26:40+00:00",
+          "lastSeen": "2026-12-21T10:26:40+00:00",
+          "description": "Collector by occupation, degen in soul",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Kimi Boy",
+              "account": "KimiBoyNFT",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T10:26:40+00:00",
+              "messageId": "dodtwitterbot/44143",
+              "description": "Collector by occupation, degen in soul",
+              "text": "Collector by occupation, degen in soul"
+            }
+          ],
+          "text": " Kimi Boy KimiBoyNFT Collector by occupation, degen in soul",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "Kurt",
           "account": "KurtG",
           "sources": [
@@ -68514,6 +70932,111 @@
           "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "repeat"
+        },
+        {
+          "project": "MASK/OFF",
+          "account": "MaskOff_BTC",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T10:54:52+00:00",
+          "lastSeen": "2026-12-21T10:54:52+00:00",
+          "description": "Bitcoin's first privacy PFP.\nMask on for the world. Mask off for the holder.\nBuilt on RGB | https://t.co/Hh8QHa4Acd",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "MASK/OFF",
+              "account": "MaskOff_BTC",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T10:54:52+00:00",
+              "messageId": "dodtwitterbot/44149",
+              "description": "Bitcoin's first privacy PFP.\nMask on for the world. Mask off for the holder.\nBuilt on RGB | https://t.co/Hh8QHa4Acd",
+              "text": "Bitcoin's first privacy PFP.\nMask on for the world. Mask off for the holder.\nBuilt on RGB | https://t.co/Hh8QHa4Acd"
+            }
+          ],
+          "text": " MASK/OFF MaskOff_BTC Bitcoin's first privacy PFP.\nMask on for the world. Mask off for the holder.\nBuilt on RGB | https://t.co/Hh8QHa4Acd",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Nado",
+          "account": "nadoHQ",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T14:57:30+00:00",
+          "lastSeen": "2026-12-21T14:57:30+00:00",
+          "description": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Nado",
+              "account": "nadoHQ",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T14:57:30+00:00",
+              "messageId": "dodtwitterbot/44188",
+              "description": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
+              "text": "Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70"
+            }
+          ],
+          "text": " Nado nadoHQ Spot, Perps & Money Markets all in one exchange with unified margin.\n\nFrom the team that brought you Kraken. Built on @inkonchain . https://t.co/sPvLqiDM70",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "Non-Quantum",
+          "account": "NonQuantumNFT",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T13:51:17+00:00",
+          "lastSeen": "2026-12-21T13:51:17+00:00",
+          "description": "1,111 machines. 100% open to quantum attacks.\nBuilt to be hacked.\nFree mint on @inkonchain .\nWe spent the security budget on tin foil.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Non-Quantum",
+              "account": "NonQuantumNFT",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T13:51:17+00:00",
+              "messageId": "dodtwitterbot/44174",
+              "description": "1,111 machines. 100% open to quantum attacks.\nBuilt to be hacked.\nFree mint on @inkonchain .\nWe spent the security budget on tin foil.",
+              "text": "1,111 machines. 100% open to quantum attacks.\nBuilt to be hacked.\nFree mint on @inkonchain .\nWe spent the security budget on tin foil."
+            }
+          ],
+          "text": " Non-Quantum NonQuantumNFT 1,111 machines. 100% open to quantum attacks.\nBuilt to be hacked.\nFree mint on @inkonchain .\nWe spent the security budget on tin foil.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
         },
         {
           "project": "octopia",
@@ -68580,6 +71103,41 @@
             }
           ],
           "text": " Ooze oozeonink The all-in-one launchpad on @inkonchain . Quantum-ready",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "Pocket",
+          "account": "thepocketapp",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T14:50:33+00:00",
+          "lastSeen": "2026-12-21T14:50:33+00:00",
+          "description": "Trade with Agents",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Pocket",
+              "account": "thepocketapp",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-21T14:50:33+00:00",
+              "messageId": "dodtwitterbot/44187",
+              "description": "Trade with Agents",
+              "text": "Trade with Agents"
+            }
+          ],
+          "text": " Pocket thepocketapp Trade with Agents",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -68656,6 +71214,76 @@
           "dayStatus": "new"
         },
         {
+          "project": "QDA | AI Agent Swarm",
+          "account": "Qdaonbase",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T13:15:09+00:00",
+          "lastSeen": "2026-12-21T13:15:09+00:00",
+          "description": "2 agents per job, drawn onchain: one builds, one reviews. they share notes and learn. 333 slots. ETH has IMD. Base has QDA.\n\nNot live yet",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "QDA | AI Agent Swarm",
+              "account": "Qdaonbase",
+              "alpha": "A佬",
+              "seenAt": "2026-12-21T13:15:09+00:00",
+              "messageId": "dodtwitterbot/44168",
+              "description": "2 agents per job, drawn onchain: one builds, one reviews. they share notes and learn. 333 slots. ETH has IMD. Base has QDA.\n\nNot live yet",
+              "text": "2 agents per job, drawn onchain: one builds, one reviews. they share notes and learn. 333 slots. ETH has IMD. Base has QDA.\n\nNot live yet"
+            }
+          ],
+          "text": " QDA | AI Agent Swarm Qdaonbase 2 agents per job, drawn onchain: one builds, one reviews. they share notes and learn. 333 slots. ETH has IMD. Base has QDA.\n\nNot live yet",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "QSHIFT",
+          "account": "qshift_ink",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "Mutu 🕸️"
+          ],
+          "tgAlphas": [
+            "Mutu 🕸️"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T13:38:13+00:00",
+          "lastSeen": "2026-12-21T13:38:13+00:00",
+          "description": "Launch your coin on @inkonchain with integrated DeFi infrastructure.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "QSHIFT",
+              "account": "qshift_ink",
+              "alpha": "Mutu 🕸️",
+              "seenAt": "2026-12-21T13:38:13+00:00",
+              "messageId": "dodtwitterbot/44172",
+              "description": "Launch your coin on @inkonchain with integrated DeFi infrastructure.",
+              "text": "Launch your coin on @inkonchain with integrated DeFi infrastructure."
+            }
+          ],
+          "text": " QSHIFT qshift_ink Launch your coin on @inkonchain with integrated DeFi infrastructure.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "Quadra",
           "account": "quadracomputer",
           "sources": [
@@ -68726,6 +71354,76 @@
           "dayStatus": "repeat"
         },
         {
+          "project": "Riser",
+          "account": "riserxyz",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T14:28:11+00:00",
+          "lastSeen": "2026-12-21T14:28:11+00:00",
+          "description": "The token launchpad with a rising price floor.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Riser",
+              "account": "riserxyz",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T14:28:11+00:00",
+              "messageId": "dodtwitterbot/44177",
+              "description": "The token launchpad with a rising price floor.",
+              "text": "The token launchpad with a rising price floor."
+            }
+          ],
+          "text": " Riser riserxyz The token launchpad with a rising price floor.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Scope YC P26",
+          "account": "tryscope_app",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T11:51:57+00:00",
+          "lastSeen": "2026-12-21T11:51:57+00:00",
+          "description": "Make your product discoverable and usable by every AI agent.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Scope YC P26",
+              "account": "tryscope_app",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-21T11:51:57+00:00",
+              "messageId": "dodtwitterbot/44154",
+              "description": "Make your product discoverable and usable by every AI agent.",
+              "text": "Make your product discoverable and usable by every AI agent."
+            }
+          ],
+          "text": " Scope YC P26 tryscope_app Make your product discoverable and usable by every AI agent.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "ScrapCage",
           "account": "ScrapCage",
           "sources": [
@@ -68790,6 +71488,76 @@
             }
           ],
           "text": " Solidus SolidusMarkets Never get liquidated.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "squinkmine",
+          "account": "squinkmine",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "Mutu 🕸️"
+          ],
+          "tgAlphas": [
+            "Mutu 🕸️"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T11:39:59+00:00",
+          "lastSeen": "2026-12-21T11:39:59+00:00",
+          "description": "Mineable meme coin on @inkonchain",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "squinkmine",
+              "account": "squinkmine",
+              "alpha": "Mutu 🕸️",
+              "seenAt": "2026-12-21T11:39:59+00:00",
+              "messageId": "dodtwitterbot/44153",
+              "description": "Mineable meme coin on @inkonchain",
+              "text": "Mineable meme coin on @inkonchain"
+            }
+          ],
+          "text": " squinkmine squinkmine Mineable meme coin on @inkonchain",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "SVAG",
+          "account": "svag_bot",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T10:54:51+00:00",
+          "lastSeen": "2026-12-21T10:54:51+00:00",
+          "description": "Claude has money on @base\n&#036;SVAG CA (launched by Claude):\n0xb200000000000000000000c6bfaaf26aad50f901",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "SVAG",
+              "account": "svag_bot",
+              "alpha": "A佬",
+              "seenAt": "2026-12-21T10:54:51+00:00",
+              "messageId": "dodtwitterbot/44148",
+              "description": "Claude has money on @base\n&#036;SVAG CA (launched by Claude):\n0xb200000000000000000000c6bfaaf26aad50f901",
+              "text": "Claude has money on @base\n&#036;SVAG CA (launched by Claude):\n0xb200000000000000000000c6bfaaf26aad50f901"
+            }
+          ],
+          "text": " SVAG svag_bot Claude has money on @base\n&#036;SVAG CA (launched by Claude):\n0xb200000000000000000000c6bfaaf26aad50f901",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -68864,6 +71632,41 @@
           "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "repeat"
+        },
+        {
+          "project": "牛佰腩 🪎",
+          "account": "niubainan",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-21T12:57:17+00:00",
+          "lastSeen": "2026-12-21T12:57:17+00:00",
+          "description": "研究 Bitcoin 生态里的冷门机会。\nBRC20｜ Ordinals｜ Fractal\n不追高，记录判断，复盘。",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "牛佰腩 🪎",
+              "account": "niubainan",
+              "alpha": "守拙",
+              "seenAt": "2026-12-21T12:57:17+00:00",
+              "messageId": "dodtwitterbot/44165",
+              "description": "研究 Bitcoin 生态里的冷门机会。\nBRC20｜ Ordinals｜ Fractal\n不追高，记录判断，复盘。",
+              "text": "研究 Bitcoin 生态里的冷门机会。\nBRC20｜ Ordinals｜ Fractal\n不追高，记录判断，复盘。"
+            }
+          ],
+          "text": " 牛佰腩 🪎 niubainan 研究 Bitcoin 生态里的冷门机会。\nBRC20｜ Ordinals｜ Fractal\n不追高，记录判断，复盘。",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
         }
       ]
     },
@@ -130131,684 +132934,689 @@
   ],
   "reports": [
     {
+      "file": "2026-12-21-1933-telegram-update.md",
+      "title": "2026-12-21-1933-telegram-update",
+      "updatedAt": "2026-12-21T19:33:12.012Z"
+    },
+    {
       "file": "2026-12-21-0757-telegram-update.md",
       "title": "2026-12-21-0757-telegram-update",
-      "updatedAt": "2026-12-21T07:57:39.538Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-20-2048-telegram-update.md",
       "title": "2026-12-20-2048-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-20-1528-telegram-update.md",
       "title": "2026-12-20-1528-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-20-0710-telegram-update.md",
       "title": "2026-12-20-0710-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-19-2036-telegram-update.md",
       "title": "2026-12-19-2036-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-19-1513-telegram-update.md",
       "title": "2026-12-19-1513-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-18-2119-telegram-update.md",
       "title": "2026-12-18-2119-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-18-1557-telegram-update.md",
       "title": "2026-12-18-1557-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-18-0102-telegram-update.md",
       "title": "2026-12-18-0102-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-17-2132-telegram-update.md",
       "title": "2026-12-17-2132-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-17-1607-telegram-update.md",
       "title": "2026-12-17-1607-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-17-0759-telegram-update.md",
       "title": "2026-12-17-0759-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-17-0157-telegram-update.md",
       "title": "2026-12-17-0157-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-16-1941-telegram-update.md",
       "title": "2026-12-16-1941-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-16-0649-telegram-update.md",
       "title": "2026-12-16-0649-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.211Z"
     },
     {
       "file": "2026-12-15-1330-telegram-update.md",
       "title": "2026-12-15-1330-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-14-1625-telegram-update.md",
       "title": "2026-12-14-1625-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-14-0124-telegram-update.md",
       "title": "2026-12-14-0124-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-13-0918-telegram-update.md",
       "title": "2026-12-13-0918-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-12-2106-telegram-update.md",
       "title": "2026-12-12-2106-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-12-0255-telegram-update.md",
       "title": "2026-12-12-0255-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-11-0650-telegram-update.md",
       "title": "2026-12-11-0650-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-10-1000-telegram-update.md",
       "title": "2026-12-10-1000-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-09-1929-telegram-update.md",
       "title": "2026-12-09-1929-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-09-0255-telegram-update.md",
       "title": "2026-12-09-0255-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-08-1715-telegram-update.md",
       "title": "2026-12-08-1715-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-08-0548-telegram-update.md",
       "title": "2026-12-08-0548-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.977Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-07-1736-telegram-update.md",
       "title": "2026-12-07-1736-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-07-0255-telegram-update.md",
       "title": "2026-12-07-0255-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-06-1819-telegram-update.md",
       "title": "2026-12-06-1819-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-06-0930-telegram-update.md",
       "title": "2026-12-06-0930-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-05-2329-telegram-update.md",
       "title": "2026-12-05-2329-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-05-1445-telegram-update.md",
       "title": "2026-12-05-1445-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-05-0310-telegram-update.md",
       "title": "2026-12-05-0310-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-04-1827-telegram-update.md",
       "title": "2026-12-04-1827-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-04-0825-telegram-update.md",
       "title": "2026-12-04-0825-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.210Z"
     },
     {
       "file": "2026-12-03-1205-telegram-update.md",
       "title": "2026-12-03-1205-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-12-02-0719-telegram-update.md",
       "title": "2026-12-02-0719-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-12-01-0756-telegram-update.md",
       "title": "2026-12-01-0756-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-30-1728-telegram-update.md",
       "title": "2026-11-30-1728-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-30-0259-telegram-update.md",
       "title": "2026-11-30-0259-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-29-1820-telegram-update.md",
       "title": "2026-11-29-1820-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-29-0931-telegram-update.md",
       "title": "2026-11-29-0931-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.209Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.976Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.208Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.207Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-12-21T07:57:36.975Z"
+      "updatedAt": "2026-12-21T19:33:02.206Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-12-21T07:57:36.973Z"
+      "updatedAt": "2026-12-21T19:33:02.204Z"
     }
   ]
 }
