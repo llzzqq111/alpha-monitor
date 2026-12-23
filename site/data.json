@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-22T20:03:30.972Z",
+  "generatedAt": "2026-12-23T01:48:58.936Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 44367,
-    "lastMessageAt": "2026-12-22T19:57:26+00:00",
-    "lastCheckedAt": "2026-12-22T20:03:30.483Z",
-    "previousMessageId": 44284,
-    "pagesRead": 5,
-    "messagesRead": 83,
-    "newProjectRecords": 34,
+    "lastMessageId": 44397,
+    "lastMessageAt": "2026-12-23T01:47:20+00:00",
+    "lastCheckedAt": "2026-12-23T01:48:58.644Z",
+    "previousMessageId": 44367,
+    "pagesRead": 2,
+    "messagesRead": 30,
+    "newProjectRecords": 10,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 2086,
+    "telegramRows": 2096,
     "xRows": 0,
-    "projects": 1270,
+    "projects": 1277,
     "crossSource": 0
   },
   "projects": [
@@ -2834,6 +2834,100 @@
       "avatarUrl": ""
     },
     {
+      "project": "ScrapCage",
+      "account": "ScrapCage",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "Mutu 🕸️",
+        "hit.ink",
+        "lakka",
+        "speest 💎",
+        "zac.eth",
+        "守拙"
+      ],
+      "tgAlphas": [
+        "Mutu 🕸️",
+        "hit.ink",
+        "lakka",
+        "speest 💎",
+        "zac.eth",
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 6,
+      "firstSeen": "2026-12-17T15:59:53+00:00",
+      "lastSeen": "2026-12-22T22:32:22+00:00",
+      "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "ScrapCage",
+          "account": "ScrapCage",
+          "alpha": "lakka",
+          "seenAt": "2026-12-17T15:59:53+00:00",
+          "messageId": "dodtwitterbot/43831",
+          "description": "what app is this? @inkonchain",
+          "text": "what app is this? @inkonchain"
+        },
+        {
+          "source": "TG",
+          "project": "ScrapCage",
+          "account": "ScrapCage",
+          "alpha": "hit.ink",
+          "seenAt": "2026-12-19T19:26:14+00:00",
+          "messageId": "dodtwitterbot/43973",
+          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
+        },
+        {
+          "source": "TG",
+          "project": "ScrapCage",
+          "account": "ScrapCage",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-20T01:54:02+00:00",
+          "messageId": "dodtwitterbot/43977",
+          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
+        },
+        {
+          "source": "TG",
+          "project": "ScrapCage",
+          "account": "ScrapCage",
+          "alpha": "守拙",
+          "seenAt": "2026-12-20T12:22:58+00:00",
+          "messageId": "dodtwitterbot/44024",
+          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
+        },
+        {
+          "source": "TG",
+          "project": "ScrapCage",
+          "account": "ScrapCage",
+          "alpha": "Mutu 🕸️",
+          "seenAt": "2026-12-21T07:40:44+00:00",
+          "messageId": "dodtwitterbot/44139",
+          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
+        },
+        {
+          "source": "TG",
+          "project": "ScrapCage",
+          "account": "ScrapCage",
+          "alpha": "speest 💎",
+          "seenAt": "2026-12-22T22:32:22+00:00",
+          "messageId": "dodtwitterbot/44378",
+          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
+        }
+      ],
+      "text": " ScrapCage ScrapCage what app is this? @inkonchain ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams. ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams. ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams. ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams. ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+      "score": 12,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "uGAME",
       "account": "unigamev4",
       "sources": [
@@ -4252,88 +4346,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "ScrapCage",
-      "account": "ScrapCage",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "Mutu 🕸️",
-        "hit.ink",
-        "lakka",
-        "zac.eth",
-        "守拙"
-      ],
-      "tgAlphas": [
-        "Mutu 🕸️",
-        "hit.ink",
-        "lakka",
-        "zac.eth",
-        "守拙"
-      ],
-      "xAlphas": [],
-      "mentions": 5,
-      "firstSeen": "2026-12-17T15:59:53+00:00",
-      "lastSeen": "2026-12-21T07:40:44+00:00",
-      "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "ScrapCage",
-          "account": "ScrapCage",
-          "alpha": "lakka",
-          "seenAt": "2026-12-17T15:59:53+00:00",
-          "messageId": "dodtwitterbot/43831",
-          "description": "what app is this? @inkonchain",
-          "text": "what app is this? @inkonchain"
-        },
-        {
-          "source": "TG",
-          "project": "ScrapCage",
-          "account": "ScrapCage",
-          "alpha": "hit.ink",
-          "seenAt": "2026-12-19T19:26:14+00:00",
-          "messageId": "dodtwitterbot/43973",
-          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
-        },
-        {
-          "source": "TG",
-          "project": "ScrapCage",
-          "account": "ScrapCage",
-          "alpha": "zac.eth",
-          "seenAt": "2026-12-20T01:54:02+00:00",
-          "messageId": "dodtwitterbot/43977",
-          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
-        },
-        {
-          "source": "TG",
-          "project": "ScrapCage",
-          "account": "ScrapCage",
-          "alpha": "守拙",
-          "seenAt": "2026-12-20T12:22:58+00:00",
-          "messageId": "dodtwitterbot/44024",
-          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
-        },
-        {
-          "source": "TG",
-          "project": "ScrapCage",
-          "account": "ScrapCage",
-          "alpha": "Mutu 🕸️",
-          "seenAt": "2026-12-21T07:40:44+00:00",
-          "messageId": "dodtwitterbot/44139",
-          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-          "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
-        }
-      ],
-      "text": " ScrapCage ScrapCage what app is this? @inkonchain ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams. ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams. ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams. ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-      "score": 10,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
       "project": "Sendors",
       "account": "Sendorsfun",
       "sources": [
@@ -4891,6 +4903,76 @@
         }
       ],
       "text": " Agora agora_elysium First launchpad aggregator on Elysium Agora agora_elysium First launchpad aggregator on Elysium Agora agora_elysium First launchpad aggregator on Elysium Agora agora_elysium First launchpad aggregator on Elysium",
+      "score": 8,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "AI INSCRIPTIONS",
+      "account": "AIRC_20",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "Skrchen666(钻石手伤心版 绝对纸手之人）",
+        "wake-wake",
+        "zhiluo",
+        "守拙"
+      ],
+      "tgAlphas": [
+        "Skrchen666(钻石手伤心版 绝对纸手之人）",
+        "wake-wake",
+        "zhiluo",
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 4,
+      "firstSeen": "2026-12-22T15:34:44+00:00",
+      "lastSeen": "2026-12-23T01:39:02+00:00",
+      "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "AI INSCRIPTIONS",
+          "account": "AIRC_20",
+          "alpha": "Skrchen666(钻石手伤心版 绝对纸手之人）",
+          "seenAt": "2026-12-22T15:34:44+00:00",
+          "messageId": "dodtwitterbot/44323",
+          "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+          "text": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits."
+        },
+        {
+          "source": "TG",
+          "project": "AI INSCRIPTIONS",
+          "account": "AIRC_20",
+          "alpha": "守拙",
+          "seenAt": "2026-12-22T15:44:09+00:00",
+          "messageId": "dodtwitterbot/44324",
+          "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+          "text": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits."
+        },
+        {
+          "source": "TG",
+          "project": "AI INSCRIPTIONS",
+          "account": "AIRC_20",
+          "alpha": "zhiluo",
+          "seenAt": "2026-12-22T17:28:15+00:00",
+          "messageId": "dodtwitterbot/44351",
+          "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+          "text": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits."
+        },
+        {
+          "source": "TG",
+          "project": "AI INSCRIPTIONS",
+          "account": "AIRC_20",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-23T01:39:02+00:00",
+          "messageId": "dodtwitterbot/44393",
+          "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+          "text": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits."
+        }
+      ],
+      "text": " AI INSCRIPTIONS AIRC_20 inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits. AI INSCRIPTIONS AIRC_20 inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits. AI INSCRIPTIONS AIRC_20 inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits. AI INSCRIPTIONS AIRC_20 inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
       "score": 8,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -7759,64 +7841,6 @@
         }
       ],
       "text": " Agentic Pad agenticsolfun The first Binance Agentic Launchpad on Solana Agentic Pad agenticsolfun The first Binance Agentic Launchpad on Solana Agentic Pad agenticsolfun The first Binance Agentic Launchpad on Solana",
-      "score": 6,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
-      "project": "AI INSCRIPTIONS",
-      "account": "AIRC_20",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "Skrchen666(钻石手伤心版 绝对纸手之人）",
-        "zhiluo",
-        "守拙"
-      ],
-      "tgAlphas": [
-        "Skrchen666(钻石手伤心版 绝对纸手之人）",
-        "zhiluo",
-        "守拙"
-      ],
-      "xAlphas": [],
-      "mentions": 3,
-      "firstSeen": "2026-12-22T15:34:44+00:00",
-      "lastSeen": "2026-12-22T17:28:15+00:00",
-      "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "AI INSCRIPTIONS",
-          "account": "AIRC_20",
-          "alpha": "Skrchen666(钻石手伤心版 绝对纸手之人）",
-          "seenAt": "2026-12-22T15:34:44+00:00",
-          "messageId": "dodtwitterbot/44323",
-          "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
-          "text": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits."
-        },
-        {
-          "source": "TG",
-          "project": "AI INSCRIPTIONS",
-          "account": "AIRC_20",
-          "alpha": "守拙",
-          "seenAt": "2026-12-22T15:44:09+00:00",
-          "messageId": "dodtwitterbot/44324",
-          "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
-          "text": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits."
-        },
-        {
-          "source": "TG",
-          "project": "AI INSCRIPTIONS",
-          "account": "AIRC_20",
-          "alpha": "zhiluo",
-          "seenAt": "2026-12-22T17:28:15+00:00",
-          "messageId": "dodtwitterbot/44351",
-          "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
-          "text": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits."
-        }
-      ],
-      "text": " AI INSCRIPTIONS AIRC_20 inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits. AI INSCRIPTIONS AIRC_20 inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits. AI INSCRIPTIONS AIRC_20 inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
       "score": 6,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -15619,6 +15643,52 @@
         }
       ],
       "text": " Corla 🤖 Corla_5555 一个全新的mint发射平台\n官方Tg问题处理 https://t.co/l6KtGftnWa Corla 🤖 Corla_5555 一个全新的mint发射平台\n官方Tg问题处理 https://t.co/l6KtGftnWa",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Cracker Bot",
+      "account": "crackerXbot",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬",
+        "hit.ink"
+      ],
+      "tgAlphas": [
+        "A佬",
+        "hit.ink"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-11-02T10:07:40+00:00",
+      "lastSeen": "2026-12-22T23:08:28+00:00",
+      "description": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Cracker Bot",
+          "account": "crackerXbot",
+          "alpha": "A佬",
+          "seenAt": "2026-11-02T10:07:40+00:00",
+          "messageId": "dodtwitterbot/39164",
+          "description": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
+          "text": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood"
+        },
+        {
+          "source": "TG",
+          "project": "Cracker Bot",
+          "account": "crackerXbot",
+          "alpha": "hit.ink",
+          "seenAt": "2026-12-22T23:08:28+00:00",
+          "messageId": "dodtwitterbot/44384",
+          "description": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
+          "text": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood"
+        }
+      ],
+      "text": " Cracker Bot crackerXbot Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood Cracker Bot crackerXbot Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -24772,6 +24842,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "AaronJ | Free Mint Hunter",
+      "account": "aaron_jiang",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "八九"
+      ],
+      "tgAlphas": [
+        "八九"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-22T23:54:17+00:00",
+      "lastSeen": "2026-12-22T23:54:17+00:00",
+      "description": "NFT + 撸空投 | ETH / BTC / L2 多链交互\n免费 mint、测试网、链上任务实测，只发真实结果\nMeebits alpha 创始人 · Ordinals/RGB\n合作私信",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "AaronJ | Free Mint Hunter",
+          "account": "aaron_jiang",
+          "alpha": "八九",
+          "seenAt": "2026-12-22T23:54:17+00:00",
+          "messageId": "dodtwitterbot/44388",
+          "description": "NFT + 撸空投 | ETH / BTC / L2 多链交互\n免费 mint、测试网、链上任务实测，只发真实结果\nMeebits alpha 创始人 · Ordinals/RGB\n合作私信",
+          "text": "NFT + 撸空投 | ETH / BTC / L2 多链交互\n免费 mint、测试网、链上任务实测，只发真实结果\nMeebits alpha 创始人 · Ordinals/RGB\n合作私信"
+        }
+      ],
+      "text": " AaronJ | Free Mint Hunter aaron_jiang NFT + 撸空投 | ETH / BTC / L2 多链交互\n免费 mint、测试网、链上任务实测，只发真实结果\nMeebits alpha 创始人 · Ordinals/RGB\n合作私信",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Abby 🍓",
       "account": "abbyzyz",
       "sources": [
@@ -28478,6 +28582,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "CARBONZERO",
+      "account": "CarbonZeroCorp",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "lakka"
+      ],
+      "tgAlphas": [
+        "lakka"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-22T21:11:54+00:00",
+      "lastSeen": "2026-12-22T21:11:54+00:00",
+      "description": "CARBONZERO is the issuer of RIZE, the utility and governance token powering the RIZE ecosystem.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "CARBONZERO",
+          "account": "CarbonZeroCorp",
+          "alpha": "lakka",
+          "seenAt": "2026-12-22T21:11:54+00:00",
+          "messageId": "dodtwitterbot/44372",
+          "description": "CARBONZERO is the issuer of RIZE, the utility and governance token powering the RIZE ecosystem.",
+          "text": "CARBONZERO is the issuer of RIZE, the utility and governance token powering the RIZE ecosystem."
+        }
+      ],
+      "text": " CARBONZERO CarbonZeroCorp CARBONZERO is the issuer of RIZE, the utility and governance token powering the RIZE ecosystem.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "CardChase",
       "account": "CardChaseFun",
       "sources": [
@@ -29867,40 +30005,6 @@
         }
       ],
       "text": " CPS/Chian Punk Strategy NFTpunkstrategy Chain Punk Strategy 是部署于 BNB Smart Chain（Flap V3）的新一代双引擎策略协议，深度将 OpenSea × BNB Chain 官方机械雕塑藏品 ，融为一套 100% 税收归属社区飞轮、零抽成 的全链上闭环系统。",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Cracker Bot",
-      "account": "crackerXbot",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "A佬"
-      ],
-      "tgAlphas": [
-        "A佬"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-11-02T10:07:40+00:00",
-      "lastSeen": "2026-11-02T10:07:40+00:00",
-      "description": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Cracker Bot",
-          "account": "crackerXbot",
-          "alpha": "A佬",
-          "seenAt": "2026-11-02T10:07:40+00:00",
-          "messageId": "dodtwitterbot/39164",
-          "description": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
-          "text": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood"
-        }
-      ],
-      "text": " Cracker Bot crackerXbot Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -36060,6 +36164,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Ink Hub 🫟",
+      "account": "InkHubHQ_",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "speest 💎"
+      ],
+      "tgAlphas": [
+        "speest 💎"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-22T22:36:28+00:00",
+      "lastSeen": "2026-12-22T22:36:28+00:00",
+      "description": "Follow us to stay updated with @inkonchain . Daily news, insights, alphas, memes & vibes",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Ink Hub 🫟",
+          "account": "InkHubHQ_",
+          "alpha": "speest 💎",
+          "seenAt": "2026-12-22T22:36:28+00:00",
+          "messageId": "dodtwitterbot/44379",
+          "description": "Follow us to stay updated with @inkonchain . Daily news, insights, alphas, memes & vibes",
+          "text": "Follow us to stay updated with @inkonchain . Daily news, insights, alphas, memes & vibes"
+        }
+      ],
+      "text": " Ink Hub 🫟 InkHubHQ_ Follow us to stay updated with @inkonchain . Daily news, insights, alphas, memes & vibes",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Ink Nutters",
       "account": "InkNutters",
       "sources": [
@@ -36842,6 +36980,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "K Y R O",
+      "account": "pure_Xsoul",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-22T21:00:30+00:00",
+      "lastSeen": "2026-12-22T21:00:30+00:00",
+      "description": "building from 🇮🇳 • finance • crypto • ai • NFTs • nfa + dyor",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "K Y R O",
+          "account": "pure_Xsoul",
+          "alpha": "守拙",
+          "seenAt": "2026-12-22T21:00:30+00:00",
+          "messageId": "dodtwitterbot/44371",
+          "description": "building from 🇮🇳 • finance • crypto • ai • NFTs • nfa + dyor",
+          "text": "building from 🇮🇳 • finance • crypto • ai • NFTs • nfa + dyor"
+        }
+      ],
+      "text": " K Y R O pure_Xsoul building from 🇮🇳 • finance • crypto • ai • NFTs • nfa + dyor",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Kairos",
       "account": "Kairos_ve33",
       "sources": [
@@ -37415,6 +37587,40 @@
         }
       ],
       "text": " Kurtosis Labs KurtosisLabs Systematic fixed-income infrastructure for institutions, on-chain. Backed by @superteamsg",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "KXLAD3",
+      "account": "kxlad3",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-22T22:10:08+00:00",
+      "lastSeen": "2026-12-22T22:10:08+00:00",
+      "description": "• Product Manager,\n• Solar/PV Consultant,\n• Web3 enthusiast,\n• Gamer,\n• Spaces Enjooyor,\n• @econstellation_ CC",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "KXLAD3",
+          "account": "kxlad3",
+          "alpha": "守拙",
+          "seenAt": "2026-12-22T22:10:08+00:00",
+          "messageId": "dodtwitterbot/44376",
+          "description": "• Product Manager,\n• Solar/PV Consultant,\n• Web3 enthusiast,\n• Gamer,\n• Spaces Enjooyor,\n• @econstellation_ CC",
+          "text": "• Product Manager,\n• Solar/PV Consultant,\n• Web3 enthusiast,\n• Gamer,\n• Spaces Enjooyor,\n• @econstellation_ CC"
+        }
+      ],
+      "text": " KXLAD3 kxlad3 • Product Manager,\n• Solar/PV Consultant,\n• Web3 enthusiast,\n• Gamer,\n• Spaces Enjooyor,\n• @econstellation_ CC",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -41155,6 +41361,40 @@
         }
       ],
       "text": " Oath Pad LaunchonOath The launchpad that pays the ones who never sell. Hold through the curve, split its fee pot at graduation.\n\nD6bi67sum7vPk7Pe76u4eHWHWoHznBVRtaanu1o5wkKA",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Octavia",
+      "account": "OctaviaOnInk",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "speest 💎"
+      ],
+      "tgAlphas": [
+        "speest 💎"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-23T00:51:47+00:00",
+      "lastSeen": "2026-12-23T00:51:47+00:00",
+      "description": "Coming soon.\nMarketplace built on @inkonchain | No Token Yet.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Octavia",
+          "account": "OctaviaOnInk",
+          "alpha": "speest 💎",
+          "seenAt": "2026-12-23T00:51:47+00:00",
+          "messageId": "dodtwitterbot/44389",
+          "description": "Coming soon.\nMarketplace built on @inkonchain | No Token Yet.",
+          "text": "Coming soon.\nMarketplace built on @inkonchain | No Token Yet."
+        }
+      ],
+      "text": " Octavia OctaviaOnInk Coming soon.\nMarketplace built on @inkonchain | No Token Yet.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -52516,6 +52756,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "恶霸 🔶 BNB 哈基米版",
+      "account": "shangshuss",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "守拙"
+      ],
+      "tgAlphas": [
+        "守拙"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-22T20:13:57+00:00",
+      "lastSeen": "2026-12-22T20:13:57+00:00",
+      "description": "AI｜web3｜撸毛｜土狗｜链游｜Agent生态\n遇事不决可问ai，ai不语即是token没了\n大鹏一日同风起，扶摇直上九万里\nConviction wins long term, drops don’t phase me.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "恶霸 🔶 BNB 哈基米版",
+          "account": "shangshuss",
+          "alpha": "守拙",
+          "seenAt": "2026-12-22T20:13:57+00:00",
+          "messageId": "dodtwitterbot/44368",
+          "description": "AI｜web3｜撸毛｜土狗｜链游｜Agent生态\n遇事不决可问ai，ai不语即是token没了\n大鹏一日同风起，扶摇直上九万里\nConviction wins long term, drops don’t phase me.",
+          "text": "AI｜web3｜撸毛｜土狗｜链游｜Agent生态\n遇事不决可问ai，ai不语即是token没了\n大鹏一日同风起，扶摇直上九万里\nConviction wins long term, drops don’t phase me."
+        }
+      ],
+      "text": " 恶霸 🔶 BNB 哈基米版 shangshuss AI｜web3｜撸毛｜土狗｜链游｜Agent生态\n遇事不决可问ai，ai不语即是token没了\n大鹏一日同风起，扶摇直上九万里\nConviction wins long term, drops don’t phase me.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "折耳根",
       "account": "chaoJia123",
       "sources": [
@@ -53532,6 +53806,25 @@
       "avatarUrl": ""
     },
     {
+      "project": "ScrapCage",
+      "x_account": "ScrapCage",
+      "total_mentions": 6,
+      "unique_alphas": 6,
+      "alphas": [
+        "Mutu 🕸️",
+        "hit.ink",
+        "lakka",
+        "speest 💎",
+        "zac.eth",
+        "守拙"
+      ],
+      "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+      "first_seen_utc": "2026-12-17T15:59:53+00:00",
+      "last_seen_utc": "2026-12-22T22:32:22+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
       "project": "uGAME",
       "x_account": "unigamev4",
       "total_mentions": 6,
@@ -53840,24 +54133,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "ScrapCage",
-      "x_account": "ScrapCage",
-      "total_mentions": 5,
-      "unique_alphas": 5,
-      "alphas": [
-        "Mutu 🕸️",
-        "hit.ink",
-        "lakka",
-        "zac.eth",
-        "守拙"
-      ],
-      "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
-      "first_seen_utc": "2026-12-17T15:59:53+00:00",
-      "last_seen_utc": "2026-12-21T07:40:44+00:00",
-      "status": "priority",
-      "avatarUrl": ""
-    },
-    {
       "project": "Sendors",
       "x_account": "Sendorsfun",
       "total_mentions": 5,
@@ -53979,6 +54254,23 @@
       "description": "First launchpad aggregator on Elysium",
       "first_seen_utc": "2026-10-30T15:23:19+00:00",
       "last_seen_utc": "2026-11-04T07:45:27+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
+      "project": "AI INSCRIPTIONS",
+      "x_account": "AIRC_20",
+      "total_mentions": 4,
+      "unique_alphas": 4,
+      "alphas": [
+        "Skrchen666(钻石手伤心版 绝对纸手之人）",
+        "wake-wake",
+        "zhiluo",
+        "守拙"
+      ],
+      "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+      "first_seen_utc": "2026-12-22T15:34:44+00:00",
+      "last_seen_utc": "2026-12-23T01:39:02+00:00",
       "status": "priority",
       "avatarUrl": ""
     },
@@ -54687,22 +54979,6 @@
       "description": "The first Binance Agentic Launchpad on Solana",
       "first_seen_utc": "2026-10-28T17:19:30+00:00",
       "last_seen_utc": "2026-10-29T05:40:06+00:00",
-      "status": "priority",
-      "avatarUrl": ""
-    },
-    {
-      "project": "AI INSCRIPTIONS",
-      "x_account": "AIRC_20",
-      "total_mentions": 3,
-      "unique_alphas": 3,
-      "alphas": [
-        "Skrchen666(钻石手伤心版 绝对纸手之人）",
-        "zhiluo",
-        "守拙"
-      ],
-      "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
-      "first_seen_utc": "2026-12-22T15:34:44+00:00",
-      "last_seen_utc": "2026-12-22T17:28:15+00:00",
       "status": "priority",
       "avatarUrl": ""
     },
@@ -56950,6 +57226,21 @@
       "description": "一个全新的mint发射平台\n官方Tg问题处理 https://t.co/l6KtGftnWa",
       "first_seen_utc": "2026-11-05T06:57:51+00:00",
       "last_seen_utc": "2026-11-05T10:03:53+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Cracker Bot",
+      "x_account": "crackerXbot",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "A佬",
+        "hit.ink"
+      ],
+      "description": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
+      "first_seen_utc": "2026-11-02T10:07:40+00:00",
+      "last_seen_utc": "2026-12-22T23:08:28+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -59972,6 +60263,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "AaronJ | Free Mint Hunter",
+      "x_account": "aaron_jiang",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "八九"
+      ],
+      "description": "NFT + 撸空投 | ETH / BTC / L2 多链交互\n免费 mint、测试网、链上任务实测，只发真实结果\nMeebits alpha 创始人 · Ordinals/RGB\n合作私信",
+      "first_seen_utc": "2026-12-22T23:54:17+00:00",
+      "last_seen_utc": "2026-12-22T23:54:17+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Abby 🍓",
       "x_account": "abbyzyz",
       "total_mentions": 1,
@@ -61498,6 +61803,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "CARBONZERO",
+      "x_account": "CarbonZeroCorp",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "lakka"
+      ],
+      "description": "CARBONZERO is the issuer of RIZE, the utility and governance token powering the RIZE ecosystem.",
+      "first_seen_utc": "2026-12-22T21:11:54+00:00",
+      "last_seen_utc": "2026-12-22T21:11:54+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "CardChase",
       "x_account": "CardChaseFun",
       "total_mentions": 1,
@@ -62068,20 +62387,6 @@
       "description": "Chain Punk Strategy 是部署于 BNB Smart Chain（Flap V3）的新一代双引擎策略协议，深度将 OpenSea × BNB Chain 官方机械雕塑藏品 ，融为一套 100% 税收归属社区飞轮、零抽成 的全链上闭环系统。",
       "first_seen_utc": "2026-12-12T05:52:41+00:00",
       "last_seen_utc": "2026-12-12T05:52:41+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Cracker Bot",
-      "x_account": "crackerXbot",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "A佬"
-      ],
-      "description": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
-      "first_seen_utc": "2026-11-02T10:07:40+00:00",
-      "last_seen_utc": "2026-11-02T10:07:40+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -64620,6 +64925,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Ink Hub 🫟",
+      "x_account": "InkHubHQ_",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "speest 💎"
+      ],
+      "description": "Follow us to stay updated with @inkonchain . Daily news, insights, alphas, memes & vibes",
+      "first_seen_utc": "2026-12-22T22:36:28+00:00",
+      "last_seen_utc": "2026-12-22T22:36:28+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Ink Nutters",
       "x_account": "InkNutters",
       "total_mentions": 1,
@@ -64942,6 +65261,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "K Y R O",
+      "x_account": "pure_Xsoul",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "building from 🇮🇳 • finance • crypto • ai • NFTs • nfa + dyor",
+      "first_seen_utc": "2026-12-22T21:00:30+00:00",
+      "last_seen_utc": "2026-12-22T21:00:30+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Kairos",
       "x_account": "Kairos_ve33",
       "total_mentions": 1,
@@ -65176,6 +65509,20 @@
       "description": "Systematic fixed-income infrastructure for institutions, on-chain. Backed by @superteamsg",
       "first_seen_utc": "2026-11-05T17:57:33+00:00",
       "last_seen_utc": "2026-11-05T17:57:33+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "KXLAD3",
+      "x_account": "kxlad3",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "• Product Manager,\n• Solar/PV Consultant,\n• Web3 enthusiast,\n• Gamer,\n• Spaces Enjooyor,\n• @econstellation_ CC",
+      "first_seen_utc": "2026-12-22T22:10:08+00:00",
+      "last_seen_utc": "2026-12-22T22:10:08+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -66716,6 +67063,20 @@
       "description": "The launchpad that pays the ones who never sell. Hold through the curve, split its fee pot at graduation.\n\nD6bi67sum7vPk7Pe76u4eHWHWoHznBVRtaanu1o5wkKA",
       "first_seen_utc": "2026-11-19T12:37:48+00:00",
       "last_seen_utc": "2026-11-19T12:37:48+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Octavia",
+      "x_account": "OctaviaOnInk",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "speest 💎"
+      ],
+      "description": "Coming soon.\nMarketplace built on @inkonchain | No Token Yet.",
+      "first_seen_utc": "2026-12-23T00:51:47+00:00",
+      "last_seen_utc": "2026-12-23T00:51:47+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -71396,6 +71757,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "恶霸 🔶 BNB 哈基米版",
+      "x_account": "shangshuss",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "守拙"
+      ],
+      "description": "AI｜web3｜撸毛｜土狗｜链游｜Agent生态\n遇事不决可问ai，ai不语即是token没了\n大鹏一日同风起，扶摇直上九万里\nConviction wins long term, drops don’t phase me.",
+      "first_seen_utc": "2026-12-22T20:13:57+00:00",
+      "last_seen_utc": "2026-12-22T20:13:57+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "折耳根",
       "x_account": "chaoJia123",
       "total_mentions": 1,
@@ -71595,14 +71970,61 @@
   "daily": [
     {
       "date": "2026-12-23",
-      "totalRows": 17,
-      "projectCount": 13,
-      "focusCount": 4,
-      "candidateCount": 9,
+      "totalRows": 27,
+      "projectCount": 22,
+      "focusCount": 5,
+      "candidateCount": 17,
       "crossSource": 0,
-      "newCount": 11,
-      "repeatCount": 2,
+      "newCount": 18,
+      "repeatCount": 4,
       "projects": [
+        {
+          "project": "AI INSCRIPTIONS",
+          "account": "AIRC_20",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "wake-wake",
+            "zhiluo"
+          ],
+          "tgAlphas": [
+            "wake-wake",
+            "zhiluo"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-22T17:28:15+00:00",
+          "lastSeen": "2026-12-23T01:39:02+00:00",
+          "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "AI INSCRIPTIONS",
+              "account": "AIRC_20",
+              "alpha": "zhiluo",
+              "seenAt": "2026-12-22T17:28:15+00:00",
+              "messageId": "dodtwitterbot/44351",
+              "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+              "text": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits."
+            },
+            {
+              "source": "TG",
+              "project": "AI INSCRIPTIONS",
+              "account": "AIRC_20",
+              "alpha": "wake-wake",
+              "seenAt": "2026-12-23T01:39:02+00:00",
+              "messageId": "dodtwitterbot/44393",
+              "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+              "text": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits."
+            }
+          ],
+          "text": " AI INSCRIPTIONS AIRC_20 inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits. AI INSCRIPTIONS AIRC_20 inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
         {
           "project": "buffkit",
           "account": "buffkithq",
@@ -71792,39 +72214,39 @@
           "dayStatus": "new"
         },
         {
-          "project": "AI INSCRIPTIONS",
-          "account": "AIRC_20",
+          "project": "AaronJ | Free Mint Hunter",
+          "account": "aaron_jiang",
           "sources": [
             "TG"
           ],
           "alphas": [
-            "zhiluo"
+            "八九"
           ],
           "tgAlphas": [
-            "zhiluo"
+            "八九"
           ],
           "xAlphas": [],
           "mentions": 1,
-          "firstSeen": "2026-12-22T17:28:15+00:00",
-          "lastSeen": "2026-12-22T17:28:15+00:00",
-          "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+          "firstSeen": "2026-12-22T23:54:17+00:00",
+          "lastSeen": "2026-12-22T23:54:17+00:00",
+          "description": "NFT + 撸空投 | ETH / BTC / L2 多链交互\n免费 mint、测试网、链上任务实测，只发真实结果\nMeebits alpha 创始人 · Ordinals/RGB\n合作私信",
           "rows": [
             {
               "source": "TG",
-              "project": "AI INSCRIPTIONS",
-              "account": "AIRC_20",
-              "alpha": "zhiluo",
-              "seenAt": "2026-12-22T17:28:15+00:00",
-              "messageId": "dodtwitterbot/44351",
-              "description": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
-              "text": "inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits."
+              "project": "AaronJ | Free Mint Hunter",
+              "account": "aaron_jiang",
+              "alpha": "八九",
+              "seenAt": "2026-12-22T23:54:17+00:00",
+              "messageId": "dodtwitterbot/44388",
+              "description": "NFT + 撸空投 | ETH / BTC / L2 多链交互\n免费 mint、测试网、链上任务实测，只发真实结果\nMeebits alpha 创始人 · Ordinals/RGB\n合作私信",
+              "text": "NFT + 撸空投 | ETH / BTC / L2 多链交互\n免费 mint、测试网、链上任务实测，只发真实结果\nMeebits alpha 创始人 · Ordinals/RGB\n合作私信"
             }
           ],
-          "text": " AI INSCRIPTIONS AIRC_20 inscriptions mined in your ai chat.\n\neach mint costs ai usage % limits.",
+          "text": " AaronJ | Free Mint Hunter aaron_jiang NFT + 撸空投 | ETH / BTC / L2 多链交互\n免费 mint、测试网、链上任务实测，只发真实结果\nMeebits alpha 创始人 · Ordinals/RGB\n合作私信",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
-          "dayStatus": "repeat"
+          "dayStatus": "new"
         },
         {
           "project": "AlexWong 🇭🇰 | 1000X GEM 币有受害者",
@@ -71967,6 +72389,76 @@
           "dayStatus": "new"
         },
         {
+          "project": "CARBONZERO",
+          "account": "CarbonZeroCorp",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "lakka"
+          ],
+          "tgAlphas": [
+            "lakka"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-22T21:11:54+00:00",
+          "lastSeen": "2026-12-22T21:11:54+00:00",
+          "description": "CARBONZERO is the issuer of RIZE, the utility and governance token powering the RIZE ecosystem.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "CARBONZERO",
+              "account": "CarbonZeroCorp",
+              "alpha": "lakka",
+              "seenAt": "2026-12-22T21:11:54+00:00",
+              "messageId": "dodtwitterbot/44372",
+              "description": "CARBONZERO is the issuer of RIZE, the utility and governance token powering the RIZE ecosystem.",
+              "text": "CARBONZERO is the issuer of RIZE, the utility and governance token powering the RIZE ecosystem."
+            }
+          ],
+          "text": " CARBONZERO CarbonZeroCorp CARBONZERO is the issuer of RIZE, the utility and governance token powering the RIZE ecosystem.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Cracker Bot",
+          "account": "crackerXbot",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "hit.ink"
+          ],
+          "tgAlphas": [
+            "hit.ink"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-22T23:08:28+00:00",
+          "lastSeen": "2026-12-22T23:08:28+00:00",
+          "description": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Cracker Bot",
+              "account": "crackerXbot",
+              "alpha": "hit.ink",
+              "seenAt": "2026-12-22T23:08:28+00:00",
+              "messageId": "dodtwitterbot/44384",
+              "description": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
+              "text": "Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood"
+            }
+          ],
+          "text": " Cracker Bot crackerXbot Cracker launch bot. Tweet @crackerXbot create + name/symbol/chain + image to launch a token. Powered by @cracker_global on Ink|Monad|Base|Bnb|Hood",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
           "project": "gaurav.SOL",
           "account": "gauravshar64966",
           "sources": [
@@ -71996,6 +72488,146 @@
             }
           ],
           "text": " gaurav.SOL gauravshar64966 @solana",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Ink Hub 🫟",
+          "account": "InkHubHQ_",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "speest 💎"
+          ],
+          "tgAlphas": [
+            "speest 💎"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-22T22:36:28+00:00",
+          "lastSeen": "2026-12-22T22:36:28+00:00",
+          "description": "Follow us to stay updated with @inkonchain . Daily news, insights, alphas, memes & vibes",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Ink Hub 🫟",
+              "account": "InkHubHQ_",
+              "alpha": "speest 💎",
+              "seenAt": "2026-12-22T22:36:28+00:00",
+              "messageId": "dodtwitterbot/44379",
+              "description": "Follow us to stay updated with @inkonchain . Daily news, insights, alphas, memes & vibes",
+              "text": "Follow us to stay updated with @inkonchain . Daily news, insights, alphas, memes & vibes"
+            }
+          ],
+          "text": " Ink Hub 🫟 InkHubHQ_ Follow us to stay updated with @inkonchain . Daily news, insights, alphas, memes & vibes",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "K Y R O",
+          "account": "pure_Xsoul",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-22T21:00:30+00:00",
+          "lastSeen": "2026-12-22T21:00:30+00:00",
+          "description": "building from 🇮🇳 • finance • crypto • ai • NFTs • nfa + dyor",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "K Y R O",
+              "account": "pure_Xsoul",
+              "alpha": "守拙",
+              "seenAt": "2026-12-22T21:00:30+00:00",
+              "messageId": "dodtwitterbot/44371",
+              "description": "building from 🇮🇳 • finance • crypto • ai • NFTs • nfa + dyor",
+              "text": "building from 🇮🇳 • finance • crypto • ai • NFTs • nfa + dyor"
+            }
+          ],
+          "text": " K Y R O pure_Xsoul building from 🇮🇳 • finance • crypto • ai • NFTs • nfa + dyor",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "KXLAD3",
+          "account": "kxlad3",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-22T22:10:08+00:00",
+          "lastSeen": "2026-12-22T22:10:08+00:00",
+          "description": "• Product Manager,\n• Solar/PV Consultant,\n• Web3 enthusiast,\n• Gamer,\n• Spaces Enjooyor,\n• @econstellation_ CC",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "KXLAD3",
+              "account": "kxlad3",
+              "alpha": "守拙",
+              "seenAt": "2026-12-22T22:10:08+00:00",
+              "messageId": "dodtwitterbot/44376",
+              "description": "• Product Manager,\n• Solar/PV Consultant,\n• Web3 enthusiast,\n• Gamer,\n• Spaces Enjooyor,\n• @econstellation_ CC",
+              "text": "• Product Manager,\n• Solar/PV Consultant,\n• Web3 enthusiast,\n• Gamer,\n• Spaces Enjooyor,\n• @econstellation_ CC"
+            }
+          ],
+          "text": " KXLAD3 kxlad3 • Product Manager,\n• Solar/PV Consultant,\n• Web3 enthusiast,\n• Gamer,\n• Spaces Enjooyor,\n• @econstellation_ CC",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Octavia",
+          "account": "OctaviaOnInk",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "speest 💎"
+          ],
+          "tgAlphas": [
+            "speest 💎"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-23T00:51:47+00:00",
+          "lastSeen": "2026-12-23T00:51:47+00:00",
+          "description": "Coming soon.\nMarketplace built on @inkonchain | No Token Yet.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Octavia",
+              "account": "OctaviaOnInk",
+              "alpha": "speest 💎",
+              "seenAt": "2026-12-23T00:51:47+00:00",
+              "messageId": "dodtwitterbot/44389",
+              "description": "Coming soon.\nMarketplace built on @inkonchain | No Token Yet.",
+              "text": "Coming soon.\nMarketplace built on @inkonchain | No Token Yet."
+            }
+          ],
+          "text": " Octavia OctaviaOnInk Coming soon.\nMarketplace built on @inkonchain | No Token Yet.",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -72072,6 +72704,41 @@
           "dayStatus": "new"
         },
         {
+          "project": "ScrapCage",
+          "account": "ScrapCage",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "speest 💎"
+          ],
+          "tgAlphas": [
+            "speest 💎"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-22T22:32:22+00:00",
+          "lastSeen": "2026-12-22T22:32:22+00:00",
+          "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "ScrapCage",
+              "account": "ScrapCage",
+              "alpha": "speest 💎",
+              "seenAt": "2026-12-22T22:32:22+00:00",
+              "messageId": "dodtwitterbot/44378",
+              "description": "what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+              "text": "what app is this? @inkonchain\n\nthere is no token, beware of scams."
+            }
+          ],
+          "text": " ScrapCage ScrapCage what app is this? @inkonchain\n\nthere is no token, beware of scams.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
           "project": "wego",
           "account": "wegocrypto88",
           "sources": [
@@ -72101,6 +72768,41 @@
             }
           ],
           "text": " wego wegocrypto88 I'm early on AI, NFTs and new chains\n\nI check onchain so you don't have to",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "恶霸 🔶 BNB 哈基米版",
+          "account": "shangshuss",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "守拙"
+          ],
+          "tgAlphas": [
+            "守拙"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-22T20:13:57+00:00",
+          "lastSeen": "2026-12-22T20:13:57+00:00",
+          "description": "AI｜web3｜撸毛｜土狗｜链游｜Agent生态\n遇事不决可问ai，ai不语即是token没了\n大鹏一日同风起，扶摇直上九万里\nConviction wins long term, drops don’t phase me.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "恶霸 🔶 BNB 哈基米版",
+              "account": "shangshuss",
+              "alpha": "守拙",
+              "seenAt": "2026-12-22T20:13:57+00:00",
+              "messageId": "dodtwitterbot/44368",
+              "description": "AI｜web3｜撸毛｜土狗｜链游｜Agent生态\n遇事不决可问ai，ai不语即是token没了\n大鹏一日同风起，扶摇直上九万里\nConviction wins long term, drops don’t phase me.",
+              "text": "AI｜web3｜撸毛｜土狗｜链游｜Agent生态\n遇事不决可问ai，ai不语即是token没了\n大鹏一日同风起，扶摇直上九万里\nConviction wins long term, drops don’t phase me."
+            }
+          ],
+          "text": " 恶霸 🔶 BNB 哈基米版 shangshuss AI｜web3｜撸毛｜土狗｜链游｜Agent生态\n遇事不决可问ai，ai不语即是token没了\n大鹏一日同风起，扶摇直上九万里\nConviction wins long term, drops don’t phase me.",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -137148,704 +137850,709 @@
   ],
   "reports": [
     {
+      "file": "2026-12-23-0148-telegram-update.md",
+      "title": "2026-12-23-0148-telegram-update",
+      "updatedAt": "2026-12-23T01:48:58.644Z"
+    },
+    {
       "file": "2026-12-22-2003-telegram-update.md",
       "title": "2026-12-22-2003-telegram-update",
-      "updatedAt": "2026-12-22T20:03:30.483Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-22-1300-telegram-update.md",
       "title": "2026-12-22-1300-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-22-0254-telegram-update.md",
       "title": "2026-12-22-0254-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-21-1933-telegram-update.md",
       "title": "2026-12-21-1933-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-21-0757-telegram-update.md",
       "title": "2026-12-21-0757-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-20-2048-telegram-update.md",
       "title": "2026-12-20-2048-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-20-1528-telegram-update.md",
       "title": "2026-12-20-1528-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-20-0710-telegram-update.md",
       "title": "2026-12-20-0710-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-19-2036-telegram-update.md",
       "title": "2026-12-19-2036-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-19-1513-telegram-update.md",
       "title": "2026-12-19-1513-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-18-2119-telegram-update.md",
       "title": "2026-12-18-2119-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-18-1557-telegram-update.md",
       "title": "2026-12-18-1557-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-18-0102-telegram-update.md",
       "title": "2026-12-18-0102-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-17-2132-telegram-update.md",
       "title": "2026-12-17-2132-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-17-1607-telegram-update.md",
       "title": "2026-12-17-1607-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-17-0759-telegram-update.md",
       "title": "2026-12-17-0759-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-17-0157-telegram-update.md",
       "title": "2026-12-17-0157-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.219Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-16-1941-telegram-update.md",
       "title": "2026-12-16-1941-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-16-0649-telegram-update.md",
       "title": "2026-12-16-0649-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-15-1330-telegram-update.md",
       "title": "2026-12-15-1330-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-14-1625-telegram-update.md",
       "title": "2026-12-14-1625-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-14-0124-telegram-update.md",
       "title": "2026-12-14-0124-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.306Z"
     },
     {
       "file": "2026-12-13-0918-telegram-update.md",
       "title": "2026-12-13-0918-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-12-2106-telegram-update.md",
       "title": "2026-12-12-2106-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-12-0255-telegram-update.md",
       "title": "2026-12-12-0255-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-11-0650-telegram-update.md",
       "title": "2026-12-11-0650-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-10-1000-telegram-update.md",
       "title": "2026-12-10-1000-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-09-1929-telegram-update.md",
       "title": "2026-12-09-1929-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-09-0255-telegram-update.md",
       "title": "2026-12-09-0255-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-08-1715-telegram-update.md",
       "title": "2026-12-08-1715-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-08-0548-telegram-update.md",
       "title": "2026-12-08-0548-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-07-1736-telegram-update.md",
       "title": "2026-12-07-1736-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-07-0255-telegram-update.md",
       "title": "2026-12-07-0255-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-06-1819-telegram-update.md",
       "title": "2026-12-06-1819-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-06-0930-telegram-update.md",
       "title": "2026-12-06-0930-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-05-2329-telegram-update.md",
       "title": "2026-12-05-2329-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-05-1445-telegram-update.md",
       "title": "2026-12-05-1445-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-05-0310-telegram-update.md",
       "title": "2026-12-05-0310-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-04-1827-telegram-update.md",
       "title": "2026-12-04-1827-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-04-0825-telegram-update.md",
       "title": "2026-12-04-0825-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.218Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-03-1205-telegram-update.md",
       "title": "2026-12-03-1205-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-02-0719-telegram-update.md",
       "title": "2026-12-02-0719-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-12-01-0756-telegram-update.md",
       "title": "2026-12-01-0756-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-11-30-1728-telegram-update.md",
       "title": "2026-11-30-1728-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-11-30-0259-telegram-update.md",
       "title": "2026-11-30-0259-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-11-29-1820-telegram-update.md",
       "title": "2026-11-29-1820-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-11-29-0931-telegram-update.md",
       "title": "2026-11-29-0931-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.305Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.217Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.304Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.216Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-12-22T20:03:26.215Z"
+      "updatedAt": "2026-12-23T01:48:56.303Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-12-22T20:03:26.214Z"
+      "updatedAt": "2026-12-23T01:48:56.302Z"
     }
   ]
 }
