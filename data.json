@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-27T07:52:09.929Z",
+  "generatedAt": "2026-12-27T16:41:16.252Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 45001,
-    "lastMessageAt": "2026-12-27T07:14:59+00:00",
-    "lastCheckedAt": "2026-12-27T07:52:09.547Z",
-    "previousMessageId": 44987,
-    "pagesRead": 1,
-    "messagesRead": 14,
-    "newProjectRecords": 6,
+    "lastMessageId": 45071,
+    "lastMessageAt": "2026-12-27T16:37:01+00:00",
+    "lastCheckedAt": "2026-12-27T16:41:15.847Z",
+    "previousMessageId": 45001,
+    "pagesRead": 4,
+    "messagesRead": 70,
+    "newProjectRecords": 17,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 2347,
+    "telegramRows": 2364,
     "xRows": 0,
-    "projects": 1418,
+    "projects": 1430,
     "crossSource": 0
   },
   "projects": [
@@ -1650,6 +1650,112 @@
       "avatarUrl": ""
     },
     {
+      "project": "BUISB",
+      "account": "buisb_ai",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬",
+        "daaaa",
+        "flaxsed",
+        "wake-wake",
+        "zhiluo",
+        "守拙",
+        "👑 tank"
+      ],
+      "tgAlphas": [
+        "A佬",
+        "daaaa",
+        "flaxsed",
+        "wake-wake",
+        "zhiluo",
+        "守拙",
+        "👑 tank"
+      ],
+      "xAlphas": [],
+      "mentions": 7,
+      "firstSeen": "2026-12-09T15:13:19+00:00",
+      "lastSeen": "2026-12-27T08:23:26+00:00",
+      "description": "A launchpad for NEW way, build on @BNBCHAIN",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "BUISB",
+          "account": "buisb_ai",
+          "alpha": "daaaa",
+          "seenAt": "2026-12-09T15:13:19+00:00",
+          "messageId": "dodtwitterbot/43090",
+          "description": "A launchpad for CAS20, build on @BNBCHAIN",
+          "text": "A launchpad for CAS20, build on @BNBCHAIN"
+        },
+        {
+          "source": "TG",
+          "project": "BUISB",
+          "account": "buisb_ai",
+          "alpha": "👑 tank",
+          "seenAt": "2026-12-09T15:15:29+00:00",
+          "messageId": "dodtwitterbot/43091",
+          "description": "A launchpad for CAS20, build on @BNBCHAIN",
+          "text": "A launchpad for CAS20, build on @BNBCHAIN"
+        },
+        {
+          "source": "TG",
+          "project": "BUISB",
+          "account": "buisb_ai",
+          "alpha": "flaxsed",
+          "seenAt": "2026-12-09T15:36:34+00:00",
+          "messageId": "dodtwitterbot/43095",
+          "description": "A launchpad for CAS20, build on @BNBCHAIN",
+          "text": "A launchpad for CAS20, build on @BNBCHAIN"
+        },
+        {
+          "source": "TG",
+          "project": "BUISB",
+          "account": "buisb_ai",
+          "alpha": "zhiluo",
+          "seenAt": "2026-12-09T15:48:28+00:00",
+          "messageId": "dodtwitterbot/43096",
+          "description": "A launchpad for CAS20, build on @BNBCHAIN",
+          "text": "A launchpad for CAS20, build on @BNBCHAIN"
+        },
+        {
+          "source": "TG",
+          "project": "BUISB",
+          "account": "buisb_ai",
+          "alpha": "守拙",
+          "seenAt": "2026-12-09T21:34:43+00:00",
+          "messageId": "dodtwitterbot/43129",
+          "description": "A launchpad for CAS20, build on @BNBCHAIN",
+          "text": "A launchpad for CAS20, build on @BNBCHAIN"
+        },
+        {
+          "source": "TG",
+          "project": "BUISB",
+          "account": "buisb_ai",
+          "alpha": "wake-wake",
+          "seenAt": "2026-12-10T03:25:21+00:00",
+          "messageId": "dodtwitterbot/43145",
+          "description": "A launchpad for CAS20, build on @BNBCHAIN",
+          "text": "A launchpad for CAS20, build on @BNBCHAIN"
+        },
+        {
+          "source": "TG",
+          "project": "BUISB",
+          "account": "buisb_ai",
+          "alpha": "A佬",
+          "seenAt": "2026-12-27T08:23:26+00:00",
+          "messageId": "dodtwitterbot/45004",
+          "description": "A launchpad for NEW way, build on @BNBCHAIN",
+          "text": "A launchpad for NEW way, build on @BNBCHAIN"
+        }
+      ],
+      "text": " BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN BUISB buisb_ai A launchpad for NEW way, build on @BNBCHAIN",
+      "score": 14,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Globe",
       "account": "globemkts",
       "sources": [
@@ -2657,100 +2763,6 @@
         }
       ],
       "text": " Boxa Boxa_Elysium First DEX and launchpad live on Elysium Boxa Boxa_Elysium First DEX and launchpad live on Elysium Boxa Boxa_Elysium First DEX and launchpad live on Elysium Boxa Boxa_Elysium First DEX and launchpad live on Elysium Boxa Boxa_Elysium First DEX and launchpad live on Elysium Boxa Boxa_Elysium First DEX and launchpad live on Elysium",
-      "score": 12,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
-      "project": "BUISB",
-      "account": "buisb_ai",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "daaaa",
-        "flaxsed",
-        "wake-wake",
-        "zhiluo",
-        "守拙",
-        "👑 tank"
-      ],
-      "tgAlphas": [
-        "daaaa",
-        "flaxsed",
-        "wake-wake",
-        "zhiluo",
-        "守拙",
-        "👑 tank"
-      ],
-      "xAlphas": [],
-      "mentions": 6,
-      "firstSeen": "2026-12-09T15:13:19+00:00",
-      "lastSeen": "2026-12-10T03:25:21+00:00",
-      "description": "A launchpad for CAS20, build on @BNBCHAIN",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "BUISB",
-          "account": "buisb_ai",
-          "alpha": "daaaa",
-          "seenAt": "2026-12-09T15:13:19+00:00",
-          "messageId": "dodtwitterbot/43090",
-          "description": "A launchpad for CAS20, build on @BNBCHAIN",
-          "text": "A launchpad for CAS20, build on @BNBCHAIN"
-        },
-        {
-          "source": "TG",
-          "project": "BUISB",
-          "account": "buisb_ai",
-          "alpha": "👑 tank",
-          "seenAt": "2026-12-09T15:15:29+00:00",
-          "messageId": "dodtwitterbot/43091",
-          "description": "A launchpad for CAS20, build on @BNBCHAIN",
-          "text": "A launchpad for CAS20, build on @BNBCHAIN"
-        },
-        {
-          "source": "TG",
-          "project": "BUISB",
-          "account": "buisb_ai",
-          "alpha": "flaxsed",
-          "seenAt": "2026-12-09T15:36:34+00:00",
-          "messageId": "dodtwitterbot/43095",
-          "description": "A launchpad for CAS20, build on @BNBCHAIN",
-          "text": "A launchpad for CAS20, build on @BNBCHAIN"
-        },
-        {
-          "source": "TG",
-          "project": "BUISB",
-          "account": "buisb_ai",
-          "alpha": "zhiluo",
-          "seenAt": "2026-12-09T15:48:28+00:00",
-          "messageId": "dodtwitterbot/43096",
-          "description": "A launchpad for CAS20, build on @BNBCHAIN",
-          "text": "A launchpad for CAS20, build on @BNBCHAIN"
-        },
-        {
-          "source": "TG",
-          "project": "BUISB",
-          "account": "buisb_ai",
-          "alpha": "守拙",
-          "seenAt": "2026-12-09T21:34:43+00:00",
-          "messageId": "dodtwitterbot/43129",
-          "description": "A launchpad for CAS20, build on @BNBCHAIN",
-          "text": "A launchpad for CAS20, build on @BNBCHAIN"
-        },
-        {
-          "source": "TG",
-          "project": "BUISB",
-          "account": "buisb_ai",
-          "alpha": "wake-wake",
-          "seenAt": "2026-12-10T03:25:21+00:00",
-          "messageId": "dodtwitterbot/43145",
-          "description": "A launchpad for CAS20, build on @BNBCHAIN",
-          "text": "A launchpad for CAS20, build on @BNBCHAIN"
-        }
-      ],
-      "text": " BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN BUISB buisb_ai A launchpad for CAS20, build on @BNBCHAIN",
       "score": 12,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -7971,6 +7983,76 @@
         }
       ],
       "text": " Peal pealhq One launch a day. Sealed bids for 24h, one clearing price for everyone at the bell, liquidity locked 90 days. The daily auction desk on @LayerZero_Core Peal pealhq One launch a day. Sealed bids for 24h, one clearing price for everyone at the bell, liquidity locked 90 days. The daily auction desk on @LayerZero_Core Peal pealhq One launch a day. Sealed bids for 24h, one clearing price for everyone at the bell, liquidity locked 90 days. The daily auction desk on @LayerZero_Core Peal pealhq One launch a day. Sealed bids for 24h, one clearing price for everyone at the bell, liquidity locked 90 days. The daily auction desk on @LayerZero_Core",
+      "score": 8,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Quadra",
+      "account": "quadracomputer",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬",
+        "Skrchen666(钻石手伤心版 绝对纸手之人）",
+        "zac.eth",
+        "阿宏"
+      ],
+      "tgAlphas": [
+        "A佬",
+        "Skrchen666(钻石手伤心版 绝对纸手之人）",
+        "zac.eth",
+        "阿宏"
+      ],
+      "xAlphas": [],
+      "mentions": 4,
+      "firstSeen": "2026-12-21T03:46:11+00:00",
+      "lastSeen": "2026-12-27T14:45:42+00:00",
+      "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Quadra",
+          "account": "quadracomputer",
+          "alpha": "阿宏",
+          "seenAt": "2026-12-21T03:46:11+00:00",
+          "messageId": "dodtwitterbot/44124",
+          "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
+          "text": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f"
+        },
+        {
+          "source": "TG",
+          "project": "Quadra",
+          "account": "quadracomputer",
+          "alpha": "A佬",
+          "seenAt": "2026-12-22T15:06:17+00:00",
+          "messageId": "dodtwitterbot/44317",
+          "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
+          "text": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f"
+        },
+        {
+          "source": "TG",
+          "project": "Quadra",
+          "account": "quadracomputer",
+          "alpha": "Skrchen666(钻石手伤心版 绝对纸手之人）",
+          "seenAt": "2026-12-24T22:25:30+00:00",
+          "messageId": "dodtwitterbot/44761",
+          "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
+          "text": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f"
+        },
+        {
+          "source": "TG",
+          "project": "Quadra",
+          "account": "quadracomputer",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-27T14:45:42+00:00",
+          "messageId": "dodtwitterbot/45048",
+          "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
+          "text": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f"
+        }
+      ],
+      "text": " Quadra quadracomputer trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f Quadra quadracomputer trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f Quadra quadracomputer trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f Quadra quadracomputer trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
       "score": 8,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -13753,64 +13835,6 @@
         }
       ],
       "text": " Pulse PulseLaunchpad Coming to Robinhood Chain Soon Pulse PulseLaunchpad Coming to Robinhood Chain Soon Pulse PulseLaunchpad Coming to Robinhood Chain Soon",
-      "score": 6,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Quadra",
-      "account": "quadracomputer",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "A佬",
-        "Skrchen666(钻石手伤心版 绝对纸手之人）",
-        "阿宏"
-      ],
-      "tgAlphas": [
-        "A佬",
-        "Skrchen666(钻石手伤心版 绝对纸手之人）",
-        "阿宏"
-      ],
-      "xAlphas": [],
-      "mentions": 3,
-      "firstSeen": "2026-12-21T03:46:11+00:00",
-      "lastSeen": "2026-12-24T22:25:30+00:00",
-      "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Quadra",
-          "account": "quadracomputer",
-          "alpha": "阿宏",
-          "seenAt": "2026-12-21T03:46:11+00:00",
-          "messageId": "dodtwitterbot/44124",
-          "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
-          "text": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f"
-        },
-        {
-          "source": "TG",
-          "project": "Quadra",
-          "account": "quadracomputer",
-          "alpha": "A佬",
-          "seenAt": "2026-12-22T15:06:17+00:00",
-          "messageId": "dodtwitterbot/44317",
-          "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
-          "text": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f"
-        },
-        {
-          "source": "TG",
-          "project": "Quadra",
-          "account": "quadracomputer",
-          "alpha": "Skrchen666(钻石手伤心版 绝对纸手之人）",
-          "seenAt": "2026-12-24T22:25:30+00:00",
-          "messageId": "dodtwitterbot/44761",
-          "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
-          "text": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f"
-        }
-      ],
-      "text": " Quadra quadracomputer trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f Quadra quadracomputer trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f Quadra quadracomputer trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
       "score": 6,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -24804,6 +24828,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "soby",
+      "account": "soby0x",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "发誓要做永赚大师",
+        "阿宏"
+      ],
+      "tgAlphas": [
+        "发誓要做永赚大师",
+        "阿宏"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-27T11:30:20+00:00",
+      "lastSeen": "2026-12-27T13:16:57+00:00",
+      "description": "Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "soby",
+          "account": "soby0x",
+          "alpha": "阿宏",
+          "seenAt": "2026-12-27T11:30:20+00:00",
+          "messageId": "dodtwitterbot/45016",
+          "description": "Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers",
+          "text": "Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers"
+        },
+        {
+          "source": "TG",
+          "project": "soby",
+          "account": "soby0x",
+          "alpha": "发誓要做永赚大师",
+          "seenAt": "2026-12-27T13:16:57+00:00",
+          "messageId": "dodtwitterbot/45028",
+          "description": "Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers",
+          "text": "Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers"
+        }
+      ],
+      "text": " soby soby0x Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers soby soby0x Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "SOLHUNT",
       "account": "SOLHUNTGAMES",
       "sources": [
@@ -26184,6 +26254,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "UNIX",
+      "account": "unixlayer",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬",
+        "zhiluo"
+      ],
+      "tgAlphas": [
+        "A佬",
+        "zhiluo"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-27T07:56:18+00:00",
+      "lastSeen": "2026-12-27T12:36:38+00:00",
+      "description": "Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "UNIX",
+          "account": "unixlayer",
+          "alpha": "zhiluo",
+          "seenAt": "2026-12-27T07:56:18+00:00",
+          "messageId": "dodtwitterbot/45002",
+          "description": "Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0",
+          "text": "Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0"
+        },
+        {
+          "source": "TG",
+          "project": "UNIX",
+          "account": "unixlayer",
+          "alpha": "A佬",
+          "seenAt": "2026-12-27T12:36:38+00:00",
+          "messageId": "dodtwitterbot/45023",
+          "description": "Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0",
+          "text": "Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0"
+        }
+      ],
+      "text": " UNIX unixlayer Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0 UNIX unixlayer Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "UNTOLL",
       "account": "Untolling",
       "sources": [
@@ -26225,6 +26341,52 @@
         }
       ],
       "text": " UNTOLL Untolling Launch a token. Get a crew. Less rugs, more inference. Run by agents. Building on Elysium. UNTOLL Untolling Launch a token. Hire an agent crew. A v4 hook that gives a token a payroll. Building for Elysium.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
+      "project": "vectbot",
+      "account": "vectbot",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬",
+        "zhiluo"
+      ],
+      "tgAlphas": [
+        "A佬",
+        "zhiluo"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-27T06:51:55+00:00",
+      "lastSeen": "2026-12-27T09:47:16+00:00",
+      "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "vectbot",
+          "account": "vectbot",
+          "alpha": "A佬",
+          "seenAt": "2026-12-27T06:51:55+00:00",
+          "messageId": "dodtwitterbot/44998",
+          "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
+          "text": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv"
+        },
+        {
+          "source": "TG",
+          "project": "vectbot",
+          "account": "vectbot",
+          "alpha": "zhiluo",
+          "seenAt": "2026-12-27T09:47:16+00:00",
+          "messageId": "dodtwitterbot/45006",
+          "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
+          "text": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv"
+        }
+      ],
+      "text": " vectbot vectbot Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv vectbot vectbot Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -34220,6 +34382,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Deca | X Layer Launchpad",
+      "account": "decalaunchpad",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zhiluo"
+      ],
+      "tgAlphas": [
+        "zhiluo"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-27T15:22:34+00:00",
+      "lastSeen": "2026-12-27T15:22:34+00:00",
+      "description": "Building Deca, a launchpad on X Layer. Deca Launcher turns an X post into a draft you can edit.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Deca | X Layer Launchpad",
+          "account": "decalaunchpad",
+          "alpha": "zhiluo",
+          "seenAt": "2026-12-27T15:22:34+00:00",
+          "messageId": "dodtwitterbot/45056",
+          "description": "Building Deca, a launchpad on X Layer. Deca Launcher turns an X post into a draft you can edit.",
+          "text": "Building Deca, a launchpad on X Layer. Deca Launcher turns an X post into a draft you can edit."
+        }
+      ],
+      "text": " Deca | X Layer Launchpad decalaunchpad Building Deca, a launchpad on X Layer. Deca Launcher turns an X post into a draft you can edit.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Deep Dive",
       "account": "inkdivers",
       "sources": [
@@ -34861,6 +35057,40 @@
         }
       ],
       "text": " Elliot Goykhman findelro Tokenizing &#036;70T of equities and RWAs. Principal BD @xStocksFi @krakenfx . 24/7 markets for anyone, anywhere. Survived 9/11, 2008 and every crash. Views my own.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Elo's Kat",
+      "account": "CircleVang",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-27T09:52:33+00:00",
+      "lastSeen": "2026-12-27T09:52:33+00:00",
+      "description": "axie beta | gamer | creator | web3\n\nNFTs, trading, ai-videos & whatever catches my eye\n\na new kat in @0xAlphaGEMs",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Elo's Kat",
+          "account": "CircleVang",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-27T09:52:33+00:00",
+          "messageId": "dodtwitterbot/45007",
+          "description": "axie beta | gamer | creator | web3\n\nNFTs, trading, ai-videos & whatever catches my eye\n\na new kat in @0xAlphaGEMs",
+          "text": "axie beta | gamer | creator | web3\n\nNFTs, trading, ai-videos & whatever catches my eye\n\na new kat in @0xAlphaGEMs"
+        }
+      ],
+      "text": " Elo's Kat CircleVang axie beta | gamer | creator | web3\n\nNFTs, trading, ai-videos & whatever catches my eye\n\na new kat in @0xAlphaGEMs",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -37377,6 +37607,40 @@
         }
       ],
       "text": " Get Gremlin GetGremlin Uncensored models. Useful mischief. Local AI, agent tools & image/video creation. Your models. Your keys. Your gremlin.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "getpaid",
+      "account": "getpaidonbase",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-27T13:51:03+00:00",
+      "lastSeen": "2026-12-27T13:51:03+00:00",
+      "description": "Most tokens pay nobody. We pay holders. Built by @MaximeL101",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "getpaid",
+          "account": "getpaidonbase",
+          "alpha": "A佬",
+          "seenAt": "2026-12-27T13:51:03+00:00",
+          "messageId": "dodtwitterbot/45043",
+          "description": "Most tokens pay nobody. We pay holders. Built by @MaximeL101",
+          "text": "Most tokens pay nobody. We pay holders. Built by @MaximeL101"
+        }
+      ],
+      "text": " getpaid getpaidonbase Most tokens pay nobody. We pay holders. Built by @MaximeL101",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -40918,6 +41182,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Jiggies",
+      "account": "jiggieshq",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "CSR"
+      ],
+      "tgAlphas": [
+        "CSR"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-27T16:01:30+00:00",
+      "lastSeen": "2026-12-27T16:01:30+00:00",
+      "description": "Trade fragmented NFTs against Stocks, tokens, even other NFTs on @inkonchain\n\nTG: https://t.co/KZmrXmY9D8\n&#036;JIGGY: 0xBF781264EcB994889fb8aF25666D92d1A0b74188",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Jiggies",
+          "account": "jiggieshq",
+          "alpha": "CSR",
+          "seenAt": "2026-12-27T16:01:30+00:00",
+          "messageId": "dodtwitterbot/45065",
+          "description": "Trade fragmented NFTs against Stocks, tokens, even other NFTs on @inkonchain\n\nTG: https://t.co/KZmrXmY9D8\n&#036;JIGGY: 0xBF781264EcB994889fb8aF25666D92d1A0b74188",
+          "text": "Trade fragmented NFTs against Stocks, tokens, even other NFTs on @inkonchain\n\nTG: https://t.co/KZmrXmY9D8\n&#036;JIGGY: 0xBF781264EcB994889fb8aF25666D92d1A0b74188"
+        }
+      ],
+      "text": " Jiggies jiggieshq Trade fragmented NFTs against Stocks, tokens, even other NFTs on @inkonchain\n\nTG: https://t.co/KZmrXmY9D8\n&#036;JIGGY: 0xBF781264EcB994889fb8aF25666D92d1A0b74188",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Jimmy Song 송재준",
       "account": "jimmysong",
       "sources": [
@@ -41525,6 +41823,40 @@
         }
       ],
       "text": " Kimi Boy KimiBoyNFT Collector by occupation, degen in soul",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Kinetic Wallet",
+      "account": "kineticwalletHQ",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-27T12:58:30+00:00",
+      "lastSeen": "2026-12-27T12:58:30+00:00",
+      "description": "Kinetic wallet for @inkonchain . Living portfolio, verdict before you swap, clone shield, real exit liquidity. https://t.co/lcoGNYemK2",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Kinetic Wallet",
+          "account": "kineticwalletHQ",
+          "alpha": "A佬",
+          "seenAt": "2026-12-27T12:58:30+00:00",
+          "messageId": "dodtwitterbot/45026",
+          "description": "Kinetic wallet for @inkonchain . Living portfolio, verdict before you swap, clone shield, real exit liquidity. https://t.co/lcoGNYemK2",
+          "text": "Kinetic wallet for @inkonchain . Living portfolio, verdict before you swap, clone shield, real exit liquidity. https://t.co/lcoGNYemK2"
+        }
+      ],
+      "text": " Kinetic Wallet kineticwalletHQ Kinetic wallet for @inkonchain . Living portfolio, verdict before you swap, clone shield, real exit liquidity. https://t.co/lcoGNYemK2",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -42720,6 +43052,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Little Depths: Octlets",
+      "account": "Octlets",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "BTC alpha"
+      ],
+      "tgAlphas": [
+        "BTC alpha"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-27T16:07:56+00:00",
+      "lastSeen": "2026-12-27T16:07:56+00:00",
+      "description": "2,000 unique animated Octlets living beneath the waves on @inkonchain . 🐙\n\nDiscover Little Depths.\n\nCreated by @tubterfly",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Little Depths: Octlets",
+          "account": "Octlets",
+          "alpha": "BTC alpha",
+          "seenAt": "2026-12-27T16:07:56+00:00",
+          "messageId": "dodtwitterbot/45066",
+          "description": "2,000 unique animated Octlets living beneath the waves on @inkonchain . 🐙\n\nDiscover Little Depths.\n\nCreated by @tubterfly",
+          "text": "2,000 unique animated Octlets living beneath the waves on @inkonchain . 🐙\n\nDiscover Little Depths.\n\nCreated by @tubterfly"
+        }
+      ],
+      "text": " Little Depths: Octlets Octlets 2,000 unique animated Octlets living beneath the waves on @inkonchain . 🐙\n\nDiscover Little Depths.\n\nCreated by @tubterfly",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "LitVM",
       "account": "LitecoinVM",
       "sources": [
@@ -43565,6 +43931,40 @@
         }
       ],
       "text": " Mavria mavriaX Industrializing the physical infrastructure behind American AI.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Maxim Orlovsky",
+      "account": "dr_orlovsky",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "Skrchen666(钻石手伤心版 绝对纸手之人）"
+      ],
+      "tgAlphas": [
+        "Skrchen666(钻石手伤心版 绝对纸手之人）"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-27T08:09:09+00:00",
+      "lastSeen": "2026-12-27T08:09:09+00:00",
+      "description": "Ex Tenebrae sententia: sapiens dominabitur astris. Computer and neuro-scientist, cypherpunk, posthumanist. AI robotics, vertical progress. RGB creator",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Maxim Orlovsky",
+          "account": "dr_orlovsky",
+          "alpha": "Skrchen666(钻石手伤心版 绝对纸手之人）",
+          "seenAt": "2026-12-27T08:09:09+00:00",
+          "messageId": "dodtwitterbot/45003",
+          "description": "Ex Tenebrae sententia: sapiens dominabitur astris. Computer and neuro-scientist, cypherpunk, posthumanist. AI robotics, vertical progress. RGB creator",
+          "text": "Ex Tenebrae sententia: sapiens dominabitur astris. Computer and neuro-scientist, cypherpunk, posthumanist. AI robotics, vertical progress. RGB creator"
+        }
+      ],
+      "text": " Maxim Orlovsky dr_orlovsky Ex Tenebrae sententia: sapiens dominabitur astris. Computer and neuro-scientist, cypherpunk, posthumanist. AI robotics, vertical progress. RGB creator",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -49690,6 +50090,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "r0.",
+      "account": "r0computer",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "A佬"
+      ],
+      "tgAlphas": [
+        "A佬"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-27T13:26:37+00:00",
+      "lastSeen": "2026-12-27T13:26:37+00:00",
+      "description": "Verifiable privacy for AI. Every conversation sealed in hardware, every receipt anchored onchain on @base .",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "r0.",
+          "account": "r0computer",
+          "alpha": "A佬",
+          "seenAt": "2026-12-27T13:26:37+00:00",
+          "messageId": "dodtwitterbot/45034",
+          "description": "Verifiable privacy for AI. Every conversation sealed in hardware, every receipt anchored onchain on @base .",
+          "text": "Verifiable privacy for AI. Every conversation sealed in hardware, every receipt anchored onchain on @base ."
+        }
+      ],
+      "text": " r0. r0computer Verifiable privacy for AI. Every conversation sealed in hardware, every receipt anchored onchain on @base .",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Ra Protocol",
       "account": "ra_financial",
       "sources": [
@@ -49821,6 +50255,40 @@
         }
       ],
       "text": " raffy.eth adraffy p ^ ~p @ensdomains @chonksocietyNFT @gmcafeNFT",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Rahul Patni",
+      "account": "patnir",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-27T14:46:35+00:00",
+      "lastSeen": "2026-12-27T14:46:35+00:00",
+      "description": "Agents @base @coinbase",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Rahul Patni",
+          "account": "patnir",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-27T14:46:35+00:00",
+          "messageId": "dodtwitterbot/45049",
+          "description": "Agents @base @coinbase",
+          "text": "Agents @base @coinbase"
+        }
+      ],
+      "text": " Rahul Patni patnir Agents @base @coinbase",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -56898,40 +57366,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "vectbot",
-      "account": "vectbot",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "A佬"
-      ],
-      "tgAlphas": [
-        "A佬"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-27T06:51:55+00:00",
-      "lastSeen": "2026-12-27T06:51:55+00:00",
-      "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "vectbot",
-          "account": "vectbot",
-          "alpha": "A佬",
-          "seenAt": "2026-12-27T06:51:55+00:00",
-          "messageId": "dodtwitterbot/44998",
-          "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
-          "text": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv"
-        }
-      ],
-      "text": " vectbot vectbot Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
       "project": "Veil",
       "account": "Veilotc_",
       "sources": [
@@ -57641,6 +58075,40 @@
         }
       ],
       "text": " Xochi.fi xochi_fi The Agentic Dark Pool. Private Execution on Ethereum.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "XPORT",
+      "account": "xportfun",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zhiluo"
+      ],
+      "tgAlphas": [
+        "zhiluo"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-27T16:26:27+00:00",
+      "lastSeen": "2026-12-27T16:26:27+00:00",
+      "description": "launch + trade on x layer, straight from solana. no okb. no bridging yourself.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "XPORT",
+          "account": "xportfun",
+          "alpha": "zhiluo",
+          "seenAt": "2026-12-27T16:26:27+00:00",
+          "messageId": "dodtwitterbot/45069",
+          "description": "launch + trade on x layer, straight from solana. no okb. no bridging yourself.",
+          "text": "launch + trade on x layer, straight from solana. no okb. no bridging yourself."
+        }
+      ],
+      "text": " XPORT xportfun launch + trade on x layer, straight from solana. no okb. no bridging yourself.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -59665,6 +60133,26 @@
       "avatarUrl": ""
     },
     {
+      "project": "BUISB",
+      "x_account": "buisb_ai",
+      "total_mentions": 7,
+      "unique_alphas": 7,
+      "alphas": [
+        "A佬",
+        "daaaa",
+        "flaxsed",
+        "wake-wake",
+        "zhiluo",
+        "守拙",
+        "👑 tank"
+      ],
+      "description": "A launchpad for NEW way, build on @BNBCHAIN",
+      "first_seen_utc": "2026-12-09T15:13:19+00:00",
+      "last_seen_utc": "2026-12-27T08:23:26+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
       "project": "Globe",
       "x_account": "globemkts",
       "total_mentions": 7,
@@ -59857,25 +60345,6 @@
       "description": "First DEX and launchpad live on Elysium",
       "first_seen_utc": "2026-10-28T16:39:42+00:00",
       "last_seen_utc": "2026-11-02T11:33:23+00:00",
-      "status": "priority",
-      "avatarUrl": ""
-    },
-    {
-      "project": "BUISB",
-      "x_account": "buisb_ai",
-      "total_mentions": 6,
-      "unique_alphas": 6,
-      "alphas": [
-        "daaaa",
-        "flaxsed",
-        "wake-wake",
-        "zhiluo",
-        "守拙",
-        "👑 tank"
-      ],
-      "description": "A launchpad for CAS20, build on @BNBCHAIN",
-      "first_seen_utc": "2026-12-09T15:13:19+00:00",
-      "last_seen_utc": "2026-12-10T03:25:21+00:00",
       "status": "priority",
       "avatarUrl": ""
     },
@@ -61048,6 +61517,23 @@
       "description": "One launch a day. Sealed bids for 24h, one clearing price for everyone at the bell, liquidity locked 90 days. The daily auction desk on @LayerZero_Core",
       "first_seen_utc": "2026-11-15T04:37:34+00:00",
       "last_seen_utc": "2026-11-29T14:06:51+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Quadra",
+      "x_account": "quadracomputer",
+      "total_mentions": 4,
+      "unique_alphas": 4,
+      "alphas": [
+        "A佬",
+        "Skrchen666(钻石手伤心版 绝对纸手之人）",
+        "zac.eth",
+        "阿宏"
+      ],
+      "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
+      "first_seen_utc": "2026-12-21T03:46:11+00:00",
+      "last_seen_utc": "2026-12-27T14:45:42+00:00",
       "status": "priority",
       "avatarUrl": ""
     },
@@ -62613,22 +63099,6 @@
       "description": "Coming to Robinhood Chain Soon",
       "first_seen_utc": "2026-10-28T22:23:00+08:00",
       "last_seen_utc": "2026-10-28T22:51:00+08:00",
-      "status": "priority",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Quadra",
-      "x_account": "quadracomputer",
-      "total_mentions": 3,
-      "unique_alphas": 3,
-      "alphas": [
-        "A佬",
-        "Skrchen666(钻石手伤心版 绝对纸手之人）",
-        "阿宏"
-      ],
-      "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
-      "first_seen_utc": "2026-12-21T03:46:11+00:00",
-      "last_seen_utc": "2026-12-24T22:25:30+00:00",
       "status": "priority",
       "avatarUrl": ""
     },
@@ -66117,6 +66587,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "soby",
+      "x_account": "soby0x",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "发誓要做永赚大师",
+        "阿宏"
+      ],
+      "description": "Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers",
+      "first_seen_utc": "2026-12-27T11:30:20+00:00",
+      "last_seen_utc": "2026-12-27T13:16:57+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "SOLHUNT",
       "x_account": "SOLHUNTGAMES",
       "total_mentions": 2,
@@ -66567,6 +67052,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "UNIX",
+      "x_account": "unixlayer",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "A佬",
+        "zhiluo"
+      ],
+      "description": "Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0",
+      "first_seen_utc": "2026-12-27T07:56:18+00:00",
+      "last_seen_utc": "2026-12-27T12:36:38+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "UNTOLL",
       "x_account": "Untolling",
       "total_mentions": 2,
@@ -66578,6 +67078,21 @@
       "description": "Launch a token. Hire an agent crew. A v4 hook that gives a token a payroll. Building for Elysium.",
       "first_seen_utc": "2026-11-07T20:40:34+00:00",
       "last_seen_utc": "2026-11-08T06:29:00+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "vectbot",
+      "x_account": "vectbot",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "A佬",
+        "zhiluo"
+      ],
+      "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
+      "first_seen_utc": "2026-12-27T06:51:55+00:00",
+      "last_seen_utc": "2026-12-27T09:47:16+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -69805,6 +70320,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Deca | X Layer Launchpad",
+      "x_account": "decalaunchpad",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zhiluo"
+      ],
+      "description": "Building Deca, a launchpad on X Layer. Deca Launcher turns an X post into a draft you can edit.",
+      "first_seen_utc": "2026-12-27T15:22:34+00:00",
+      "last_seen_utc": "2026-12-27T15:22:34+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Deep Dive",
       "x_account": "inkdivers",
       "total_mentions": 1,
@@ -70067,6 +70596,20 @@
       "description": "Tokenizing &#036;70T of equities and RWAs. Principal BD @xStocksFi @krakenfx . 24/7 markets for anyone, anywhere. Survived 9/11, 2008 and every crash. Views my own.",
       "first_seen_utc": "2026-12-24T02:00:25+00:00",
       "last_seen_utc": "2026-12-24T02:00:25+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Elo's Kat",
+      "x_account": "CircleVang",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "axie beta | gamer | creator | web3\n\nNFTs, trading, ai-videos & whatever catches my eye\n\na new kat in @0xAlphaGEMs",
+      "first_seen_utc": "2026-12-27T09:52:33+00:00",
+      "last_seen_utc": "2026-12-27T09:52:33+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -71103,6 +71646,20 @@
       "description": "Uncensored models. Useful mischief. Local AI, agent tools & image/video creation. Your models. Your keys. Your gremlin.",
       "first_seen_utc": "2026-11-25T17:59:59+00:00",
       "last_seen_utc": "2026-11-25T17:59:59+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "getpaid",
+      "x_account": "getpaidonbase",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "Most tokens pay nobody. We pay holders. Built by @MaximeL101",
+      "first_seen_utc": "2026-12-27T13:51:03+00:00",
+      "last_seen_utc": "2026-12-27T13:51:03+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -72563,6 +73120,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Jiggies",
+      "x_account": "jiggieshq",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "CSR"
+      ],
+      "description": "Trade fragmented NFTs against Stocks, tokens, even other NFTs on @inkonchain\n\nTG: https://t.co/KZmrXmY9D8\n&#036;JIGGY: 0xBF781264EcB994889fb8aF25666D92d1A0b74188",
+      "first_seen_utc": "2026-12-27T16:01:30+00:00",
+      "last_seen_utc": "2026-12-27T16:01:30+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Jimmy Song 송재준",
       "x_account": "jimmysong",
       "total_mentions": 1,
@@ -72811,6 +73382,20 @@
       "description": "Collector by occupation, degen in soul",
       "first_seen_utc": "2026-12-21T10:26:40+00:00",
       "last_seen_utc": "2026-12-21T10:26:40+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Kinetic Wallet",
+      "x_account": "kineticwalletHQ",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "Kinetic wallet for @inkonchain . Living portfolio, verdict before you swap, clone shield, real exit liquidity. https://t.co/lcoGNYemK2",
+      "first_seen_utc": "2026-12-27T12:58:30+00:00",
+      "last_seen_utc": "2026-12-27T12:58:30+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -73305,6 +73890,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Little Depths: Octlets",
+      "x_account": "Octlets",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "BTC alpha"
+      ],
+      "description": "2,000 unique animated Octlets living beneath the waves on @inkonchain . 🐙\n\nDiscover Little Depths.\n\nCreated by @tubterfly",
+      "first_seen_utc": "2026-12-27T16:07:56+00:00",
+      "last_seen_utc": "2026-12-27T16:07:56+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "LitVM",
       "x_account": "LitecoinVM",
       "total_mentions": 1,
@@ -73651,6 +74250,20 @@
       "description": "Industrializing the physical infrastructure behind American AI.",
       "first_seen_utc": "2026-11-10T06:25:32+00:00",
       "last_seen_utc": "2026-11-10T06:25:32+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Maxim Orlovsky",
+      "x_account": "dr_orlovsky",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "Skrchen666(钻石手伤心版 绝对纸手之人）"
+      ],
+      "description": "Ex Tenebrae sententia: sapiens dominabitur astris. Computer and neuro-scientist, cypherpunk, posthumanist. AI robotics, vertical progress. RGB creator",
+      "first_seen_utc": "2026-12-27T08:09:09+00:00",
+      "last_seen_utc": "2026-12-27T08:09:09+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -76175,6 +76788,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "r0.",
+      "x_account": "r0computer",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "A佬"
+      ],
+      "description": "Verifiable privacy for AI. Every conversation sealed in hardware, every receipt anchored onchain on @base .",
+      "first_seen_utc": "2026-12-27T13:26:37+00:00",
+      "last_seen_utc": "2026-12-27T13:26:37+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Ra Protocol",
       "x_account": "ra_financial",
       "total_mentions": 1,
@@ -76227,6 +76854,20 @@
       "description": "p ^ ~p @ensdomains @chonksocietyNFT @gmcafeNFT",
       "first_seen_utc": "2026-12-22T10:13:09+00:00",
       "last_seen_utc": "2026-12-22T10:13:09+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Rahul Patni",
+      "x_account": "patnir",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "Agents @base @coinbase",
+      "first_seen_utc": "2026-12-27T14:46:35+00:00",
+      "last_seen_utc": "2026-12-27T14:46:35+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -79143,20 +79784,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "vectbot",
-      "x_account": "vectbot",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "A佬"
-      ],
-      "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
-      "first_seen_utc": "2026-12-27T06:51:55+00:00",
-      "last_seen_utc": "2026-12-27T06:51:55+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
       "project": "Veil",
       "x_account": "Veilotc_",
       "total_mentions": 1,
@@ -79447,6 +80074,20 @@
       "description": "The Agentic Dark Pool. Private Execution on Ethereum.",
       "first_seen_utc": "2026-11-02T18:46:51+00:00",
       "last_seen_utc": "2026-11-02T18:46:51+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "XPORT",
+      "x_account": "xportfun",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zhiluo"
+      ],
+      "description": "launch + trade on x layer, straight from solana. no okb. no bridging yourself.",
+      "first_seen_utc": "2026-12-27T16:26:27+00:00",
+      "last_seen_utc": "2026-12-27T16:26:27+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -80167,14 +80808,131 @@
   ],
   "daily": [
     {
-      "date": "2026-12-27",
-      "totalRows": 27,
-      "projectCount": 23,
-      "focusCount": 3,
-      "candidateCount": 20,
+      "date": "2026-12-28",
+      "totalRows": 3,
+      "projectCount": 3,
+      "focusCount": 0,
+      "candidateCount": 3,
       "crossSource": 0,
-      "newCount": 13,
-      "repeatCount": 10,
+      "newCount": 3,
+      "repeatCount": 0,
+      "projects": [
+        {
+          "project": "Jiggies",
+          "account": "jiggieshq",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "CSR"
+          ],
+          "tgAlphas": [
+            "CSR"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T16:01:30+00:00",
+          "lastSeen": "2026-12-27T16:01:30+00:00",
+          "description": "Trade fragmented NFTs against Stocks, tokens, even other NFTs on @inkonchain\n\nTG: https://t.co/KZmrXmY9D8\n&#036;JIGGY: 0xBF781264EcB994889fb8aF25666D92d1A0b74188",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Jiggies",
+              "account": "jiggieshq",
+              "alpha": "CSR",
+              "seenAt": "2026-12-27T16:01:30+00:00",
+              "messageId": "dodtwitterbot/45065",
+              "description": "Trade fragmented NFTs against Stocks, tokens, even other NFTs on @inkonchain\n\nTG: https://t.co/KZmrXmY9D8\n&#036;JIGGY: 0xBF781264EcB994889fb8aF25666D92d1A0b74188",
+              "text": "Trade fragmented NFTs against Stocks, tokens, even other NFTs on @inkonchain\n\nTG: https://t.co/KZmrXmY9D8\n&#036;JIGGY: 0xBF781264EcB994889fb8aF25666D92d1A0b74188"
+            }
+          ],
+          "text": " Jiggies jiggieshq Trade fragmented NFTs against Stocks, tokens, even other NFTs on @inkonchain\n\nTG: https://t.co/KZmrXmY9D8\n&#036;JIGGY: 0xBF781264EcB994889fb8aF25666D92d1A0b74188",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Little Depths: Octlets",
+          "account": "Octlets",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "BTC alpha"
+          ],
+          "tgAlphas": [
+            "BTC alpha"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T16:07:56+00:00",
+          "lastSeen": "2026-12-27T16:07:56+00:00",
+          "description": "2,000 unique animated Octlets living beneath the waves on @inkonchain . 🐙\n\nDiscover Little Depths.\n\nCreated by @tubterfly",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Little Depths: Octlets",
+              "account": "Octlets",
+              "alpha": "BTC alpha",
+              "seenAt": "2026-12-27T16:07:56+00:00",
+              "messageId": "dodtwitterbot/45066",
+              "description": "2,000 unique animated Octlets living beneath the waves on @inkonchain . 🐙\n\nDiscover Little Depths.\n\nCreated by @tubterfly",
+              "text": "2,000 unique animated Octlets living beneath the waves on @inkonchain . 🐙\n\nDiscover Little Depths.\n\nCreated by @tubterfly"
+            }
+          ],
+          "text": " Little Depths: Octlets Octlets 2,000 unique animated Octlets living beneath the waves on @inkonchain . 🐙\n\nDiscover Little Depths.\n\nCreated by @tubterfly",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "XPORT",
+          "account": "xportfun",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zhiluo"
+          ],
+          "tgAlphas": [
+            "zhiluo"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T16:26:27+00:00",
+          "lastSeen": "2026-12-27T16:26:27+00:00",
+          "description": "launch + trade on x layer, straight from solana. no okb. no bridging yourself.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "XPORT",
+              "account": "xportfun",
+              "alpha": "zhiluo",
+              "seenAt": "2026-12-27T16:26:27+00:00",
+              "messageId": "dodtwitterbot/45069",
+              "description": "launch + trade on x layer, straight from solana. no okb. no bridging yourself.",
+              "text": "launch + trade on x layer, straight from solana. no okb. no bridging yourself."
+            }
+          ],
+          "text": " XPORT xportfun launch + trade on x layer, straight from solana. no okb. no bridging yourself.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "totalRows": 41,
+      "projectCount": 34,
+      "focusCount": 6,
+      "candidateCount": 28,
+      "crossSource": 0,
+      "newCount": 22,
+      "repeatCount": 12,
       "projects": [
         {
           "project": "Honey Badger 🦡",
@@ -80330,6 +81088,147 @@
           "dayStatus": "new"
         },
         {
+          "project": "soby",
+          "account": "soby0x",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "发誓要做永赚大师",
+            "阿宏"
+          ],
+          "tgAlphas": [
+            "发誓要做永赚大师",
+            "阿宏"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-27T11:30:20+00:00",
+          "lastSeen": "2026-12-27T13:16:57+00:00",
+          "description": "Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "soby",
+              "account": "soby0x",
+              "alpha": "阿宏",
+              "seenAt": "2026-12-27T11:30:20+00:00",
+              "messageId": "dodtwitterbot/45016",
+              "description": "Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers",
+              "text": "Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers"
+            },
+            {
+              "source": "TG",
+              "project": "soby",
+              "account": "soby0x",
+              "alpha": "发誓要做永赚大师",
+              "seenAt": "2026-12-27T13:16:57+00:00",
+              "messageId": "dodtwitterbot/45028",
+              "description": "Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers",
+              "text": "Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers"
+            }
+          ],
+          "text": " soby soby0x Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers soby soby0x Partner @ Kimchi Fuji a venture studio and VC firm currently incubating @ripsterhq | Lord have Mercy on me | prev: founded @xai_games & @buttonxyz | 49ers",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "UNIX",
+          "account": "unixlayer",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬",
+            "zhiluo"
+          ],
+          "tgAlphas": [
+            "A佬",
+            "zhiluo"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-27T07:56:18+00:00",
+          "lastSeen": "2026-12-27T12:36:38+00:00",
+          "description": "Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "UNIX",
+              "account": "unixlayer",
+              "alpha": "zhiluo",
+              "seenAt": "2026-12-27T07:56:18+00:00",
+              "messageId": "dodtwitterbot/45002",
+              "description": "Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0",
+              "text": "Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0"
+            },
+            {
+              "source": "TG",
+              "project": "UNIX",
+              "account": "unixlayer",
+              "alpha": "A佬",
+              "seenAt": "2026-12-27T12:36:38+00:00",
+              "messageId": "dodtwitterbot/45023",
+              "description": "Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0",
+              "text": "Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0"
+            }
+          ],
+          "text": " UNIX unixlayer Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0 UNIX unixlayer Uniswap v4 hook launchpad on XLAYER, Every coin gets a Quantum Wall // launch xlayer coin via https://t.co/EcCvlap5Z0",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "vectbot",
+          "account": "vectbot",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬",
+            "zhiluo"
+          ],
+          "tgAlphas": [
+            "A佬",
+            "zhiluo"
+          ],
+          "xAlphas": [],
+          "mentions": 2,
+          "firstSeen": "2026-12-27T06:51:55+00:00",
+          "lastSeen": "2026-12-27T09:47:16+00:00",
+          "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "vectbot",
+              "account": "vectbot",
+              "alpha": "A佬",
+              "seenAt": "2026-12-27T06:51:55+00:00",
+              "messageId": "dodtwitterbot/44998",
+              "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
+              "text": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv"
+            },
+            {
+              "source": "TG",
+              "project": "vectbot",
+              "account": "vectbot",
+              "alpha": "zhiluo",
+              "seenAt": "2026-12-27T09:47:16+00:00",
+              "messageId": "dodtwitterbot/45006",
+              "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
+              "text": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv"
+            }
+          ],
+          "text": " vectbot vectbot Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv vectbot vectbot Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
+          "score": 4,
+          "displayTier": "focus",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "agentc20",
           "account": "agentc_20",
           "sources": [
@@ -80398,6 +81297,41 @@
           "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "new"
+        },
+        {
+          "project": "BUISB",
+          "account": "buisb_ai",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T08:23:26+00:00",
+          "lastSeen": "2026-12-27T08:23:26+00:00",
+          "description": "A launchpad for NEW way, build on @BNBCHAIN",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "BUISB",
+              "account": "buisb_ai",
+              "alpha": "A佬",
+              "seenAt": "2026-12-27T08:23:26+00:00",
+              "messageId": "dodtwitterbot/45004",
+              "description": "A launchpad for NEW way, build on @BNBCHAIN",
+              "text": "A launchpad for NEW way, build on @BNBCHAIN"
+            }
+          ],
+          "text": " BUISB buisb_ai A launchpad for NEW way, build on @BNBCHAIN",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
         },
         {
           "project": "contextbox",
@@ -80470,6 +81404,76 @@
           "dayStatus": "new"
         },
         {
+          "project": "Deca | X Layer Launchpad",
+          "account": "decalaunchpad",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zhiluo"
+          ],
+          "tgAlphas": [
+            "zhiluo"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T15:22:34+00:00",
+          "lastSeen": "2026-12-27T15:22:34+00:00",
+          "description": "Building Deca, a launchpad on X Layer. Deca Launcher turns an X post into a draft you can edit.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Deca | X Layer Launchpad",
+              "account": "decalaunchpad",
+              "alpha": "zhiluo",
+              "seenAt": "2026-12-27T15:22:34+00:00",
+              "messageId": "dodtwitterbot/45056",
+              "description": "Building Deca, a launchpad on X Layer. Deca Launcher turns an X post into a draft you can edit.",
+              "text": "Building Deca, a launchpad on X Layer. Deca Launcher turns an X post into a draft you can edit."
+            }
+          ],
+          "text": " Deca | X Layer Launchpad decalaunchpad Building Deca, a launchpad on X Layer. Deca Launcher turns an X post into a draft you can edit.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Elo's Kat",
+          "account": "CircleVang",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T09:52:33+00:00",
+          "lastSeen": "2026-12-27T09:52:33+00:00",
+          "description": "axie beta | gamer | creator | web3\n\nNFTs, trading, ai-videos & whatever catches my eye\n\na new kat in @0xAlphaGEMs",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Elo's Kat",
+              "account": "CircleVang",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-27T09:52:33+00:00",
+              "messageId": "dodtwitterbot/45007",
+              "description": "axie beta | gamer | creator | web3\n\nNFTs, trading, ai-videos & whatever catches my eye\n\na new kat in @0xAlphaGEMs",
+              "text": "axie beta | gamer | creator | web3\n\nNFTs, trading, ai-videos & whatever catches my eye\n\na new kat in @0xAlphaGEMs"
+            }
+          ],
+          "text": " Elo's Kat CircleVang axie beta | gamer | creator | web3\n\nNFTs, trading, ai-videos & whatever catches my eye\n\na new kat in @0xAlphaGEMs",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "Folester",
           "account": "FolesterX",
           "sources": [
@@ -80499,6 +81503,41 @@
             }
           ],
           "text": " Folester FolesterX Home of Tokenized NFTs. Launch Frames and trade them as tokens or 1/1 NFTs on @solana\nPowered by &#036;ANUL",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "getpaid",
+          "account": "getpaidonbase",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T13:51:03+00:00",
+          "lastSeen": "2026-12-27T13:51:03+00:00",
+          "description": "Most tokens pay nobody. We pay holders. Built by @MaximeL101",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "getpaid",
+              "account": "getpaidonbase",
+              "alpha": "A佬",
+              "seenAt": "2026-12-27T13:51:03+00:00",
+              "messageId": "dodtwitterbot/45043",
+              "description": "Most tokens pay nobody. We pay holders. Built by @MaximeL101",
+              "text": "Most tokens pay nobody. We pay holders. Built by @MaximeL101"
+            }
+          ],
+          "text": " getpaid getpaidonbase Most tokens pay nobody. We pay holders. Built by @MaximeL101",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -80643,6 +81682,76 @@
           "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "repeat"
+        },
+        {
+          "project": "Kinetic Wallet",
+          "account": "kineticwalletHQ",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T12:58:30+00:00",
+          "lastSeen": "2026-12-27T12:58:30+00:00",
+          "description": "Kinetic wallet for @inkonchain . Living portfolio, verdict before you swap, clone shield, real exit liquidity. https://t.co/lcoGNYemK2",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Kinetic Wallet",
+              "account": "kineticwalletHQ",
+              "alpha": "A佬",
+              "seenAt": "2026-12-27T12:58:30+00:00",
+              "messageId": "dodtwitterbot/45026",
+              "description": "Kinetic wallet for @inkonchain . Living portfolio, verdict before you swap, clone shield, real exit liquidity. https://t.co/lcoGNYemK2",
+              "text": "Kinetic wallet for @inkonchain . Living portfolio, verdict before you swap, clone shield, real exit liquidity. https://t.co/lcoGNYemK2"
+            }
+          ],
+          "text": " Kinetic Wallet kineticwalletHQ Kinetic wallet for @inkonchain . Living portfolio, verdict before you swap, clone shield, real exit liquidity. https://t.co/lcoGNYemK2",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Maxim Orlovsky",
+          "account": "dr_orlovsky",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "Skrchen666(钻石手伤心版 绝对纸手之人）"
+          ],
+          "tgAlphas": [
+            "Skrchen666(钻石手伤心版 绝对纸手之人）"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T08:09:09+00:00",
+          "lastSeen": "2026-12-27T08:09:09+00:00",
+          "description": "Ex Tenebrae sententia: sapiens dominabitur astris. Computer and neuro-scientist, cypherpunk, posthumanist. AI robotics, vertical progress. RGB creator",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Maxim Orlovsky",
+              "account": "dr_orlovsky",
+              "alpha": "Skrchen666(钻石手伤心版 绝对纸手之人）",
+              "seenAt": "2026-12-27T08:09:09+00:00",
+              "messageId": "dodtwitterbot/45003",
+              "description": "Ex Tenebrae sententia: sapiens dominabitur astris. Computer and neuro-scientist, cypherpunk, posthumanist. AI robotics, vertical progress. RGB creator",
+              "text": "Ex Tenebrae sententia: sapiens dominabitur astris. Computer and neuro-scientist, cypherpunk, posthumanist. AI robotics, vertical progress. RGB creator"
+            }
+          ],
+          "text": " Maxim Orlovsky dr_orlovsky Ex Tenebrae sententia: sapiens dominabitur astris. Computer and neuro-scientist, cypherpunk, posthumanist. AI robotics, vertical progress. RGB creator",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
         },
         {
           "project": "OKX Wallet",
@@ -80814,6 +81923,111 @@
             }
           ],
           "text": " QNFTV QNFTV_ Your digital art collection, now on almost any TV. Coming soon.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Quadra",
+          "account": "quadracomputer",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T14:45:42+00:00",
+          "lastSeen": "2026-12-27T14:45:42+00:00",
+          "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Quadra",
+              "account": "quadracomputer",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-27T14:45:42+00:00",
+              "messageId": "dodtwitterbot/45048",
+              "description": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
+              "text": "trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f"
+            }
+          ],
+          "text": " Quadra quadracomputer trade, launch & earn stocks on @base , for humans and AI Agent\n\n0xb200000000000000000000bdb78b7b145fb15d7f",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "r0.",
+          "account": "r0computer",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "A佬"
+          ],
+          "tgAlphas": [
+            "A佬"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T13:26:37+00:00",
+          "lastSeen": "2026-12-27T13:26:37+00:00",
+          "description": "Verifiable privacy for AI. Every conversation sealed in hardware, every receipt anchored onchain on @base .",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "r0.",
+              "account": "r0computer",
+              "alpha": "A佬",
+              "seenAt": "2026-12-27T13:26:37+00:00",
+              "messageId": "dodtwitterbot/45034",
+              "description": "Verifiable privacy for AI. Every conversation sealed in hardware, every receipt anchored onchain on @base .",
+              "text": "Verifiable privacy for AI. Every conversation sealed in hardware, every receipt anchored onchain on @base ."
+            }
+          ],
+          "text": " r0. r0computer Verifiable privacy for AI. Every conversation sealed in hardware, every receipt anchored onchain on @base .",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Rahul Patni",
+          "account": "patnir",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-27T14:46:35+00:00",
+          "lastSeen": "2026-12-27T14:46:35+00:00",
+          "description": "Agents @base @coinbase",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Rahul Patni",
+              "account": "patnir",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-27T14:46:35+00:00",
+              "messageId": "dodtwitterbot/45049",
+              "description": "Agents @base @coinbase",
+              "text": "Agents @base @coinbase"
+            }
+          ],
+          "text": " Rahul Patni patnir Agents @base @coinbase",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -80993,41 +82207,6 @@
           "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "repeat"
-        },
-        {
-          "project": "vectbot",
-          "account": "vectbot",
-          "sources": [
-            "TG"
-          ],
-          "alphas": [
-            "A佬"
-          ],
-          "tgAlphas": [
-            "A佬"
-          ],
-          "xAlphas": [],
-          "mentions": 1,
-          "firstSeen": "2026-12-27T06:51:55+00:00",
-          "lastSeen": "2026-12-27T06:51:55+00:00",
-          "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
-          "rows": [
-            {
-              "source": "TG",
-              "project": "vectbot",
-              "account": "vectbot",
-              "alpha": "A佬",
-              "seenAt": "2026-12-27T06:51:55+00:00",
-              "messageId": "dodtwitterbot/44998",
-              "description": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
-              "text": "Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv"
-            }
-          ],
-          "text": " vectbot vectbot Launch a token with a single tweet. Just tag @vectbot with your token name. Built on X Layer via VECT. Explore every launch at https://t.co/Ju8GKtMJBv",
-          "score": 2,
-          "displayTier": "candidate",
-          "avatarUrl": "",
-          "dayStatus": "new"
         }
       ]
     },
@@ -153708,779 +154887,784 @@
   ],
   "reports": [
     {
+      "file": "2026-12-27-1641-telegram-update.md",
+      "title": "2026-12-27-1641-telegram-update",
+      "updatedAt": "2026-12-27T16:41:15.846Z"
+    },
+    {
       "file": "2026-12-27-0752-telegram-update.md",
       "title": "2026-12-27-0752-telegram-update",
-      "updatedAt": "2026-12-27T07:52:09.547Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-27-0103-telegram-update.md",
       "title": "2026-12-27-0103-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.180Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-26-2106-telegram-update.md",
       "title": "2026-12-26-2106-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.180Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-26-1556-telegram-update.md",
       "title": "2026-12-26-1556-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.180Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-26-0751-telegram-update.md",
       "title": "2026-12-26-0751-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.180Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-25-2213-telegram-update.md",
       "title": "2026-12-25-2213-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.180Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-25-1654-telegram-update.md",
       "title": "2026-12-25-1654-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.180Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-25-0812-telegram-update.md",
       "title": "2026-12-25-0812-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.180Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-24-2214-telegram-update.md",
       "title": "2026-12-24-2214-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-24-1652-telegram-update.md",
       "title": "2026-12-24-1652-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-24-0756-telegram-update.md",
       "title": "2026-12-24-0756-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-23-2218-telegram-update.md",
       "title": "2026-12-23-2218-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-23-1654-telegram-update.md",
       "title": "2026-12-23-1654-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-23-0756-telegram-update.md",
       "title": "2026-12-23-0756-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-23-0148-telegram-update.md",
       "title": "2026-12-23-0148-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-22-2003-telegram-update.md",
       "title": "2026-12-22-2003-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.511Z"
     },
     {
       "file": "2026-12-22-1300-telegram-update.md",
       "title": "2026-12-22-1300-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-22-0254-telegram-update.md",
       "title": "2026-12-22-0254-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-21-1933-telegram-update.md",
       "title": "2026-12-21-1933-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-21-0757-telegram-update.md",
       "title": "2026-12-21-0757-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-20-2048-telegram-update.md",
       "title": "2026-12-20-2048-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-20-1528-telegram-update.md",
       "title": "2026-12-20-1528-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-20-0710-telegram-update.md",
       "title": "2026-12-20-0710-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-19-2036-telegram-update.md",
       "title": "2026-12-19-2036-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-19-1513-telegram-update.md",
       "title": "2026-12-19-1513-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-18-2119-telegram-update.md",
       "title": "2026-12-18-2119-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-18-1557-telegram-update.md",
       "title": "2026-12-18-1557-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-18-0102-telegram-update.md",
       "title": "2026-12-18-0102-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-17-2132-telegram-update.md",
       "title": "2026-12-17-2132-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-17-1607-telegram-update.md",
       "title": "2026-12-17-1607-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-17-0759-telegram-update.md",
       "title": "2026-12-17-0759-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-17-0157-telegram-update.md",
       "title": "2026-12-17-0157-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-16-1941-telegram-update.md",
       "title": "2026-12-16-1941-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-16-0649-telegram-update.md",
       "title": "2026-12-16-0649-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-15-1330-telegram-update.md",
       "title": "2026-12-15-1330-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-14-1625-telegram-update.md",
       "title": "2026-12-14-1625-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-14-0124-telegram-update.md",
       "title": "2026-12-14-0124-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-13-0918-telegram-update.md",
       "title": "2026-12-13-0918-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-12-2106-telegram-update.md",
       "title": "2026-12-12-2106-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.179Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-12-0255-telegram-update.md",
       "title": "2026-12-12-0255-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-11-0650-telegram-update.md",
       "title": "2026-12-11-0650-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-10-1000-telegram-update.md",
       "title": "2026-12-10-1000-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-09-1929-telegram-update.md",
       "title": "2026-12-09-1929-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-09-0255-telegram-update.md",
       "title": "2026-12-09-0255-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-08-1715-telegram-update.md",
       "title": "2026-12-08-1715-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-08-0548-telegram-update.md",
       "title": "2026-12-08-0548-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-07-1736-telegram-update.md",
       "title": "2026-12-07-1736-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-07-0255-telegram-update.md",
       "title": "2026-12-07-0255-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-06-1819-telegram-update.md",
       "title": "2026-12-06-1819-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-06-0930-telegram-update.md",
       "title": "2026-12-06-0930-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-05-2329-telegram-update.md",
       "title": "2026-12-05-2329-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-05-1445-telegram-update.md",
       "title": "2026-12-05-1445-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-05-0310-telegram-update.md",
       "title": "2026-12-05-0310-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-04-1827-telegram-update.md",
       "title": "2026-12-04-1827-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-04-0825-telegram-update.md",
       "title": "2026-12-04-0825-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-03-1205-telegram-update.md",
       "title": "2026-12-03-1205-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-02-0719-telegram-update.md",
       "title": "2026-12-02-0719-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-12-01-0756-telegram-update.md",
       "title": "2026-12-01-0756-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.510Z"
     },
     {
       "file": "2026-11-30-1728-telegram-update.md",
       "title": "2026-11-30-1728-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-30-0259-telegram-update.md",
       "title": "2026-11-30-0259-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-29-1820-telegram-update.md",
       "title": "2026-11-29-1820-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-29-0931-telegram-update.md",
       "title": "2026-11-29-0931-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.178Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.177Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-12-27T07:52:02.176Z"
+      "updatedAt": "2026-12-27T16:41:12.509Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-12-27T07:52:02.175Z"
+      "updatedAt": "2026-12-27T16:41:12.507Z"
     }
   ]
 }
