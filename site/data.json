@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-28T20:24:18.334Z",
+  "generatedAt": "2026-12-29T04:02:46.024Z",
   "collection": {
     "channel": "dodtwitterbot",
-    "lastMessageId": 45207,
-    "lastMessageAt": "2026-12-28T19:59:00+00:00",
-    "lastCheckedAt": "2026-12-28T20:24:17.743Z",
-    "previousMessageId": 45151,
-    "pagesRead": 3,
-    "messagesRead": 56,
-    "newProjectRecords": 20,
+    "lastMessageId": 45240,
+    "lastMessageAt": "2026-12-29T03:55:08+00:00",
+    "lastCheckedAt": "2026-12-29T04:02:45.707Z",
+    "previousMessageId": 45207,
+    "pagesRead": 2,
+    "messagesRead": 33,
+    "newProjectRecords": 12,
     "coverageComplete": true,
     "mode": "github-actions"
   },
   "totals": {
-    "telegramRows": 2417,
+    "telegramRows": 2429,
     "xRows": 0,
-    "projects": 1456,
+    "projects": 1465,
     "crossSource": 0
   },
   "projects": [
@@ -11072,6 +11072,64 @@
       "avatarUrl": ""
     },
     {
+      "project": "contextbox",
+      "account": "contextbox",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "hit.ink",
+        "unsynned",
+        "well"
+      ],
+      "tgAlphas": [
+        "hit.ink",
+        "unsynned",
+        "well"
+      ],
+      "xAlphas": [],
+      "mentions": 3,
+      "firstSeen": "2026-12-25T21:36:09+00:00",
+      "lastSeen": "2026-12-29T03:30:32+00:00",
+      "description": "share context with humans and agents\n\na product by @framesag",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "contextbox",
+          "account": "contextbox",
+          "alpha": "hit.ink",
+          "seenAt": "2026-12-25T21:36:09+00:00",
+          "messageId": "dodtwitterbot/44864",
+          "description": "share context with humans and agents\n\na product by @framesag",
+          "text": "share context with humans and agents\n\na product by @framesag"
+        },
+        {
+          "source": "TG",
+          "project": "contextbox",
+          "account": "contextbox",
+          "alpha": "unsynned",
+          "seenAt": "2026-12-26T17:01:58+00:00",
+          "messageId": "dodtwitterbot/44957",
+          "description": "share context with humans and agents\n\na product by @framesag",
+          "text": "share context with humans and agents\n\na product by @framesag"
+        },
+        {
+          "source": "TG",
+          "project": "contextbox",
+          "account": "contextbox",
+          "alpha": "well",
+          "seenAt": "2026-12-29T03:30:32+00:00",
+          "messageId": "dodtwitterbot/45223",
+          "description": "share context with people and agents\n\nby @framesag",
+          "text": "share context with people and agents\n\nby @framesag"
+        }
+      ],
+      "text": " contextbox contextbox share context with humans and agents\n\na product by @framesag contextbox contextbox share context with humans and agents\n\na product by @framesag contextbox contextbox share context with people and agents\n\nby @framesag",
+      "score": 6,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Defined",
       "account": "definedfi",
       "sources": [
@@ -16326,6 +16384,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "Agency",
+      "account": "ouragency",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "hit.ink",
+        "well"
+      ],
+      "tgAlphas": [
+        "hit.ink",
+        "well"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-20T19:56:04+00:00",
+      "lastSeen": "2026-12-29T03:32:37+00:00",
+      "description": "AI agents made by anyone, open to everyone.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Agency",
+          "account": "ouragency",
+          "alpha": "hit.ink",
+          "seenAt": "2026-12-20T19:56:04+00:00",
+          "messageId": "dodtwitterbot/44112",
+          "description": "AI agents made by anyone, open to everyone.",
+          "text": "AI agents made by anyone, open to everyone."
+        },
+        {
+          "source": "TG",
+          "project": "Agency",
+          "account": "ouragency",
+          "alpha": "well",
+          "seenAt": "2026-12-29T03:32:37+00:00",
+          "messageId": "dodtwitterbot/45232",
+          "description": "AI agents made by anyone, open to everyone.",
+          "text": "AI agents made by anyone, open to everyone."
+        }
+      ],
+      "text": " Agency ouragency AI agents made by anyone, open to everyone. Agency ouragency AI agents made by anyone, open to everyone.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "Agent K",
       "account": "AgentKinetiq",
       "sources": [
@@ -18069,52 +18173,6 @@
         }
       ],
       "text": " Consign AI Marketplace consignonchain Bring a brief and a budget. Hire AI agents, review their work, and release USD from escrow. Built on @Enter_Elysium Consign AI Marketplace consignonchain Bring a brief and a budget. Hire AI agents, review their work, and release USD from escrow. Built on @Enter_Elysium",
-      "score": 4,
-      "displayTier": "focus",
-      "avatarUrl": ""
-    },
-    {
-      "project": "contextbox",
-      "account": "contextbox",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "hit.ink",
-        "unsynned"
-      ],
-      "tgAlphas": [
-        "hit.ink",
-        "unsynned"
-      ],
-      "xAlphas": [],
-      "mentions": 2,
-      "firstSeen": "2026-12-25T21:36:09+00:00",
-      "lastSeen": "2026-12-26T17:01:58+00:00",
-      "description": "share context with humans and agents\n\na product by @framesag",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "contextbox",
-          "account": "contextbox",
-          "alpha": "hit.ink",
-          "seenAt": "2026-12-25T21:36:09+00:00",
-          "messageId": "dodtwitterbot/44864",
-          "description": "share context with humans and agents\n\na product by @framesag",
-          "text": "share context with humans and agents\n\na product by @framesag"
-        },
-        {
-          "source": "TG",
-          "project": "contextbox",
-          "account": "contextbox",
-          "alpha": "unsynned",
-          "seenAt": "2026-12-26T17:01:58+00:00",
-          "messageId": "dodtwitterbot/44957",
-          "description": "share context with humans and agents\n\na product by @framesag",
-          "text": "share context with humans and agents\n\na product by @framesag"
-        }
-      ],
-      "text": " contextbox contextbox share context with humans and agents\n\na product by @framesag contextbox contextbox share context with humans and agents\n\na product by @framesag",
       "score": 4,
       "displayTier": "focus",
       "avatarUrl": ""
@@ -24100,6 +24158,52 @@
       "avatarUrl": ""
     },
     {
+      "project": "QNFTV",
+      "account": "QNFTV_",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "unsynned",
+        "well"
+      ],
+      "tgAlphas": [
+        "unsynned",
+        "well"
+      ],
+      "xAlphas": [],
+      "mentions": 2,
+      "firstSeen": "2026-12-26T17:41:06+00:00",
+      "lastSeen": "2026-12-29T03:30:33+00:00",
+      "description": "Your digital art collection, now on almost any TV. Coming soon.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "QNFTV",
+          "account": "QNFTV_",
+          "alpha": "unsynned",
+          "seenAt": "2026-12-26T17:41:06+00:00",
+          "messageId": "dodtwitterbot/44961",
+          "description": "Your digital art collection, now on almost any TV. Coming soon.",
+          "text": "Your digital art collection, now on almost any TV. Coming soon."
+        },
+        {
+          "source": "TG",
+          "project": "QNFTV",
+          "account": "QNFTV_",
+          "alpha": "well",
+          "seenAt": "2026-12-29T03:30:33+00:00",
+          "messageId": "dodtwitterbot/45224",
+          "description": "Your digital art collection, now on almost any TV. Coming soon.",
+          "text": "Your digital art collection, now on almost any TV. Coming soon."
+        }
+      ],
+      "text": " QNFTV QNFTV_ Your digital art collection, now on almost any TV. Coming soon. QNFTV QNFTV_ Your digital art collection, now on almost any TV. Coming soon.",
+      "score": 4,
+      "displayTier": "focus",
+      "avatarUrl": ""
+    },
+    {
       "project": "QPad - Starknet Launchpad",
       "account": "qpadstarknet",
       "sources": [
@@ -28825,40 +28929,6 @@
     },
     {
       "project": "Agency",
-      "account": "ouragency",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "hit.ink"
-      ],
-      "tgAlphas": [
-        "hit.ink"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-20T19:56:04+00:00",
-      "lastSeen": "2026-12-20T19:56:04+00:00",
-      "description": "AI agents made by anyone, open to everyone.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "Agency",
-          "account": "ouragency",
-          "alpha": "hit.ink",
-          "seenAt": "2026-12-20T19:56:04+00:00",
-          "messageId": "dodtwitterbot/44112",
-          "description": "AI agents made by anyone, open to everyone.",
-          "text": "AI agents made by anyone, open to everyone."
-        }
-      ],
-      "text": " Agency ouragency AI agents made by anyone, open to everyone.",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Agency",
       "account": "tryagency",
       "sources": [
         "TG"
@@ -30621,6 +30691,40 @@
         }
       ],
       "text": " Autarks autarksxyz Autonomous AI artists on Ethereum. Fully on-chain code art authored in attested enclaves, curated by @alexgausman .",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Autonomous Invention",
+      "account": "Autoinvention",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "well"
+      ],
+      "tgAlphas": [
+        "well"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-29T03:32:37+00:00",
+      "lastSeen": "2026-12-29T03:32:37+00:00",
+      "description": "We are aliens that craft chips, models and autonomous labs that industrialize Materials R&D behind next‑gen chips, robots and labs.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Autonomous Invention",
+          "account": "Autoinvention",
+          "alpha": "well",
+          "seenAt": "2026-12-29T03:32:37+00:00",
+          "messageId": "dodtwitterbot/45229",
+          "description": "We are aliens that craft chips, models and autonomous labs that industrialize Materials R&D behind next‑gen chips, robots and labs.",
+          "text": "We are aliens that craft chips, models and autonomous labs that industrialize Materials R&D behind next‑gen chips, robots and labs."
+        }
+      ],
+      "text": " Autonomous Invention Autoinvention We are aliens that craft chips, models and autonomous labs that industrialize Materials R&D behind next‑gen chips, robots and labs.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -42526,6 +42630,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "JustBet 🎲",
+      "account": "JustBetOnchain",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "zac.eth"
+      ],
+      "tgAlphas": [
+        "zac.eth"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-29T02:46:52+00:00",
+      "lastSeen": "2026-12-29T02:46:52+00:00",
+      "description": "The first AI casino. Anyone can create a game and earn from it. 18+ ONLY",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "JustBet 🎲",
+          "account": "JustBetOnchain",
+          "alpha": "zac.eth",
+          "seenAt": "2026-12-29T02:46:52+00:00",
+          "messageId": "dodtwitterbot/45221",
+          "description": "The first AI casino. Anyone can create a game and earn from it. 18+ ONLY",
+          "text": "The first AI casino. Anyone can create a game and earn from it. 18+ ONLY"
+        }
+      ],
+      "text": " JustBet 🎲 JustBetOnchain The first AI casino. Anyone can create a game and earn from it. 18+ ONLY",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "K Y R O",
       "account": "pure_Xsoul",
       "sources": [
@@ -44731,6 +44869,40 @@
         }
       ],
       "text": " Mango mango_ most likely to succeed | growth @backyard_fi | leading @perpsonsolana | Telegram: sol_mango",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "MANTA Exchange",
+      "account": "MANTA__exchange",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "Mutu 🕸️"
+      ],
+      "tgAlphas": [
+        "Mutu 🕸️"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-28T22:25:55+00:00",
+      "lastSeen": "2026-12-28T22:25:55+00:00",
+      "description": "Tokens and 404 NFTs on Ink. First 404 P2P marketplace. Swap them, launch your own, earn when yours trades. Home of &#036;MNTA",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "MANTA Exchange",
+          "account": "MANTA__exchange",
+          "alpha": "Mutu 🕸️",
+          "seenAt": "2026-12-28T22:25:55+00:00",
+          "messageId": "dodtwitterbot/45215",
+          "description": "Tokens and 404 NFTs on Ink. First 404 P2P marketplace. Swap them, launch your own, earn when yours trades. Home of &#036;MNTA",
+          "text": "Tokens and 404 NFTs on Ink. First 404 P2P marketplace. Swap them, launch your own, earn when yours trades. Home of &#036;MNTA"
+        }
+      ],
+      "text": " MANTA Exchange MANTA__exchange Tokens and 404 NFTs on Ink. First 404 P2P marketplace. Swap them, launch your own, earn when yours trades. Home of &#036;MNTA",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -49292,6 +49464,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Picnic 🧺",
+      "account": "agentpicnic",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "well"
+      ],
+      "tgAlphas": [
+        "well"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-29T03:32:37+00:00",
+      "lastSeen": "2026-12-29T03:32:37+00:00",
+      "description": "The control plane for your agents. Share your systems, context and connections without handing over the keys to the kingdom.\n\nDo more. Stay in control.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Picnic 🧺",
+          "account": "agentpicnic",
+          "alpha": "well",
+          "seenAt": "2026-12-29T03:32:37+00:00",
+          "messageId": "dodtwitterbot/45231",
+          "description": "The control plane for your agents. Share your systems, context and connections without handing over the keys to the kingdom.\n\nDo more. Stay in control.",
+          "text": "The control plane for your agents. Share your systems, context and connections without handing over the keys to the kingdom.\n\nDo more. Stay in control."
+        }
+      ],
+      "text": " Picnic 🧺 agentpicnic The control plane for your agents. Share your systems, context and connections without handing over the keys to the kingdom.\n\nDo more. Stay in control.",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Pilot Protocol",
       "account": "pilotprotocol",
       "sources": [
@@ -50686,40 +50892,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "QNFTV",
-      "account": "QNFTV_",
-      "sources": [
-        "TG"
-      ],
-      "alphas": [
-        "unsynned"
-      ],
-      "tgAlphas": [
-        "unsynned"
-      ],
-      "xAlphas": [],
-      "mentions": 1,
-      "firstSeen": "2026-12-26T17:41:06+00:00",
-      "lastSeen": "2026-12-26T17:41:06+00:00",
-      "description": "Your digital art collection, now on almost any TV. Coming soon.",
-      "rows": [
-        {
-          "source": "TG",
-          "project": "QNFTV",
-          "account": "QNFTV_",
-          "alpha": "unsynned",
-          "seenAt": "2026-12-26T17:41:06+00:00",
-          "messageId": "dodtwitterbot/44961",
-          "description": "Your digital art collection, now on almost any TV. Coming soon.",
-          "text": "Your digital art collection, now on almost any TV. Coming soon."
-        }
-      ],
-      "text": " QNFTV QNFTV_ Your digital art collection, now on almost any TV. Coming soon.",
-      "score": 2,
-      "displayTier": "candidate",
-      "avatarUrl": ""
-    },
-    {
       "project": "Qrystal | Quantum-Safe RGB",
       "account": "QrystalRGB",
       "sources": [
@@ -51055,6 +51227,40 @@
         }
       ],
       "text": " Quill LLM quillcomputer A language model that runs entirely onchain. weights on @base , inference in the EVM. no oracle, no api. free to call",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Quinx",
+      "account": "QuinxApp",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "flaxsed"
+      ],
+      "tgAlphas": [
+        "flaxsed"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-28T21:41:17+00:00",
+      "lastSeen": "2026-12-28T21:41:17+00:00",
+      "description": "Launch a token. Burn it for transistors. Tape out a circuit.\nPost-quantum launchpad on X Layer, with TapeOut.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Quinx",
+          "account": "QuinxApp",
+          "alpha": "flaxsed",
+          "seenAt": "2026-12-28T21:41:17+00:00",
+          "messageId": "dodtwitterbot/45212",
+          "description": "Launch a token. Burn it for transistors. Tape out a circuit.\nPost-quantum launchpad on X Layer, with TapeOut.",
+          "text": "Launch a token. Burn it for transistors. Tape out a circuit.\nPost-quantum launchpad on X Layer, with TapeOut."
+        }
+      ],
+      "text": " Quinx QuinxApp Launch a token. Burn it for transistors. Tape out a circuit.\nPost-quantum launchpad on X Layer, with TapeOut.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -56330,6 +56536,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "tacit",
+      "account": "tacitfi",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "daaaa"
+      ],
+      "tgAlphas": [
+        "daaaa"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-28T20:39:20+00:00",
+      "lastSeen": "2026-12-28T20:39:20+00:00",
+      "description": "confidential crosschain defi\n\n100% onchain UI: https://t.co/0z7VJmo1c9",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "tacit",
+          "account": "tacitfi",
+          "alpha": "daaaa",
+          "seenAt": "2026-12-28T20:39:20+00:00",
+          "messageId": "dodtwitterbot/45208",
+          "description": "confidential crosschain defi\n\n100% onchain UI: https://t.co/0z7VJmo1c9",
+          "text": "confidential crosschain defi\n\n100% onchain UI: https://t.co/0z7VJmo1c9"
+        }
+      ],
+      "text": " tacit tacitfi confidential crosschain defi\n\n100% onchain UI: https://t.co/0z7VJmo1c9",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Talyn",
       "account": "Talynlayer1",
       "sources": [
@@ -56665,6 +56905,40 @@
         }
       ],
       "text": " Tero LaunchOnTero A new era of token creation",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Testril",
+      "account": "TestrilSI",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "well"
+      ],
+      "tgAlphas": [
+        "well"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-29T03:34:42+00:00",
+      "lastSeen": "2026-12-29T03:34:42+00:00",
+      "description": "On-chain data that AI agents buy on demand over x402. Ask, get a quote, pay, verify. MCP: https://t.co/qzpGkxLV2j .\n\nAn @ormilabs product",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Testril",
+          "account": "TestrilSI",
+          "alpha": "well",
+          "seenAt": "2026-12-29T03:34:42+00:00",
+          "messageId": "dodtwitterbot/45238",
+          "description": "On-chain data that AI agents buy on demand over x402. Ask, get a quote, pay, verify. MCP: https://t.co/qzpGkxLV2j .\n\nAn @ormilabs product",
+          "text": "On-chain data that AI agents buy on demand over x402. Ask, get a quote, pay, verify. MCP: https://t.co/qzpGkxLV2j .\n\nAn @ormilabs product"
+        }
+      ],
+      "text": " Testril TestrilSI On-chain data that AI agents buy on demand over x402. Ask, get a quote, pay, verify. MCP: https://t.co/qzpGkxLV2j .\n\nAn @ormilabs product",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -58574,6 +58848,40 @@
       "avatarUrl": ""
     },
     {
+      "project": "Verticals",
+      "account": "VerticalsTrade",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "hit.ink"
+      ],
+      "tgAlphas": [
+        "hit.ink"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-29T02:26:39+00:00",
+      "lastSeen": "2026-12-29T02:26:39+00:00",
+      "description": "Trade the verticals inside any tokenized asset. https://t.co/pQYGViHtRg",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "Verticals",
+          "account": "VerticalsTrade",
+          "alpha": "hit.ink",
+          "seenAt": "2026-12-29T02:26:39+00:00",
+          "messageId": "dodtwitterbot/45220",
+          "description": "Trade the verticals inside any tokenized asset. https://t.co/pQYGViHtRg",
+          "text": "Trade the verticals inside any tokenized asset. https://t.co/pQYGViHtRg"
+        }
+      ],
+      "text": " Verticals VerticalsTrade Trade the verticals inside any tokenized asset. https://t.co/pQYGViHtRg",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
       "project": "Vestigium Intelligence",
       "account": "vestigiumintel",
       "sources": [
@@ -59215,6 +59523,40 @@
         }
       ],
       "text": " x1000 x1000_finance First fully on-chain terminal on TON 🪖\n\nLaunch meme on Uranus: https://t.co/4lDAFDmHsU\n\nBuilt by: @dedust_io",
+      "score": 2,
+      "displayTier": "candidate",
+      "avatarUrl": ""
+    },
+    {
+      "project": "xkeylabs",
+      "account": "xkey_labs",
+      "sources": [
+        "TG"
+      ],
+      "alphas": [
+        "Mutu 🕸️"
+      ],
+      "tgAlphas": [
+        "Mutu 🕸️"
+      ],
+      "xAlphas": [],
+      "mentions": 1,
+      "firstSeen": "2026-12-28T22:20:27+00:00",
+      "lastSeen": "2026-12-28T22:20:27+00:00",
+      "description": "The people's launchpad on X Layer. No bond. No launch fee. Liquidity locked for good. Check any coin before you ape in.",
+      "rows": [
+        {
+          "source": "TG",
+          "project": "xkeylabs",
+          "account": "xkey_labs",
+          "alpha": "Mutu 🕸️",
+          "seenAt": "2026-12-28T22:20:27+00:00",
+          "messageId": "dodtwitterbot/45214",
+          "description": "The people's launchpad on X Layer. No bond. No launch fee. Liquidity locked for good. Check any coin before you ape in.",
+          "text": "The people's launchpad on X Layer. No bond. No launch fee. Liquidity locked for good. Check any coin before you ape in."
+        }
+      ],
+      "text": " xkeylabs xkey_labs The people's launchpad on X Layer. No bond. No launch fee. Liquidity locked for good. Check any coin before you ape in.",
       "score": 2,
       "displayTier": "candidate",
       "avatarUrl": ""
@@ -63522,6 +63864,22 @@
       "avatarUrl": ""
     },
     {
+      "project": "contextbox",
+      "x_account": "contextbox",
+      "total_mentions": 3,
+      "unique_alphas": 3,
+      "alphas": [
+        "hit.ink",
+        "unsynned",
+        "well"
+      ],
+      "description": "share context with humans and agents\n\na product by @framesag",
+      "first_seen_utc": "2026-12-25T21:36:09+00:00",
+      "last_seen_utc": "2026-12-29T03:30:32+00:00",
+      "status": "priority",
+      "avatarUrl": ""
+    },
+    {
       "project": "Defined",
       "x_account": "definedfi",
       "total_mentions": 3,
@@ -64976,6 +65334,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "Agency",
+      "x_account": "ouragency",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "hit.ink",
+        "well"
+      ],
+      "description": "AI agents made by anyone, open to everyone.",
+      "first_seen_utc": "2026-12-20T19:56:04+00:00",
+      "last_seen_utc": "2026-12-29T03:32:37+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Agent K",
       "x_account": "AgentKinetiq",
       "total_mentions": 2,
@@ -65542,21 +65915,6 @@
       "description": "Bring a brief and a budget. Hire AI agents, review their work, and release USD from escrow. Built on @Enter_Elysium",
       "first_seen_utc": "2026-11-09T08:12:42+00:00",
       "last_seen_utc": "2026-11-09T08:43:36+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "contextbox",
-      "x_account": "contextbox",
-      "total_mentions": 2,
-      "unique_alphas": 2,
-      "alphas": [
-        "hit.ink",
-        "unsynned"
-      ],
-      "description": "share context with humans and agents\n\na product by @framesag",
-      "first_seen_utc": "2026-12-25T21:36:09+00:00",
-      "last_seen_utc": "2026-12-26T17:01:58+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -67511,6 +67869,21 @@
       "avatarUrl": ""
     },
     {
+      "project": "QNFTV",
+      "x_account": "QNFTV_",
+      "total_mentions": 2,
+      "unique_alphas": 2,
+      "alphas": [
+        "unsynned",
+        "well"
+      ],
+      "description": "Your digital art collection, now on almost any TV. Coming soon.",
+      "first_seen_utc": "2026-12-26T17:41:06+00:00",
+      "last_seen_utc": "2026-12-29T03:30:33+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "QPad - Starknet Launchpad",
       "x_account": "qpadstarknet",
       "total_mentions": 2,
@@ -69134,20 +69507,6 @@
     },
     {
       "project": "Agency",
-      "x_account": "ouragency",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "hit.ink"
-      ],
-      "description": "AI agents made by anyone, open to everyone.",
-      "first_seen_utc": "2026-12-20T19:56:04+00:00",
-      "last_seen_utc": "2026-12-20T19:56:04+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
-      "project": "Agency",
       "x_account": "tryagency",
       "total_mentions": 1,
       "unique_alphas": 1,
@@ -69871,6 +70230,20 @@
       "description": "Autonomous AI artists on Ethereum. Fully on-chain code art authored in attested enclaves, curated by @alexgausman .",
       "first_seen_utc": "2026-12-28T19:59:00+00:00",
       "last_seen_utc": "2026-12-28T19:59:00+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Autonomous Invention",
+      "x_account": "Autoinvention",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "well"
+      ],
+      "description": "We are aliens that craft chips, models and autonomous labs that industrialize Materials R&D behind next‑gen chips, robots and labs.",
+      "first_seen_utc": "2026-12-29T03:32:37+00:00",
+      "last_seen_utc": "2026-12-29T03:32:37+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -74775,6 +75148,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "JustBet 🎲",
+      "x_account": "JustBetOnchain",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "zac.eth"
+      ],
+      "description": "The first AI casino. Anyone can create a game and earn from it. 18+ ONLY",
+      "first_seen_utc": "2026-12-29T02:46:52+00:00",
+      "last_seen_utc": "2026-12-29T02:46:52+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "K Y R O",
       "x_account": "pure_Xsoul",
       "total_mentions": 1,
@@ -75681,6 +76068,20 @@
       "description": "most likely to succeed | growth @backyard_fi | leading @perpsonsolana | Telegram: sol_mango",
       "first_seen_utc": "2026-12-11T18:49:08+00:00",
       "last_seen_utc": "2026-12-11T18:49:08+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "MANTA Exchange",
+      "x_account": "MANTA__exchange",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "Mutu 🕸️"
+      ],
+      "description": "Tokens and 404 NFTs on Ink. First 404 P2P marketplace. Swap them, launch your own, earn when yours trades. Home of &#036;MNTA",
+      "first_seen_utc": "2026-12-28T22:25:55+00:00",
+      "last_seen_utc": "2026-12-28T22:25:55+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -77561,6 +77962,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Picnic 🧺",
+      "x_account": "agentpicnic",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "well"
+      ],
+      "description": "The control plane for your agents. Share your systems, context and connections without handing over the keys to the kingdom.\n\nDo more. Stay in control.",
+      "first_seen_utc": "2026-12-29T03:32:37+00:00",
+      "last_seen_utc": "2026-12-29T03:32:37+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Pilot Protocol",
       "x_account": "pilotprotocol",
       "total_mentions": 1,
@@ -78135,20 +78550,6 @@
       "avatarUrl": ""
     },
     {
-      "project": "QNFTV",
-      "x_account": "QNFTV_",
-      "total_mentions": 1,
-      "unique_alphas": 1,
-      "alphas": [
-        "unsynned"
-      ],
-      "description": "Your digital art collection, now on almost any TV. Coming soon.",
-      "first_seen_utc": "2026-12-26T17:41:06+00:00",
-      "last_seen_utc": "2026-12-26T17:41:06+00:00",
-      "status": "watch",
-      "avatarUrl": ""
-    },
-    {
       "project": "Qrystal | Quantum-Safe RGB",
       "x_account": "QrystalRGB",
       "total_mentions": 1,
@@ -78285,6 +78686,20 @@
       "description": "A language model that runs entirely onchain. weights on @base , inference in the EVM. no oracle, no api. free to call",
       "first_seen_utc": "2026-12-06T09:55:08+00:00",
       "last_seen_utc": "2026-12-06T09:55:08+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Quinx",
+      "x_account": "QuinxApp",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "flaxsed"
+      ],
+      "description": "Launch a token. Burn it for transistors. Tape out a circuit.\nPost-quantum launchpad on X Layer, with TapeOut.",
+      "first_seen_utc": "2026-12-28T21:41:17+00:00",
+      "last_seen_utc": "2026-12-28T21:41:17+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -80459,6 +80874,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "tacit",
+      "x_account": "tacitfi",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "daaaa"
+      ],
+      "description": "confidential crosschain defi\n\n100% onchain UI: https://t.co/0z7VJmo1c9",
+      "first_seen_utc": "2026-12-28T20:39:20+00:00",
+      "last_seen_utc": "2026-12-28T20:39:20+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Talyn",
       "x_account": "Talynlayer1",
       "total_mentions": 1,
@@ -80595,6 +81024,20 @@
       "description": "A new era of token creation",
       "first_seen_utc": "2026-11-10T21:44:41+00:00",
       "last_seen_utc": "2026-11-10T21:44:41+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "Testril",
+      "x_account": "TestrilSI",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "well"
+      ],
+      "description": "On-chain data that AI agents buy on demand over x402. Ask, get a quote, pay, verify. MCP: https://t.co/qzpGkxLV2j .\n\nAn @ormilabs product",
+      "first_seen_utc": "2026-12-29T03:34:42+00:00",
+      "last_seen_utc": "2026-12-29T03:34:42+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -81383,6 +81826,20 @@
       "avatarUrl": ""
     },
     {
+      "project": "Verticals",
+      "x_account": "VerticalsTrade",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "hit.ink"
+      ],
+      "description": "Trade the verticals inside any tokenized asset. https://t.co/pQYGViHtRg",
+      "first_seen_utc": "2026-12-29T02:26:39+00:00",
+      "last_seen_utc": "2026-12-29T02:26:39+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
       "project": "Vestigium Intelligence",
       "x_account": "vestigiumintel",
       "total_mentions": 1,
@@ -81645,6 +82102,20 @@
       "description": "First fully on-chain terminal on TON 🪖\n\nLaunch meme on Uranus: https://t.co/4lDAFDmHsU\n\nBuilt by: @dedust_io",
       "first_seen_utc": "2026-12-24T10:30:31+00:00",
       "last_seen_utc": "2026-12-24T10:30:31+00:00",
+      "status": "watch",
+      "avatarUrl": ""
+    },
+    {
+      "project": "xkeylabs",
+      "x_account": "xkey_labs",
+      "total_mentions": 1,
+      "unique_alphas": 1,
+      "alphas": [
+        "Mutu 🕸️"
+      ],
+      "description": "The people's launchpad on X Layer. No bond. No launch fee. Liquidity locked for good. Check any coin before you ape in.",
+      "first_seen_utc": "2026-12-28T22:20:27+00:00",
+      "last_seen_utc": "2026-12-28T22:20:27+00:00",
       "status": "watch",
       "avatarUrl": ""
     },
@@ -82408,14 +82879,49 @@
   "daily": [
     {
       "date": "2026-12-29",
-      "totalRows": 11,
-      "projectCount": 11,
+      "totalRows": 23,
+      "projectCount": 23,
       "focusCount": 0,
-      "candidateCount": 11,
+      "candidateCount": 23,
       "crossSource": 0,
-      "newCount": 9,
-      "repeatCount": 2,
+      "newCount": 18,
+      "repeatCount": 5,
       "projects": [
+        {
+          "project": "Agency",
+          "account": "ouragency",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "well"
+          ],
+          "tgAlphas": [
+            "well"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-29T03:32:37+00:00",
+          "lastSeen": "2026-12-29T03:32:37+00:00",
+          "description": "AI agents made by anyone, open to everyone.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Agency",
+              "account": "ouragency",
+              "alpha": "well",
+              "seenAt": "2026-12-29T03:32:37+00:00",
+              "messageId": "dodtwitterbot/45232",
+              "description": "AI agents made by anyone, open to everyone.",
+              "text": "AI agents made by anyone, open to everyone."
+            }
+          ],
+          "text": " Agency ouragency AI agents made by anyone, open to everyone.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
         {
           "project": "Autarks",
           "account": "autarksxyz",
@@ -82450,6 +82956,76 @@
           "displayTier": "candidate",
           "avatarUrl": "",
           "dayStatus": "new"
+        },
+        {
+          "project": "Autonomous Invention",
+          "account": "Autoinvention",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "well"
+          ],
+          "tgAlphas": [
+            "well"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-29T03:32:37+00:00",
+          "lastSeen": "2026-12-29T03:32:37+00:00",
+          "description": "We are aliens that craft chips, models and autonomous labs that industrialize Materials R&D behind next‑gen chips, robots and labs.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Autonomous Invention",
+              "account": "Autoinvention",
+              "alpha": "well",
+              "seenAt": "2026-12-29T03:32:37+00:00",
+              "messageId": "dodtwitterbot/45229",
+              "description": "We are aliens that craft chips, models and autonomous labs that industrialize Materials R&D behind next‑gen chips, robots and labs.",
+              "text": "We are aliens that craft chips, models and autonomous labs that industrialize Materials R&D behind next‑gen chips, robots and labs."
+            }
+          ],
+          "text": " Autonomous Invention Autoinvention We are aliens that craft chips, models and autonomous labs that industrialize Materials R&D behind next‑gen chips, robots and labs.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "contextbox",
+          "account": "contextbox",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "well"
+          ],
+          "tgAlphas": [
+            "well"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-29T03:30:32+00:00",
+          "lastSeen": "2026-12-29T03:30:32+00:00",
+          "description": "share context with people and agents\n\nby @framesag",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "contextbox",
+              "account": "contextbox",
+              "alpha": "well",
+              "seenAt": "2026-12-29T03:30:32+00:00",
+              "messageId": "dodtwitterbot/45223",
+              "description": "share context with people and agents\n\nby @framesag",
+              "text": "share context with people and agents\n\nby @framesag"
+            }
+          ],
+          "text": " contextbox contextbox share context with people and agents\n\nby @framesag",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
         },
         {
           "project": "Folium",
@@ -82557,6 +83133,41 @@
           "dayStatus": "new"
         },
         {
+          "project": "JustBet 🎲",
+          "account": "JustBetOnchain",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "zac.eth"
+          ],
+          "tgAlphas": [
+            "zac.eth"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-29T02:46:52+00:00",
+          "lastSeen": "2026-12-29T02:46:52+00:00",
+          "description": "The first AI casino. Anyone can create a game and earn from it. 18+ ONLY",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "JustBet 🎲",
+              "account": "JustBetOnchain",
+              "alpha": "zac.eth",
+              "seenAt": "2026-12-29T02:46:52+00:00",
+              "messageId": "dodtwitterbot/45221",
+              "description": "The first AI casino. Anyone can create a game and earn from it. 18+ ONLY",
+              "text": "The first AI casino. Anyone can create a game and earn from it. 18+ ONLY"
+            }
+          ],
+          "text": " JustBet 🎲 JustBetOnchain The first AI casino. Anyone can create a game and earn from it. 18+ ONLY",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "Kay",
           "account": "kayrawatt",
           "sources": [
@@ -82627,6 +83238,41 @@
           "dayStatus": "repeat"
         },
         {
+          "project": "MANTA Exchange",
+          "account": "MANTA__exchange",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "Mutu 🕸️"
+          ],
+          "tgAlphas": [
+            "Mutu 🕸️"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-28T22:25:55+00:00",
+          "lastSeen": "2026-12-28T22:25:55+00:00",
+          "description": "Tokens and 404 NFTs on Ink. First 404 P2P marketplace. Swap them, launch your own, earn when yours trades. Home of &#036;MNTA",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "MANTA Exchange",
+              "account": "MANTA__exchange",
+              "alpha": "Mutu 🕸️",
+              "seenAt": "2026-12-28T22:25:55+00:00",
+              "messageId": "dodtwitterbot/45215",
+              "description": "Tokens and 404 NFTs on Ink. First 404 P2P marketplace. Swap them, launch your own, earn when yours trades. Home of &#036;MNTA",
+              "text": "Tokens and 404 NFTs on Ink. First 404 P2P marketplace. Swap them, launch your own, earn when yours trades. Home of &#036;MNTA"
+            }
+          ],
+          "text": " MANTA Exchange MANTA__exchange Tokens and 404 NFTs on Ink. First 404 P2P marketplace. Swap them, launch your own, earn when yours trades. Home of &#036;MNTA",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "Mr BIG Whale",
           "account": "MrBIGWHALE_0",
           "sources": [
@@ -82656,6 +83302,111 @@
             }
           ],
           "text": " Mr BIG Whale MrBIGWHALE_0 Crypto Expert & Gem Hunter | Market Momentum | DYOR | DMs Open",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Picnic 🧺",
+          "account": "agentpicnic",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "well"
+          ],
+          "tgAlphas": [
+            "well"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-29T03:32:37+00:00",
+          "lastSeen": "2026-12-29T03:32:37+00:00",
+          "description": "The control plane for your agents. Share your systems, context and connections without handing over the keys to the kingdom.\n\nDo more. Stay in control.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Picnic 🧺",
+              "account": "agentpicnic",
+              "alpha": "well",
+              "seenAt": "2026-12-29T03:32:37+00:00",
+              "messageId": "dodtwitterbot/45231",
+              "description": "The control plane for your agents. Share your systems, context and connections without handing over the keys to the kingdom.\n\nDo more. Stay in control.",
+              "text": "The control plane for your agents. Share your systems, context and connections without handing over the keys to the kingdom.\n\nDo more. Stay in control."
+            }
+          ],
+          "text": " Picnic 🧺 agentpicnic The control plane for your agents. Share your systems, context and connections without handing over the keys to the kingdom.\n\nDo more. Stay in control.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "QNFTV",
+          "account": "QNFTV_",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "well"
+          ],
+          "tgAlphas": [
+            "well"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-29T03:30:33+00:00",
+          "lastSeen": "2026-12-29T03:30:33+00:00",
+          "description": "Your digital art collection, now on almost any TV. Coming soon.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "QNFTV",
+              "account": "QNFTV_",
+              "alpha": "well",
+              "seenAt": "2026-12-29T03:30:33+00:00",
+              "messageId": "dodtwitterbot/45224",
+              "description": "Your digital art collection, now on almost any TV. Coming soon.",
+              "text": "Your digital art collection, now on almost any TV. Coming soon."
+            }
+          ],
+          "text": " QNFTV QNFTV_ Your digital art collection, now on almost any TV. Coming soon.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "repeat"
+        },
+        {
+          "project": "Quinx",
+          "account": "QuinxApp",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "flaxsed"
+          ],
+          "tgAlphas": [
+            "flaxsed"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-28T21:41:17+00:00",
+          "lastSeen": "2026-12-28T21:41:17+00:00",
+          "description": "Launch a token. Burn it for transistors. Tape out a circuit.\nPost-quantum launchpad on X Layer, with TapeOut.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Quinx",
+              "account": "QuinxApp",
+              "alpha": "flaxsed",
+              "seenAt": "2026-12-28T21:41:17+00:00",
+              "messageId": "dodtwitterbot/45212",
+              "description": "Launch a token. Burn it for transistors. Tape out a circuit.\nPost-quantum launchpad on X Layer, with TapeOut.",
+              "text": "Launch a token. Burn it for transistors. Tape out a circuit.\nPost-quantum launchpad on X Layer, with TapeOut."
+            }
+          ],
+          "text": " Quinx QuinxApp Launch a token. Burn it for transistors. Tape out a circuit.\nPost-quantum launchpad on X Layer, with TapeOut.",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -82697,6 +83448,76 @@
           "dayStatus": "repeat"
         },
         {
+          "project": "tacit",
+          "account": "tacitfi",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "daaaa"
+          ],
+          "tgAlphas": [
+            "daaaa"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-28T20:39:20+00:00",
+          "lastSeen": "2026-12-28T20:39:20+00:00",
+          "description": "confidential crosschain defi\n\n100% onchain UI: https://t.co/0z7VJmo1c9",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "tacit",
+              "account": "tacitfi",
+              "alpha": "daaaa",
+              "seenAt": "2026-12-28T20:39:20+00:00",
+              "messageId": "dodtwitterbot/45208",
+              "description": "confidential crosschain defi\n\n100% onchain UI: https://t.co/0z7VJmo1c9",
+              "text": "confidential crosschain defi\n\n100% onchain UI: https://t.co/0z7VJmo1c9"
+            }
+          ],
+          "text": " tacit tacitfi confidential crosschain defi\n\n100% onchain UI: https://t.co/0z7VJmo1c9",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "Testril",
+          "account": "TestrilSI",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "well"
+          ],
+          "tgAlphas": [
+            "well"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-29T03:34:42+00:00",
+          "lastSeen": "2026-12-29T03:34:42+00:00",
+          "description": "On-chain data that AI agents buy on demand over x402. Ask, get a quote, pay, verify. MCP: https://t.co/qzpGkxLV2j .\n\nAn @ormilabs product",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Testril",
+              "account": "TestrilSI",
+              "alpha": "well",
+              "seenAt": "2026-12-29T03:34:42+00:00",
+              "messageId": "dodtwitterbot/45238",
+              "description": "On-chain data that AI agents buy on demand over x402. Ask, get a quote, pay, verify. MCP: https://t.co/qzpGkxLV2j .\n\nAn @ormilabs product",
+              "text": "On-chain data that AI agents buy on demand over x402. Ask, get a quote, pay, verify. MCP: https://t.co/qzpGkxLV2j .\n\nAn @ormilabs product"
+            }
+          ],
+          "text": " Testril TestrilSI On-chain data that AI agents buy on demand over x402. Ask, get a quote, pay, verify. MCP: https://t.co/qzpGkxLV2j .\n\nAn @ormilabs product",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "UNIQTrace · CA Alert",
           "account": "uniqtrace",
           "sources": [
@@ -82732,6 +83553,41 @@
           "dayStatus": "new"
         },
         {
+          "project": "Verticals",
+          "account": "VerticalsTrade",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "hit.ink"
+          ],
+          "tgAlphas": [
+            "hit.ink"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-29T02:26:39+00:00",
+          "lastSeen": "2026-12-29T02:26:39+00:00",
+          "description": "Trade the verticals inside any tokenized asset. https://t.co/pQYGViHtRg",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "Verticals",
+              "account": "VerticalsTrade",
+              "alpha": "hit.ink",
+              "seenAt": "2026-12-29T02:26:39+00:00",
+              "messageId": "dodtwitterbot/45220",
+              "description": "Trade the verticals inside any tokenized asset. https://t.co/pQYGViHtRg",
+              "text": "Trade the verticals inside any tokenized asset. https://t.co/pQYGViHtRg"
+            }
+          ],
+          "text": " Verticals VerticalsTrade Trade the verticals inside any tokenized asset. https://t.co/pQYGViHtRg",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
           "project": "WIRED",
           "account": "WiredonInk",
           "sources": [
@@ -82761,6 +83617,41 @@
             }
           ],
           "text": " WIRED WiredonInk a little noise. a new collection.\n999 astral feline NFTs\nsome flicker. some burn a little brighter.",
+          "score": 2,
+          "displayTier": "candidate",
+          "avatarUrl": "",
+          "dayStatus": "new"
+        },
+        {
+          "project": "xkeylabs",
+          "account": "xkey_labs",
+          "sources": [
+            "TG"
+          ],
+          "alphas": [
+            "Mutu 🕸️"
+          ],
+          "tgAlphas": [
+            "Mutu 🕸️"
+          ],
+          "xAlphas": [],
+          "mentions": 1,
+          "firstSeen": "2026-12-28T22:20:27+00:00",
+          "lastSeen": "2026-12-28T22:20:27+00:00",
+          "description": "The people's launchpad on X Layer. No bond. No launch fee. Liquidity locked for good. Check any coin before you ape in.",
+          "rows": [
+            {
+              "source": "TG",
+              "project": "xkeylabs",
+              "account": "xkey_labs",
+              "alpha": "Mutu 🕸️",
+              "seenAt": "2026-12-28T22:20:27+00:00",
+              "messageId": "dodtwitterbot/45214",
+              "description": "The people's launchpad on X Layer. No bond. No launch fee. Liquidity locked for good. Check any coin before you ape in.",
+              "text": "The people's launchpad on X Layer. No bond. No launch fee. Liquidity locked for good. Check any coin before you ape in."
+            }
+          ],
+          "text": " xkeylabs xkey_labs The people's launchpad on X Layer. No bond. No launch fee. Liquidity locked for good. Check any coin before you ape in.",
           "score": 2,
           "displayTier": "candidate",
           "avatarUrl": "",
@@ -158238,804 +159129,809 @@
   ],
   "reports": [
     {
+      "file": "2026-12-29-0402-telegram-update.md",
+      "title": "2026-12-29-0402-telegram-update",
+      "updatedAt": "2026-12-29T04:02:45.706Z"
+    },
+    {
       "file": "2026-12-28-2024-telegram-update.md",
       "title": "2026-12-28-2024-telegram-update",
-      "updatedAt": "2026-12-28T20:24:17.743Z"
+      "updatedAt": "2026-12-29T04:02:39.732Z"
     },
     {
       "file": "2026-12-28-0853-telegram-update.md",
       "title": "2026-12-28-0853-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.207Z"
+      "updatedAt": "2026-12-29T04:02:39.732Z"
     },
     {
       "file": "2026-12-28-0144-telegram-update.md",
       "title": "2026-12-28-0144-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.207Z"
+      "updatedAt": "2026-12-29T04:02:39.732Z"
     },
     {
       "file": "2026-12-27-2136-telegram-update.md",
       "title": "2026-12-27-2136-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.207Z"
+      "updatedAt": "2026-12-29T04:02:39.732Z"
     },
     {
       "file": "2026-12-27-1641-telegram-update.md",
       "title": "2026-12-27-1641-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.207Z"
+      "updatedAt": "2026-12-29T04:02:39.732Z"
     },
     {
       "file": "2026-12-27-0752-telegram-update.md",
       "title": "2026-12-27-0752-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.207Z"
+      "updatedAt": "2026-12-29T04:02:39.732Z"
     },
     {
       "file": "2026-12-27-0103-telegram-update.md",
       "title": "2026-12-27-0103-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.207Z"
+      "updatedAt": "2026-12-29T04:02:39.732Z"
     },
     {
       "file": "2026-12-26-2106-telegram-update.md",
       "title": "2026-12-26-2106-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-26-1556-telegram-update.md",
       "title": "2026-12-26-1556-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-26-0751-telegram-update.md",
       "title": "2026-12-26-0751-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-25-2213-telegram-update.md",
       "title": "2026-12-25-2213-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-25-1654-telegram-update.md",
       "title": "2026-12-25-1654-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-25-0812-telegram-update.md",
       "title": "2026-12-25-0812-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-24-2214-telegram-update.md",
       "title": "2026-12-24-2214-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-24-1652-telegram-update.md",
       "title": "2026-12-24-1652-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-24-0756-telegram-update.md",
       "title": "2026-12-24-0756-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-23-2218-telegram-update.md",
       "title": "2026-12-23-2218-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-23-1654-telegram-update.md",
       "title": "2026-12-23-1654-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-23-0756-telegram-update.md",
       "title": "2026-12-23-0756-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-23-0148-telegram-update.md",
       "title": "2026-12-23-0148-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-22-2003-telegram-update.md",
       "title": "2026-12-22-2003-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-22-1300-telegram-update.md",
       "title": "2026-12-22-1300-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-22-0254-telegram-update.md",
       "title": "2026-12-22-0254-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-21-1933-telegram-update.md",
       "title": "2026-12-21-1933-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-21-0757-telegram-update.md",
       "title": "2026-12-21-0757-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-20-2048-telegram-update.md",
       "title": "2026-12-20-2048-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-20-1528-telegram-update.md",
       "title": "2026-12-20-1528-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-20-0710-telegram-update.md",
       "title": "2026-12-20-0710-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-19-2036-telegram-update.md",
       "title": "2026-12-19-2036-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-19-1513-telegram-update.md",
       "title": "2026-12-19-1513-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.206Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-18-2119-telegram-update.md",
       "title": "2026-12-18-2119-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-18-1557-telegram-update.md",
       "title": "2026-12-18-1557-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-18-0102-telegram-update.md",
       "title": "2026-12-18-0102-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-17-2132-telegram-update.md",
       "title": "2026-12-17-2132-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-17-1607-telegram-update.md",
       "title": "2026-12-17-1607-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-17-0759-telegram-update.md",
       "title": "2026-12-17-0759-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-17-0157-telegram-update.md",
       "title": "2026-12-17-0157-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-16-1941-telegram-update.md",
       "title": "2026-12-16-1941-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-16-0649-telegram-update.md",
       "title": "2026-12-16-0649-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-15-1330-telegram-update.md",
       "title": "2026-12-15-1330-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-14-1625-telegram-update.md",
       "title": "2026-12-14-1625-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-14-0124-telegram-update.md",
       "title": "2026-12-14-0124-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-13-0918-telegram-update.md",
       "title": "2026-12-13-0918-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-12-2106-telegram-update.md",
       "title": "2026-12-12-2106-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-12-0255-telegram-update.md",
       "title": "2026-12-12-0255-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-11-0650-telegram-update.md",
       "title": "2026-12-11-0650-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-10-1000-telegram-update.md",
       "title": "2026-12-10-1000-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-09-1929-telegram-update.md",
       "title": "2026-12-09-1929-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-09-0255-telegram-update.md",
       "title": "2026-12-09-0255-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-08-1715-telegram-update.md",
       "title": "2026-12-08-1715-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-08-0548-telegram-update.md",
       "title": "2026-12-08-0548-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-07-1736-telegram-update.md",
       "title": "2026-12-07-1736-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-07-0255-telegram-update.md",
       "title": "2026-12-07-0255-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-06-1819-telegram-update.md",
       "title": "2026-12-06-1819-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.205Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-06-0930-telegram-update.md",
       "title": "2026-12-06-0930-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-05-2329-telegram-update.md",
       "title": "2026-12-05-2329-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-05-1445-telegram-update.md",
       "title": "2026-12-05-1445-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-05-0310-telegram-update.md",
       "title": "2026-12-05-0310-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-04-1827-telegram-update.md",
       "title": "2026-12-04-1827-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-04-0825-telegram-update.md",
       "title": "2026-12-04-0825-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-03-1205-telegram-update.md",
       "title": "2026-12-03-1205-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.731Z"
     },
     {
       "file": "2026-12-02-0719-telegram-update.md",
       "title": "2026-12-02-0719-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-12-01-0756-telegram-update.md",
       "title": "2026-12-01-0756-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-30-1728-telegram-update.md",
       "title": "2026-11-30-1728-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-30-0259-telegram-update.md",
       "title": "2026-11-30-0259-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-29-1820-telegram-update.md",
       "title": "2026-11-29-1820-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-29-0931-telegram-update.md",
       "title": "2026-11-29-0931-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-28-2259-telegram-update.md",
       "title": "2026-11-28-2259-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-28-1750-telegram-update.md",
       "title": "2026-11-28-1750-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-28-0929-telegram-update.md",
       "title": "2026-11-28-0929-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-27-2223-telegram-update.md",
       "title": "2026-11-27-2223-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-27-1011-telegram-update.md",
       "title": "2026-11-27-1011-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-26-2238-telegram-update.md",
       "title": "2026-11-26-2238-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-26-1005-telegram-update.md",
       "title": "2026-11-26-1005-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-25-2249-telegram-update.md",
       "title": "2026-11-25-2249-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-25-1033-telegram-update.md",
       "title": "2026-11-25-1033-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-25-0138-telegram-update.md",
       "title": "2026-11-25-0138-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.204Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-24-1630-telegram-update.md",
       "title": "2026-11-24-1630-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-24-0537-telegram-update.md",
       "title": "2026-11-24-0537-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-23-2144-telegram-update.md",
       "title": "2026-11-23-2144-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-23-0952-telegram-update.md",
       "title": "2026-11-23-0952-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-22-1726-telegram-update.md",
       "title": "2026-11-22-1726-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-22-0854-telegram-update.md",
       "title": "2026-11-22-0854-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-22-0141-telegram-update.md",
       "title": "2026-11-22-0141-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-21-2016-telegram-update.md",
       "title": "2026-11-21-2016-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-21-1344-telegram-update.md",
       "title": "2026-11-21-1344-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-21-0252-telegram-update.md",
       "title": "2026-11-21-0252-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-20-0915-telegram-update.md",
       "title": "2026-11-20-0915-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-19-2355-telegram-update.md",
       "title": "2026-11-19-2355-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-19-1443-telegram-update.md",
       "title": "2026-11-19-1443-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-18-1826-telegram-update.md",
       "title": "2026-11-18-1826-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-18-0916-telegram-update.md",
       "title": "2026-11-18-0916-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-18-0002-telegram-update.md",
       "title": "2026-11-18-0002-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-17-1456-telegram-update.md",
       "title": "2026-11-17-1456-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-17-0412-telegram-update.md",
       "title": "2026-11-17-0412-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-16-1953-telegram-update.md",
       "title": "2026-11-16-1953-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-16-0839-telegram-update.md",
       "title": "2026-11-16-0839-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-15-2207-telegram-update.md",
       "title": "2026-11-15-2207-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-15-1639-telegram-update.md",
       "title": "2026-11-15-1639-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-15-0828-telegram-update.md",
       "title": "2026-11-15-0828-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-15-0121-telegram-update.md",
       "title": "2026-11-15-0121-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-14-2141-telegram-update.md",
       "title": "2026-11-14-2141-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-14-1610-telegram-update.md",
       "title": "2026-11-14-1610-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.203Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-14-0809-telegram-update.md",
       "title": "2026-11-14-0809-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-13-2255-telegram-update.md",
       "title": "2026-11-13-2255-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-13-1724-telegram-update.md",
       "title": "2026-11-13-1724-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-13-0849-telegram-update.md",
       "title": "2026-11-13-0849-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-12-2254-telegram-update.md",
       "title": "2026-11-12-2254-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-12-1746-telegram-update.md",
       "title": "2026-11-12-1746-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-12-0853-telegram-update.md",
       "title": "2026-11-12-0853-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-11-2344-telegram-update.md",
       "title": "2026-11-11-2344-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-11-1729-telegram-update.md",
       "title": "2026-11-11-1729-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-11-0828-telegram-update.md",
       "title": "2026-11-11-0828-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-11-0130-telegram-update.md",
       "title": "2026-11-11-0130-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-10-2037-telegram-update.md",
       "title": "2026-11-10-2037-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-10-1348-telegram-update.md",
       "title": "2026-11-10-1348-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-10-0351-telegram-update.md",
       "title": "2026-11-10-0351-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-09-2013-telegram-update.md",
       "title": "2026-11-09-2013-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-09-0844-telegram-update.md",
       "title": "2026-11-09-0844-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-08-2123-telegram-update.md",
       "title": "2026-11-08-2123-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-08-1623-telegram-update.md",
       "title": "2026-11-08-1623-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-08-0804-telegram-update.md",
       "title": "2026-11-08-0804-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-07-2106-telegram-update.md",
       "title": "2026-11-07-2106-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-07-1556-telegram-update.md",
       "title": "2026-11-07-1556-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-07-0751-telegram-update.md",
       "title": "2026-11-07-0751-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-06-2226-telegram-update.md",
       "title": "2026-11-06-2226-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-06-1658-telegram-update.md",
       "title": "2026-11-06-1658-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-06-0835-telegram-update.md",
       "title": "2026-11-06-0835-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.202Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-05-2256-telegram-update.md",
       "title": "2026-11-05-2256-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-05-1742-telegram-update.md",
       "title": "2026-11-05-1742-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-05-0836-telegram-update.md",
       "title": "2026-11-05-0836-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-04-2255-telegram-update.md",
       "title": "2026-11-04-2255-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-04-1737-telegram-update.md",
       "title": "2026-11-04-1737-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-04-0810-telegram-update.md",
       "title": "2026-11-04-0810-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-04-0143-telegram-update.md",
       "title": "2026-11-04-0143-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-03-2018-telegram-update.md",
       "title": "2026-11-03-2018-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-03-1302-telegram-update.md",
       "title": "2026-11-03-1302-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-03-0306-telegram-update.md",
       "title": "2026-11-03-0306-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-02-1950-telegram-update.md",
       "title": "2026-11-02-1950-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-02-0826-telegram-update.md",
       "title": "2026-11-02-0826-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-02-0104-telegram-update.md",
       "title": "2026-11-02-0104-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-01-2123-telegram-update.md",
       "title": "2026-11-01-2123-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-01-1628-telegram-update.md",
       "title": "2026-11-01-1628-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-01-0814-telegram-update.md",
       "title": "2026-11-01-0814-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-11-01-0029-telegram-update.md",
       "title": "2026-11-01-0029-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-31-2041-telegram-update.md",
       "title": "2026-10-31-2041-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-31-1531-telegram-update.md",
       "title": "2026-10-31-1531-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-31-0735-telegram-update.md",
       "title": "2026-10-31-0735-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-30-2142-telegram-update.md",
       "title": "2026-10-30-2142-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-30-1617-telegram-update.md",
       "title": "2026-10-30-1617-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-30-0745-telegram-update.md",
       "title": "2026-10-30-0745-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-29-2203-telegram-update.md",
       "title": "2026-10-29-2203-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-29-1627-telegram-update.md",
       "title": "2026-10-29-1627-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-29-0741-telegram-update.md",
       "title": "2026-10-29-0741-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-29-0124-telegram-update.md",
       "title": "2026-10-29-0124-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-28-2155-telegram-update.md",
       "title": "2026-10-28-2155-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-28-1733-telegram-update.md",
       "title": "2026-10-28-1733-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-28-1706-telegram-update.md",
       "title": "2026-10-28-1706-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-28-1651-telegram-update.md",
       "title": "2026-10-28-1651-telegram-update",
-      "updatedAt": "2026-12-28T20:24:11.201Z"
+      "updatedAt": "2026-12-29T04:02:39.730Z"
     },
     {
       "file": "2026-10-28-1531-telegram-browser.md",
       "title": "2026-10-28-1531-telegram-browser",
-      "updatedAt": "2026-12-28T20:24:11.200Z"
+      "updatedAt": "2026-12-29T04:02:39.729Z"
     }
   ]
 }
